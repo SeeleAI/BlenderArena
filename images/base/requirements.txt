@@ -1,3 +1,3 @@
 # Scan Repair's geometry engine and the task-side provider gateway.
 open3d==0.19.0
-aiohttp==3.13.2
+aiohttp==3.14.4
