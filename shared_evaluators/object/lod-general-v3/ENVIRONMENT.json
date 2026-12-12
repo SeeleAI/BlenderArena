@@ -1,0 +1,12 @@
+{
+  "OBJECT_PRIORITY_ROOT": "${BLENDERArena_ROOT}/shared_evaluators/object/lod-general-v3",
+  "OBJECT_PRIORITY_RUNTIME": "external",
+  "HARBOR_FORMAL_CREDENTIAL_FILE": "${HARBOR_FORMAL_CREDENTIAL_FILE}",
+  "HARBOR_FORMAL_MANIFEST": "${BLENDERArena_ROOT}/shared_evaluators/object/lod-general-v3/bindings/external/MANIFEST.json",
+  "HARBOR_SOLVER_MODEL": "gpt-6.1-sol",
+  "HARBOR_VLM_MODEL": "gpt-6.1-sol",
+  "HARBOR_MODEL_BASE_URL": "${HARBOR_MODEL_BASE_URL}",
+  "HARBOR_HOST_POLICY": "${BLENDERArena_ROOT}/shared_evaluators/host/configs/host-runtime.json",
+  "HARBOR_DNS_AUDIT_DIR": "${BLENDERArena_ROOT}/shared_evaluators/object/lod-general-v3/telemetry",
+  "PYTHONPATH": "${BLENDERArena_ROOT}/shared_evaluators/object/lod-general-v3/runtime/shared:${BLENDERArena_ROOT}/shared_evaluators/object/lod-general-v3/runtime/external:${BLENDERArena_ROOT}/shared_evaluators/object/lod-general-v3/runtime/chat:${BLENDERArena_ROOT}/shared_evaluators/object/lod-general-v3/runtime/modeling"
+}

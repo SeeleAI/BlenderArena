@@ -1,0 +1,180 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Scan Repair V3 proposed single-round Sol judgment",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "status",
+    "scores",
+    "major_issues",
+    "unobservable_regions"
+  ],
+  "properties": {
+    "status": {
+      "enum": [
+        "ok",
+        "insufficient_evidence"
+      ]
+    },
+    "scores": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "shape_parts",
+            "openings_connections",
+            "surface_cleanliness",
+            "design_details"
+          ],
+          "properties": {
+            "shape_parts": {
+              "$ref": "#/$defs/criterion"
+            },
+            "openings_connections": {
+              "$ref": "#/$defs/criterion"
+            },
+            "surface_cleanliness": {
+              "$ref": "#/$defs/criterion"
+            },
+            "design_details": {
+              "$ref": "#/$defs/criterion"
+            }
+          }
+        }
+      ]
+    },
+    "major_issues": {
+      "type": "array",
+      "maxItems": 3,
+      "items": {
+        "$ref": "#/$defs/major_issue"
+      }
+    },
+    "unobservable_regions": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "ok"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "properties": {
+          "scores": {
+            "type": "object"
+          },
+          "unobservable_regions": {
+            "maxItems": 0
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "scores": {
+            "type": "null"
+          },
+          "unobservable_regions": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "views": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "view_1",
+          "view_2",
+          "view_3"
+        ]
+      }
+    },
+    "criterion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "points",
+        "view_ids",
+        "note"
+      ],
+      "properties": {
+        "points": {
+          "type": "integer",
+          "enum": [
+            0,
+            5,
+            10,
+            15,
+            20,
+            25
+          ]
+        },
+        "view_ids": {
+          "$ref": "#/$defs/views"
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        }
+      }
+    },
+    "major_issue": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "region_id",
+        "view_ids",
+        "note"
+      ],
+      "properties": {
+        "type": {
+          "enum": [
+            "global_shape_failure",
+            "required_part_failure",
+            "opening_connection_failure",
+            "widespread_surface_failure",
+            "widespread_detail_loss"
+          ]
+        },
+        "region_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "view_ids": {
+          "$ref": "#/$defs/views"
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        }
+      }
+    }
+  }
+}

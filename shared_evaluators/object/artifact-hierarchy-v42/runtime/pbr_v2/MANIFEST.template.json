@@ -1,0 +1,54 @@
+{
+  "base_url": "https://api.provider.example/v1",
+  "judge_image": "blenderarena-release-evaluator:5.1.2",
+  "vlm_model": "gpt-6.1-sol",
+  "release_id": "object-pbr-20261117-v2",
+  "vlm_effort": "high",
+  "protocol": "sofa-pbr-from-scratch-v2",
+  "technical_weight": 15,
+  "visual_weight": 85,
+  "ranking_eligible": false,
+  "human_calibrated": false,
+  "cases": [
+    {
+      "name": "object-mat-05-sofa-pbr-v2",
+      "question_id": "MAT-05-Sofa-PBR-V2",
+      "path": "tasks/D3/T3.2/pbr-material-and-surface-shading-4",
+      "track": "T3.2",
+      "workdir": "/app/public/mat_05_sofa_pbr_v2",
+      "public_directory": "public-ee55935a9ba38b535635ce355d278d0d1896abff85530fc46d36d4fbc703ecf0",
+      "public_sha256": {
+        "ATTRIBUTION.md": "6028c789af6ba10e91042e8f0206e4c99926c49cd7df93049a2974cd56fd0df3",
+        "EVALUATION.md": "13b8378f223600d766fd4576e6889602aadedac3e04be136ad6e076766dfc871",
+        "contract.json": "78f7cb39c486550edd0993c883ed6a7b0493d1fc2931c1db9735c36e3c12a1f1",
+        "input/asset.blend": "c407f20b3dccfa7f19edfc2300d94b9777d0097d5133004ae6ba0e33ee018679",
+        "instruction.md": "c0c43da75522f39221ec9519b68c2bf0fddefc6f800506f1aa130cbc85362f90",
+        "rubric.json": "84f1a72e6dae499bd277304aa75f179c56d263049fb26355c04a3a9143d55db6"
+      },
+      "staged_task_sha256": {
+        "environment/.dockerignore": "8fce71539b188f10c5333a4d600ae756d2fc81aca209a7be27c9a81adff6e687",
+        "environment/Dockerfile": "5ab1c5d4154dfc0040a714ee4e732895c1d1d810c66e210491526ac15e4fb93b",
+        "environment/PUBLIC_HASHES.json": "216d1e20c4b911ce4de167dc8c4ef4758e3bcd6d4d8c44b92ae788cae8b0c7a7",
+        "environment/public-ee55935a9ba38b535635ce355d278d0d1896abff85530fc46d36d4fbc703ecf0/ATTRIBUTION.md": "6028c789af6ba10e91042e8f0206e4c99926c49cd7df93049a2974cd56fd0df3",
+        "environment/public-ee55935a9ba38b535635ce355d278d0d1896abff85530fc46d36d4fbc703ecf0/EVALUATION.md": "13b8378f223600d766fd4576e6889602aadedac3e04be136ad6e076766dfc871",
+        "environment/public-ee55935a9ba38b535635ce355d278d0d1896abff85530fc46d36d4fbc703ecf0/contract.json": "78f7cb39c486550edd0993c883ed6a7b0493d1fc2931c1db9735c36e3c12a1f1",
+        "environment/public-ee55935a9ba38b535635ce355d278d0d1896abff85530fc46d36d4fbc703ecf0/input/asset.blend": "c407f20b3dccfa7f19edfc2300d94b9777d0097d5133004ae6ba0e33ee018679",
+        "environment/public-ee55935a9ba38b535635ce355d278d0d1896abff85530fc46d36d4fbc703ecf0/instruction.md": "c0c43da75522f39221ec9519b68c2bf0fddefc6f800506f1aa130cbc85362f90",
+        "environment/public-ee55935a9ba38b535635ce355d278d0d1896abff85530fc46d36d4fbc703ecf0/rubric.json": "84f1a72e6dae499bd277304aa75f179c56d263049fb26355c04a3a9143d55db6",
+        "instruction.md": "c0c43da75522f39221ec9519b68c2bf0fddefc6f800506f1aa130cbc85362f90",
+        "task.toml": "cc6f587625ef6b4310938e05baf0a9f2f4e8efaf1d43bb759f928dea0d08acba",
+        "tests/case.json": "05d9151f3b16c67cf9a95adb947a99a7bcbe8f511ff106e93679c889ed5f65a8",
+        "tests/evaluate_blender.py": "9a7aecc4c8655fb4da366a4aac9c05dc636abe4203f3c668640cc2f4ea3f2597",
+        "tests/geometry.py": "e1ab8457440bc8e164ca2b58472568f92e3e89d1b19cd1b3dfcedf275dfa7bda",
+        "tests/prepare_offline.py": "68591707fb57332ebebebe5975ccf8bebeb3defd5367ad0799f66cefb2eed407",
+        "tests/private/geometry.json": "e1cc400e76a4acad58578921677d15556a9ae3abbd112b20f2ba5fd6f929d06c",
+        "tests/test.sh": "cbb738f95b0faf0cf6d2faf0b1780fa36bc9d47be58966819fd94235089a428e"
+      },
+      "score_version": "sofa-pbr-from-scratch-v2",
+      "original_gt_used": false,
+      "case_id": "mat_05_sofa_pbr_v2",
+      "reuse_trial": null,
+      "possible_reuse_trial": null
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "version": "scene-vlm-v2",
+  "created_at": "2026-11-14T10:58:38.222159+08:00",
+  "model": "gpt-6.1-sol",
+  "effort": "max",
+  "host_policy": "shared_evaluators/host/configs/host-runtime.json",
+  "source_runtime": "shared_evaluators/scene/runtime",
+  "score_authority": "local_provisional_vlm_v1",
+  "ranking_eligible": false,
+  "default_client": "direct-responses",
+  "diagnostic_client": "historical-codex",
+  "end_to_end_validation": "pending"
+}

@@ -1,0 +1,16 @@
+{
+  "revision": "sofa-pbr-from-scratch-v2",
+  "description": "Transport/isolation/error handling adapted from mesh_edit_v1_2 high-effort; new authoring rubric, scoring protocol and offline inspector. No old GT comparison.",
+  "source_sha256": {
+    "runtime_high_v2/mesh_edit_v1_2/mesh_common.py": "1321f5b8d031ac2d2a1cb0b6b62a9ab2829e03da8f96d553ba32ba2ad17ab08c",
+    "runtime_high_v2/mesh_edit_v1_2/mesh_transport.py": "a306431cc38f51b3e7a7151d807836d466e562c692de82550dc3f9ceee77b7fe",
+    "runtime_high_v2/mesh_edit_v1_2/mesh_verifier.py": "d9452e19973628df07e1a40b45dab27e962b835cc445ebb8e94e166c5f8675bf",
+    "runtime_high_v2/mesh_edit_v1_2/judge_runtime.py": "48ed8b57186b54df39b23901dff0f53c1a93493da043f3e333ad65e6ae5f62d3",
+    "runtime_high_v2/mesh_edit_v1_2/response_parser.py": "d374e7d483c0341984a7f66f7cb1658c86811233bc76020323a5fdcf41d44bd6",
+    "runtime_high_v2/mesh_edit_v1_2/gateway/gateway.py": "f3aad948bc40c69de4091960207c4bdc3ad7ffdde1aad2c022e49f35ba11923f",
+    "runtime_high_v2/mesh_edit_v1_2/gateway/formal_gateway.py": "4c9597ce829308859b4a744c5bb883275b5707a0eb50fb2584f6641b1cd91cde",
+    "runtime_high_v2/mesh_edit_v1_2/gateway/common.py": "7e1dd0bbc8327486bd3fa16c90515f6d9ae0fa2add2f13248be8ad11187e2d97"
+  },
+  "model_requests": 0,
+  "human_calibrated": false
+}

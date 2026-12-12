@@ -1,0 +1,160 @@
+{
+  "version": "scan-repair-v3-sol3-20261117.2",
+  "status": "active_user_approved",
+  "scope": "scan_repair_final_asset_quality",
+  "inputs": {
+    "roles": [
+      "reference",
+      "candidate"
+    ],
+    "include_damaged_input": false,
+    "include_solver_identity_or_prior_scores": false,
+    "include_machine_scores_in_judge_prompt": false,
+    "include_other_judgments": false
+  },
+  "render": {
+    "owner": "evaluator",
+    "views_per_role": 3,
+    "view_ids": [
+      "view_1",
+      "view_2",
+      "view_3"
+    ],
+    "strategy": "two_complementary_global_views_and_one_task_fixed_critical_view",
+    "profile_selection": "trusted_reference_and_requirements_before_candidate_evaluation",
+    "profile_coverage_acceptance_required": true,
+    "images_per_judge_call": 6,
+    "resolution": [
+      1024,
+      1024
+    ],
+    "geometry": "render_contract_evaluated_geometry",
+    "material": "neutral_geometry",
+    "camera_space": "shared_reference_coordinates",
+    "independent_candidate_alignment_or_fit": false,
+    "shared_identical_evidence_for_all_repeats": true
+  },
+  "judge": {
+    "family": "sol_only",
+    "proposed_request_model": "gpt-6.1-sol",
+    "record_returned_model": true,
+    "independent_contexts": 3,
+    "global_provider_concurrency": 5,
+    "stages_per_context": 1,
+    "same_model_and_budget_for_all_contexts": true,
+    "reasoning_budget": "shorter_fixed_budget_to_validate_and_freeze_before_implementation",
+    "target_actual_output_tokens": 1000,
+    "proposed_output_token_limit": 2048,
+    "fallback_to_other_models": false,
+    "maximum_attempts_per_slot": 2,
+    "retry_semantic_disagreement_low_score_or_evidence_request": false,
+    "request_model": "gpt-6.1-sol",
+    "reasoning_effort": "low",
+    "max_output_tokens": 2048,
+    "absolute_attempt_timeout_seconds": 300,
+    "http2": true
+  },
+  "visual_rubric": {
+    "criteria": [
+      "shape_parts",
+      "openings_connections",
+      "surface_cleanliness",
+      "design_details"
+    ],
+    "points_per_criterion": 25,
+    "allowed_points": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "run_score": "sum_of_four_criteria",
+    "aggregate": "median_with_close_pair_else_arithmetic_mean_of_three_valid_run_scores",
+    "representative_explanation": "actual_median_run_when_stable_else_actual_run_nearest_mean; all_three_assessments_retained",
+    "maximum_major_issues_per_run": 3,
+    "criterion_note_character_limit": 120,
+    "issue_note_character_limit": 160,
+    "separate_completion_score": false
+  },
+  "stability": {
+    "required_valid_runs": 3,
+    "minimum_close_pair_count": 1,
+    "close_pair_total_difference_max": 10,
+    "close_pair_per_criterion_difference_max": 5,
+    "warning_total_range_above": 20,
+    "warning_criterion_range_above": 10,
+    "no_close_pair_action": "arithmetic_mean_of_three_valid_runs_with_disagreement_warning",
+    "exact_finding_text_or_signature_equality_required": false
+  },
+  "deterministic_component_weights": {
+    "shape": 0.2,
+    "structure": 0.3,
+    "surface": 0.3,
+    "integrity": 0.2
+  },
+  "aggregation": {
+    "type": "arithmetic_weighted_sum",
+    "machine_weight": 0.5,
+    "visual_weight": 0.5,
+    "raw_final_component_weights": {
+      "shape": 0.1,
+      "structure": 0.15,
+      "surface": 0.15,
+      "integrity": 0.1,
+      "visual": 0.5
+    },
+    "reuse_old_capped_machine_score": false,
+    "inherit_old_global_caps": false
+  },
+  "major_failure_rule": {
+    "enabled": true,
+    "votes_required": 2,
+    "group_by": [
+      "type",
+      "region_id"
+    ],
+    "allowed_types": [
+      "global_shape_failure",
+      "required_part_failure",
+      "opening_connection_failure",
+      "widespread_surface_failure",
+      "widespread_detail_loss"
+    ],
+    "region_ids_from_task_profile": true,
+    "clear_paired_evidence_required": true,
+    "criterion_point_maximum_when_reported": {
+      "global_shape_failure": {
+        "criterion": "shape_parts",
+        "maximum": 10
+      },
+      "required_part_failure": {
+        "criterion": "shape_parts",
+        "maximum": 10
+      },
+      "opening_connection_failure": {
+        "criterion": "openings_connections",
+        "maximum": 10
+      },
+      "widespread_surface_failure": {
+        "criterion": "surface_cleanliness",
+        "maximum": 5
+      },
+      "widespread_detail_loss": {
+        "criterion": "design_details",
+        "maximum": 5
+      }
+    },
+    "self_contradiction_action": "needs_review_without_rescoring_or_semantic_retry",
+    "one_vote_action": "record_minority_observation_without_automatic_cap",
+    "final_score_cap": 59,
+    "status": "proposed_threshold_requires_cross_asset_calibration"
+  },
+  "missing_or_failed_judge_score": null,
+  "formal_scores_modified": true,
+  "vlm_calls_started_by_this_proposal": 0,
+  "proposal_sha256": "d9ad07f07bbfab466043b9bfe4c6bc2f2fad8d97e5125c4b37f799c0ece8e355",
+  "proposal_document_sha256": "85f4c68478fa4ab387ac633cb54a9a70b80aebda47c313e734b794e738116685",
+  "change_authorization": "user: 这两个重试 然后不满足一致就取平均分"
+}

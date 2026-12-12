@@ -1,0 +1,27 @@
+# Harbor settings merged with the task binding. Set the model and provider before running.
+agent:
+  name: codex
+  model_name: gpt-4.1
+  base_url: https://api.openai.com/v1
+  model_api_key_name: OPENAI_API_KEY
+  extra_allowed_hosts:
+    - api.openai.com
+  include_logs: []
+  exclude_logs: []
+
+environment:
+  delete: true
+  stream: false
+  override_cpus: 8
+  override_memory_mb: 16384
+  override_storage_mb: 32768
+
+verifier:
+  include_logs: []
+  exclude_logs: []
+
+artifacts: []
+agent_timeout_multiplier: 1.0
+verifier_timeout_multiplier: 1.0
+environment_build_timeout_multiplier: 1.0
+# Set environment.override_gpus: 1 for the fixed-camera NC Tasks on NVIDIA hosts.

@@ -1,0 +1,17 @@
+# Task data & multi-GB image archive are hosted separately (HF / GHCR)
+tasks/
+images/*.tar.zst
+
+# Python / build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Local runs & secrets
+runs/
+*.secret*
+evaluator-provider.json
+harbor-trial.yaml
+.DS_Store

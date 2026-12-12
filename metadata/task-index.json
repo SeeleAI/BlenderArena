@@ -1,0 +1,2776 @@
+{
+  "schema": "blenderarena.task-index.v1",
+  "task_count": 202,
+  "task_records": [
+    {
+      "case_key": "object-nc-01",
+      "task_name": "Brief-Driven Asset Modeling-1",
+      "task_number": 1,
+      "task_slug": "brief-driven-asset-modeling-1",
+      "domain": "D1",
+      "track": "T1.1",
+      "task_directory": "tasks/D1/T1.1/brief-driven-asset-modeling-1",
+      "evaluator_version": "nc-0.4.0-harbor-v1+nc-fixed-camera-v39",
+      "verifier_import_path": "nc_verifier:NCVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/nc-fixed-camera-v39/runtime/nc_v0_4"
+      ]
+    },
+    {
+      "case_key": "object-nc-02",
+      "task_name": "Brief-Driven Asset Modeling-2",
+      "task_number": 2,
+      "task_slug": "brief-driven-asset-modeling-2",
+      "domain": "D1",
+      "track": "T1.1",
+      "task_directory": "tasks/D1/T1.1/brief-driven-asset-modeling-2",
+      "evaluator_version": "nc-0.4.0-harbor-v1+nc-fixed-camera-v39",
+      "verifier_import_path": "nc_verifier:NCVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/nc-fixed-camera-v39/runtime/nc_v0_4"
+      ]
+    },
+    {
+      "case_key": "object-nc-03",
+      "task_name": "Brief-Driven Asset Modeling-3",
+      "task_number": 3,
+      "task_slug": "brief-driven-asset-modeling-3",
+      "domain": "D1",
+      "track": "T1.1",
+      "task_directory": "tasks/D1/T1.1/brief-driven-asset-modeling-3",
+      "evaluator_version": "nc-0.4.0-harbor-v1+nc-fixed-camera-v39",
+      "verifier_import_path": "nc_verifier:NCVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/nc-fixed-camera-v39/runtime/nc_v0_4"
+      ]
+    },
+    {
+      "case_key": "object-nc-04",
+      "task_name": "Brief-Driven Asset Modeling-4",
+      "task_number": 4,
+      "task_slug": "brief-driven-asset-modeling-4",
+      "domain": "D1",
+      "track": "T1.1",
+      "task_directory": "tasks/D1/T1.1/brief-driven-asset-modeling-4",
+      "evaluator_version": "nc-0.4.0-harbor-v1+nc-fixed-camera-v39",
+      "verifier_import_path": "nc_verifier:NCVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/nc-fixed-camera-v39/runtime/nc_v0_4"
+      ]
+    },
+    {
+      "case_key": "object-nc-05",
+      "task_name": "Brief-Driven Asset Modeling-5",
+      "task_number": 5,
+      "task_slug": "brief-driven-asset-modeling-5",
+      "domain": "D1",
+      "track": "T1.1",
+      "task_directory": "tasks/D1/T1.1/brief-driven-asset-modeling-5",
+      "evaluator_version": "nc-0.4.0-harbor-v1+nc-fixed-camera-v39",
+      "verifier_import_path": "nc_verifier:NCVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/nc-fixed-camera-v39/runtime/nc_v0_4"
+      ]
+    },
+    {
+      "case_key": "object-nc-06",
+      "task_name": "Brief-Driven Asset Modeling-6",
+      "task_number": 6,
+      "task_slug": "brief-driven-asset-modeling-6",
+      "domain": "D1",
+      "track": "T1.1",
+      "task_directory": "tasks/D1/T1.1/brief-driven-asset-modeling-6",
+      "evaluator_version": "nc-0.4.0-harbor-v1+nc-fixed-camera-v39",
+      "verifier_import_path": "nc_verifier:NCVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/nc-fixed-camera-v39/runtime/nc_v0_4"
+      ]
+    },
+    {
+      "case_key": "object-nc-07",
+      "task_name": "Brief-Driven Asset Modeling-7",
+      "task_number": 7,
+      "task_slug": "brief-driven-asset-modeling-7",
+      "domain": "D1",
+      "track": "T1.1",
+      "task_directory": "tasks/D1/T1.1/brief-driven-asset-modeling-7",
+      "evaluator_version": "nc-0.4.0-harbor-v1+nc-fixed-camera-v39",
+      "verifier_import_path": "nc_verifier:NCVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/nc-fixed-camera-v39/runtime/nc_v0_4"
+      ]
+    },
+    {
+      "case_key": "object-nc-08",
+      "task_name": "Brief-Driven Asset Modeling-8",
+      "task_number": 8,
+      "task_slug": "brief-driven-asset-modeling-8",
+      "domain": "D1",
+      "track": "T1.1",
+      "task_directory": "tasks/D1/T1.1/brief-driven-asset-modeling-8",
+      "evaluator_version": "nc-0.4.0-harbor-v1+nc-fixed-camera-v39",
+      "verifier_import_path": "nc_verifier:NCVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/nc-fixed-camera-v39/runtime/nc_v0_4"
+      ]
+    },
+    {
+      "case_key": "object-nc-09",
+      "task_name": "Brief-Driven Asset Modeling-9",
+      "task_number": 9,
+      "task_slug": "brief-driven-asset-modeling-9",
+      "domain": "D1",
+      "track": "T1.1",
+      "task_directory": "tasks/D1/T1.1/brief-driven-asset-modeling-9",
+      "evaluator_version": "nc-0.4.0-harbor-v1+nc-fixed-camera-v39",
+      "verifier_import_path": "nc_verifier:NCVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/nc-fixed-camera-v39/runtime/nc_v0_4"
+      ]
+    },
+    {
+      "case_key": "object-nc-10",
+      "task_name": "Brief-Driven Asset Modeling-10",
+      "task_number": 10,
+      "task_slug": "brief-driven-asset-modeling-10",
+      "domain": "D1",
+      "track": "T1.1",
+      "task_directory": "tasks/D1/T1.1/brief-driven-asset-modeling-10",
+      "evaluator_version": "nc-0.4.0-harbor-v1+nc-fixed-camera-v39",
+      "verifier_import_path": "nc_verifier:NCVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/nc-fixed-camera-v39/runtime/nc_v0_4"
+      ]
+    },
+    {
+      "case_key": "object-nc-11",
+      "task_name": "Brief-Driven Asset Modeling-11",
+      "task_number": 11,
+      "task_slug": "brief-driven-asset-modeling-11",
+      "domain": "D1",
+      "track": "T1.1",
+      "task_directory": "tasks/D1/T1.1/brief-driven-asset-modeling-11",
+      "evaluator_version": "nc-0.4.0-harbor-v1+nc-fixed-camera-v39",
+      "verifier_import_path": "nc_verifier:NCVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/nc-fixed-camera-v39/runtime/nc_v0_4"
+      ]
+    },
+    {
+      "case_key": "object-new-high-02-q01",
+      "task_name": "Single-View 3D Reconstruction-1",
+      "task_number": 1,
+      "task_slug": "single-view-3d-reconstruction-1",
+      "domain": "D1",
+      "track": "T1.2",
+      "task_directory": "tasks/D1/T1.2/single-view-3d-reconstruction-1",
+      "evaluator_version": "provider-luna-v2-en",
+      "verifier_import_path": "provider_packages.verifier:PackageVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/modeling"
+      ]
+    },
+    {
+      "case_key": "object-new-high-02-q02",
+      "task_name": "Single-View 3D Reconstruction-2",
+      "task_number": 2,
+      "task_slug": "single-view-3d-reconstruction-2",
+      "domain": "D1",
+      "track": "T1.2",
+      "task_directory": "tasks/D1/T1.2/single-view-3d-reconstruction-2",
+      "evaluator_version": "provider-luna-v2-en",
+      "verifier_import_path": "provider_packages.verifier:PackageVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/modeling"
+      ]
+    },
+    {
+      "case_key": "object-new-high-02-q03",
+      "task_name": "Single-View 3D Reconstruction-3",
+      "task_number": 3,
+      "task_slug": "single-view-3d-reconstruction-3",
+      "domain": "D1",
+      "track": "T1.2",
+      "task_directory": "tasks/D1/T1.2/single-view-3d-reconstruction-3",
+      "evaluator_version": "provider-luna-v2-en",
+      "verifier_import_path": "provider_packages.verifier:PackageVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/modeling"
+      ]
+    },
+    {
+      "case_key": "object-new-high-02-q04",
+      "task_name": "Single-View 3D Reconstruction-4",
+      "task_number": 4,
+      "task_slug": "single-view-3d-reconstruction-4",
+      "domain": "D1",
+      "track": "T1.2",
+      "task_directory": "tasks/D1/T1.2/single-view-3d-reconstruction-4",
+      "evaluator_version": "provider-luna-v2-en",
+      "verifier_import_path": "provider_packages.verifier:PackageVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/modeling"
+      ]
+    },
+    {
+      "case_key": "object-new-high-02-q05",
+      "task_name": "Single-View 3D Reconstruction-5",
+      "task_number": 5,
+      "task_slug": "single-view-3d-reconstruction-5",
+      "domain": "D1",
+      "track": "T1.2",
+      "task_directory": "tasks/D1/T1.2/single-view-3d-reconstruction-5",
+      "evaluator_version": "provider-luna-v2-en",
+      "verifier_import_path": "provider_packages.verifier:PackageVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/modeling"
+      ]
+    },
+    {
+      "case_key": "object-new-high-02-q13",
+      "task_name": "Single-View 3D Reconstruction-6",
+      "task_number": 6,
+      "task_slug": "single-view-3d-reconstruction-6",
+      "domain": "D1",
+      "track": "T1.2",
+      "task_directory": "tasks/D1/T1.2/single-view-3d-reconstruction-6",
+      "evaluator_version": "provider-luna-v2-en",
+      "verifier_import_path": "provider_packages.verifier:PackageVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/modeling"
+      ]
+    },
+    {
+      "case_key": "scene-ss-02",
+      "task_name": "Single-View 3D Reconstruction-7",
+      "task_number": 7,
+      "task_slug": "single-view-3d-reconstruction-7",
+      "domain": "D1",
+      "track": "T1.2",
+      "task_directory": "tasks/D1/T1.2/single-view-3d-reconstruction-7",
+      "evaluator_version": "scene41-ss-v3-rubric-v1",
+      "verifier_import_path": "scene_verifier_v2:SceneVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/scene/scene-vlm-v2"
+      ]
+    },
+    {
+      "case_key": "scene-ss-03",
+      "task_name": "Single-View 3D Reconstruction-8",
+      "task_number": 8,
+      "task_slug": "single-view-3d-reconstruction-8",
+      "domain": "D1",
+      "track": "T1.2",
+      "task_directory": "tasks/D1/T1.2/single-view-3d-reconstruction-8",
+      "evaluator_version": "scene41-ss-v3-rubric-v1",
+      "verifier_import_path": "scene_verifier_v2:SceneVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/scene/scene-vlm-v2"
+      ]
+    },
+    {
+      "case_key": "scene-ss-06",
+      "task_name": "Single-View 3D Reconstruction-9",
+      "task_number": 9,
+      "task_slug": "single-view-3d-reconstruction-9",
+      "domain": "D1",
+      "track": "T1.2",
+      "task_directory": "tasks/D1/T1.2/single-view-3d-reconstruction-9",
+      "evaluator_version": "scene41-ss-v3-rubric-v1",
+      "verifier_import_path": "scene_verifier_v2:SceneVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/scene/scene-vlm-v2"
+      ]
+    },
+    {
+      "case_key": "scene-ss-10",
+      "task_name": "Single-View 3D Reconstruction-10",
+      "task_number": 10,
+      "task_slug": "single-view-3d-reconstruction-10",
+      "domain": "D1",
+      "track": "T1.2",
+      "task_directory": "tasks/D1/T1.2/single-view-3d-reconstruction-10",
+      "evaluator_version": "scene41-ss-v3-rubric-v1",
+      "verifier_import_path": "scene_verifier_v2:SceneVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/scene/scene-vlm-v2"
+      ]
+    },
+    {
+      "case_key": "scene-ss-11",
+      "task_name": "Single-View 3D Reconstruction-11",
+      "task_number": 11,
+      "task_slug": "single-view-3d-reconstruction-11",
+      "domain": "D1",
+      "track": "T1.2",
+      "task_directory": "tasks/D1/T1.2/single-view-3d-reconstruction-11",
+      "evaluator_version": "scene41-ss-v3-rubric-v1",
+      "verifier_import_path": "scene_verifier_v2:SceneVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/scene/scene-vlm-v2"
+      ]
+    },
+    {
+      "case_key": "scene-ss-19",
+      "task_name": "Single-View 3D Reconstruction-12",
+      "task_number": 12,
+      "task_slug": "single-view-3d-reconstruction-12",
+      "domain": "D1",
+      "track": "T1.2",
+      "task_directory": "tasks/D1/T1.2/single-view-3d-reconstruction-12",
+      "evaluator_version": "scene41-ss-v3-rubric-v1",
+      "verifier_import_path": "scene_verifier_v2:SceneVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/scene/scene-vlm-v2"
+      ]
+    },
+    {
+      "case_key": "object-new-high-03-q01",
+      "task_name": "Multi-View 3D Reconstruction-1",
+      "task_number": 1,
+      "task_slug": "multi-view-3d-reconstruction-1",
+      "domain": "D1",
+      "track": "T1.3",
+      "task_directory": "tasks/D1/T1.3/multi-view-3d-reconstruction-1",
+      "evaluator_version": "provider-luna-v2-en",
+      "verifier_import_path": "provider_packages.verifier:PackageVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/modeling"
+      ]
+    },
+    {
+      "case_key": "object-new-high-03-q02",
+      "task_name": "Multi-View 3D Reconstruction-2",
+      "task_number": 2,
+      "task_slug": "multi-view-3d-reconstruction-2",
+      "domain": "D1",
+      "track": "T1.3",
+      "task_directory": "tasks/D1/T1.3/multi-view-3d-reconstruction-2",
+      "evaluator_version": "provider-luna-v2-en",
+      "verifier_import_path": "provider_packages.verifier:PackageVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/modeling"
+      ]
+    },
+    {
+      "case_key": "object-new-high-03-q03",
+      "task_name": "Multi-View 3D Reconstruction-3",
+      "task_number": 3,
+      "task_slug": "multi-view-3d-reconstruction-3",
+      "domain": "D1",
+      "track": "T1.3",
+      "task_directory": "tasks/D1/T1.3/multi-view-3d-reconstruction-3",
+      "evaluator_version": "provider-luna-v2-en",
+      "verifier_import_path": "provider_packages.verifier:PackageVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/modeling"
+      ]
+    },
+    {
+      "case_key": "object-new-high-03-q05",
+      "task_name": "Multi-View 3D Reconstruction-4",
+      "task_number": 4,
+      "task_slug": "multi-view-3d-reconstruction-4",
+      "domain": "D1",
+      "track": "T1.3",
+      "task_directory": "tasks/D1/T1.3/multi-view-3d-reconstruction-4",
+      "evaluator_version": "provider-luna-v2-en",
+      "verifier_import_path": "provider_packages.verifier:PackageVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/modeling"
+      ]
+    },
+    {
+      "case_key": "object-new-high-03-q06",
+      "task_name": "Multi-View 3D Reconstruction-5",
+      "task_number": 5,
+      "task_slug": "multi-view-3d-reconstruction-5",
+      "domain": "D1",
+      "track": "T1.3",
+      "task_directory": "tasks/D1/T1.3/multi-view-3d-reconstruction-5",
+      "evaluator_version": "provider-luna-v2-en",
+      "verifier_import_path": "provider_packages.verifier:PackageVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/modeling"
+      ]
+    },
+    {
+      "case_key": "object-new-high-03-q15",
+      "task_name": "Multi-View 3D Reconstruction-6",
+      "task_number": 6,
+      "task_slug": "multi-view-3d-reconstruction-6",
+      "domain": "D1",
+      "track": "T1.3",
+      "task_directory": "tasks/D1/T1.3/multi-view-3d-reconstruction-6",
+      "evaluator_version": "provider-luna-v2-en",
+      "verifier_import_path": "provider_packages.verifier:PackageVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/modeling"
+      ]
+    },
+    {
+      "case_key": "object-new-high-03-q16",
+      "task_name": "Multi-View 3D Reconstruction-7",
+      "task_number": 7,
+      "task_slug": "multi-view-3d-reconstruction-7",
+      "domain": "D1",
+      "track": "T1.3",
+      "task_directory": "tasks/D1/T1.3/multi-view-3d-reconstruction-7",
+      "evaluator_version": "provider-luna-v2-en",
+      "verifier_import_path": "provider_packages.verifier:PackageVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/modeling"
+      ]
+    },
+    {
+      "case_key": "object-new-high-03-q17",
+      "task_name": "Multi-View 3D Reconstruction-8",
+      "task_number": 8,
+      "task_slug": "multi-view-3d-reconstruction-8",
+      "domain": "D1",
+      "track": "T1.3",
+      "task_directory": "tasks/D1/T1.3/multi-view-3d-reconstruction-8",
+      "evaluator_version": "provider-luna-v2-en",
+      "verifier_import_path": "provider_packages.verifier:PackageVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/modeling"
+      ]
+    },
+    {
+      "case_key": "object-new-high-03-q18",
+      "task_name": "Multi-View 3D Reconstruction-9",
+      "task_number": 9,
+      "task_slug": "multi-view-3d-reconstruction-9",
+      "domain": "D1",
+      "track": "T1.3",
+      "task_directory": "tasks/D1/T1.3/multi-view-3d-reconstruction-9",
+      "evaluator_version": "provider-luna-v2-en",
+      "verifier_import_path": "provider_packages.verifier:PackageVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/modeling"
+      ]
+    },
+    {
+      "case_key": "object-new-high-03-q21",
+      "task_name": "Multi-View 3D Reconstruction-10",
+      "task_number": 10,
+      "task_slug": "multi-view-3d-reconstruction-10",
+      "domain": "D1",
+      "track": "T1.3",
+      "task_directory": "tasks/D1/T1.3/multi-view-3d-reconstruction-10",
+      "evaluator_version": "provider-luna-v2-en",
+      "verifier_import_path": "provider_packages.verifier:PackageVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/modeling"
+      ]
+    },
+    {
+      "case_key": "object-new-high-03-q24",
+      "task_name": "Multi-View 3D Reconstruction-11",
+      "task_number": 11,
+      "task_slug": "multi-view-3d-reconstruction-11",
+      "domain": "D1",
+      "track": "T1.3",
+      "task_directory": "tasks/D1/T1.3/multi-view-3d-reconstruction-11",
+      "evaluator_version": "provider-luna-v2-en",
+      "verifier_import_path": "provider_packages.verifier:PackageVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/modeling"
+      ]
+    },
+    {
+      "case_key": "object-edit-prod-01",
+      "task_name": "Instruction-Driven Shape Editing-1",
+      "task_number": 1,
+      "task_slug": "instruction-driven-shape-editing-1",
+      "domain": "D1",
+      "track": "T1.4",
+      "task_directory": "tasks/D1/T1.4/instruction-driven-shape-editing-1",
+      "evaluator_version": "production-mesh-v1.2",
+      "verifier_import_path": "mesh_verifier:MeshVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/mesh_edit_v1_2"
+      ]
+    },
+    {
+      "case_key": "object-edit-prod-02",
+      "task_name": "Instruction-Driven Shape Editing-2",
+      "task_number": 2,
+      "task_slug": "instruction-driven-shape-editing-2",
+      "domain": "D1",
+      "track": "T1.4",
+      "task_directory": "tasks/D1/T1.4/instruction-driven-shape-editing-2",
+      "evaluator_version": "production-mesh-v1.2",
+      "verifier_import_path": "mesh_verifier:MeshVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/mesh_edit_v1_2"
+      ]
+    },
+    {
+      "case_key": "object-edit-prod-03",
+      "task_name": "Instruction-Driven Shape Editing-3",
+      "task_number": 3,
+      "task_slug": "instruction-driven-shape-editing-3",
+      "domain": "D1",
+      "track": "T1.4",
+      "task_directory": "tasks/D1/T1.4/instruction-driven-shape-editing-3",
+      "evaluator_version": "production-mesh-v1.2",
+      "verifier_import_path": "mesh_verifier:MeshVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/mesh_edit_v1_2"
+      ]
+    },
+    {
+      "case_key": "object-new-edit-01-q1",
+      "task_name": "Instruction-Driven Shape Editing-4",
+      "task_number": 4,
+      "task_slug": "instruction-driven-shape-editing-4",
+      "domain": "D1",
+      "track": "T1.4",
+      "task_directory": "tasks/D1/T1.4/instruction-driven-shape-editing-4",
+      "evaluator_version": "provider-luna-v2-en",
+      "verifier_import_path": "provider_packages.verifier:PackageVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/modeling"
+      ]
+    },
+    {
+      "case_key": "object-new-edit-01-q2",
+      "task_name": "Instruction-Driven Shape Editing-5",
+      "task_number": 5,
+      "task_slug": "instruction-driven-shape-editing-5",
+      "domain": "D1",
+      "track": "T1.4",
+      "task_directory": "tasks/D1/T1.4/instruction-driven-shape-editing-5",
+      "evaluator_version": "provider-luna-v2-en",
+      "verifier_import_path": "provider_packages.verifier:PackageVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/modeling"
+      ]
+    },
+    {
+      "case_key": "object-new-edit-01-q3",
+      "task_name": "Instruction-Driven Shape Editing-6",
+      "task_number": 6,
+      "task_slug": "instruction-driven-shape-editing-6",
+      "domain": "D1",
+      "track": "T1.4",
+      "task_directory": "tasks/D1/T1.4/instruction-driven-shape-editing-6",
+      "evaluator_version": "provider-luna-v2-en",
+      "verifier_import_path": "provider_packages.verifier:PackageVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/modeling"
+      ]
+    },
+    {
+      "case_key": "object-new-edit-01-q5",
+      "task_name": "Instruction-Driven Shape Editing-7",
+      "task_number": 7,
+      "task_slug": "instruction-driven-shape-editing-7",
+      "domain": "D1",
+      "track": "T1.4",
+      "task_directory": "tasks/D1/T1.4/instruction-driven-shape-editing-7",
+      "evaluator_version": "provider-luna-v2-en",
+      "verifier_import_path": "provider_packages.verifier:PackageVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/modeling"
+      ]
+    },
+    {
+      "case_key": "object-new-edit-01-q6",
+      "task_name": "Instruction-Driven Shape Editing-8",
+      "task_number": 8,
+      "task_slug": "instruction-driven-shape-editing-8",
+      "domain": "D1",
+      "track": "T1.4",
+      "task_directory": "tasks/D1/T1.4/instruction-driven-shape-editing-8",
+      "evaluator_version": "provider-luna-v2-en",
+      "verifier_import_path": "provider_packages.verifier:PackageVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/modeling"
+      ]
+    },
+    {
+      "case_key": "object-scan-repair-clean-01-high",
+      "task_name": "3D Scan Cleanup & Restoration-1",
+      "task_number": 1,
+      "task_slug": "3d-scan-cleanup-and-restoration-1",
+      "domain": "D2",
+      "track": "T2.1",
+      "task_directory": "tasks/D2/T2.1/3d-scan-cleanup-and-restoration-1",
+      "evaluator_version": "scan-repair-v3-sol3-20261117.3",
+      "verifier_import_path": "sr3.verifier:ScanRepairVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/scan-repair-v3.3/runtime"
+      ]
+    },
+    {
+      "case_key": "object-scan-repair-clean-01-low",
+      "task_name": "3D Scan Cleanup & Restoration-2",
+      "task_number": 2,
+      "task_slug": "3d-scan-cleanup-and-restoration-2",
+      "domain": "D2",
+      "track": "T2.1",
+      "task_directory": "tasks/D2/T2.1/3d-scan-cleanup-and-restoration-2",
+      "evaluator_version": "scan-repair-v3-sol3-20261117.3",
+      "verifier_import_path": "sr3.verifier:ScanRepairVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/scan-repair-v3.3/runtime"
+      ]
+    },
+    {
+      "case_key": "object-scan-repair-clean-02-low",
+      "task_name": "3D Scan Cleanup & Restoration-3",
+      "task_number": 3,
+      "task_slug": "3d-scan-cleanup-and-restoration-3",
+      "domain": "D2",
+      "track": "T2.1",
+      "task_directory": "tasks/D2/T2.1/3d-scan-cleanup-and-restoration-3",
+      "evaluator_version": "scan-repair-v3-sol3-20261117.3",
+      "verifier_import_path": "sr3.verifier:ScanRepairVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/scan-repair-v3.3/runtime"
+      ]
+    },
+    {
+      "case_key": "object-scan-repair-clean-02-mid",
+      "task_name": "3D Scan Cleanup & Restoration-4",
+      "task_number": 4,
+      "task_slug": "3d-scan-cleanup-and-restoration-4",
+      "domain": "D2",
+      "track": "T2.1",
+      "task_directory": "tasks/D2/T2.1/3d-scan-cleanup-and-restoration-4",
+      "evaluator_version": "scan-repair-v3-sol3-20261117.3",
+      "verifier_import_path": "sr3.verifier:ScanRepairVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/scan-repair-v3.3/runtime"
+      ]
+    },
+    {
+      "case_key": "object-scan-repair-clean-03-low",
+      "task_name": "3D Scan Cleanup & Restoration-5",
+      "task_number": 5,
+      "task_slug": "3d-scan-cleanup-and-restoration-5",
+      "domain": "D2",
+      "track": "T2.1",
+      "task_directory": "tasks/D2/T2.1/3d-scan-cleanup-and-restoration-5",
+      "evaluator_version": "scan-repair-v3-sol3-20261117.3",
+      "verifier_import_path": "sr3.verifier:ScanRepairVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/scan-repair-v3.3/runtime"
+      ]
+    },
+    {
+      "case_key": "object-scan-repair-clean-03-mid",
+      "task_name": "3D Scan Cleanup & Restoration-6",
+      "task_number": 6,
+      "task_slug": "3d-scan-cleanup-and-restoration-6",
+      "domain": "D2",
+      "track": "T2.1",
+      "task_directory": "tasks/D2/T2.1/3d-scan-cleanup-and-restoration-6",
+      "evaluator_version": "scan-repair-v3-sol3-20261117.3",
+      "verifier_import_path": "sr3.verifier:ScanRepairVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/scan-repair-v3.3/runtime"
+      ]
+    },
+    {
+      "case_key": "object-scan-repair-clean-04-mid",
+      "task_name": "3D Scan Cleanup & Restoration-7",
+      "task_number": 7,
+      "task_slug": "3d-scan-cleanup-and-restoration-7",
+      "domain": "D2",
+      "track": "T2.1",
+      "task_directory": "tasks/D2/T2.1/3d-scan-cleanup-and-restoration-7",
+      "evaluator_version": "scan-repair-v3-sol3-20261117.3",
+      "verifier_import_path": "sr3.verifier:ScanRepairVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/scan-repair-v3.3/runtime"
+      ]
+    },
+    {
+      "case_key": "object-scan-repair-clean-05-high",
+      "task_name": "3D Scan Cleanup & Restoration-8",
+      "task_number": 8,
+      "task_slug": "3d-scan-cleanup-and-restoration-8",
+      "domain": "D2",
+      "track": "T2.1",
+      "task_directory": "tasks/D2/T2.1/3d-scan-cleanup-and-restoration-8",
+      "evaluator_version": "scan-repair-v3-sol3-20261117.3",
+      "verifier_import_path": "sr3.verifier:ScanRepairVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/scan-repair-v3.3/runtime"
+      ]
+    },
+    {
+      "case_key": "object-scan-repair-clean-07-mid",
+      "task_name": "3D Scan Cleanup & Restoration-9",
+      "task_number": 9,
+      "task_slug": "3d-scan-cleanup-and-restoration-9",
+      "domain": "D2",
+      "track": "T2.1",
+      "task_directory": "tasks/D2/T2.1/3d-scan-cleanup-and-restoration-9",
+      "evaluator_version": "scan-repair-v3-sol3-20261117.3",
+      "verifier_import_path": "sr3.verifier:ScanRepairVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/scan-repair-v3.3/runtime"
+      ]
+    },
+    {
+      "case_key": "object-scan-repair-clean-08-high",
+      "task_name": "3D Scan Cleanup & Restoration-10",
+      "task_number": 10,
+      "task_slug": "3d-scan-cleanup-and-restoration-10",
+      "domain": "D2",
+      "track": "T2.1",
+      "task_directory": "tasks/D2/T2.1/3d-scan-cleanup-and-restoration-10",
+      "evaluator_version": "scan-repair-v3-sol3-20261117.3",
+      "verifier_import_path": "sr3.verifier:ScanRepairVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/scan-repair-v3.3/runtime"
+      ]
+    },
+    {
+      "case_key": "object-topo-repair-01-v3",
+      "task_name": "Topological Integrity Repair-1",
+      "task_number": 1,
+      "task_slug": "topological-integrity-repair-1",
+      "domain": "D2",
+      "track": "T2.2",
+      "task_directory": "tasks/D2/T2.2/topological-integrity-repair-1",
+      "evaluator_version": "topology-spatial-multifault-v2.0",
+      "verifier_import_path": null,
+      "shared_runtime_refs": [
+        "shared_evaluators/object/continuation_legacy_20261114_v2"
+      ]
+    },
+    {
+      "case_key": "object-topo-repair-02-v3",
+      "task_name": "Topological Integrity Repair-2",
+      "task_number": 2,
+      "task_slug": "topological-integrity-repair-2",
+      "domain": "D2",
+      "track": "T2.2",
+      "task_directory": "tasks/D2/T2.2/topological-integrity-repair-2",
+      "evaluator_version": "topology-spatial-multifault-v2.0",
+      "verifier_import_path": null,
+      "shared_runtime_refs": [
+        "shared_evaluators/object/continuation_legacy_20261114_v2"
+      ]
+    },
+    {
+      "case_key": "object-topo-repair-03-v3",
+      "task_name": "Topological Integrity Repair-3",
+      "task_number": 3,
+      "task_slug": "topological-integrity-repair-3",
+      "domain": "D2",
+      "track": "T2.2",
+      "task_directory": "tasks/D2/T2.2/topological-integrity-repair-3",
+      "evaluator_version": "topology-spatial-multifault-v2.0",
+      "verifier_import_path": null,
+      "shared_runtime_refs": [
+        "shared_evaluators/object/continuation_legacy_20261114_v2"
+      ]
+    },
+    {
+      "case_key": "object-topo-repair-04-v3",
+      "task_name": "Topological Integrity Repair-4",
+      "task_number": 4,
+      "task_slug": "topological-integrity-repair-4",
+      "domain": "D2",
+      "track": "T2.2",
+      "task_directory": "tasks/D2/T2.2/topological-integrity-repair-4",
+      "evaluator_version": "topology-spatial-multifault-v2.0",
+      "verifier_import_path": null,
+      "shared_runtime_refs": [
+        "shared_evaluators/object/continuation_legacy_20261114_v2"
+      ]
+    },
+    {
+      "case_key": "object-topo-repair-05-v3",
+      "task_name": "Topological Integrity Repair-5",
+      "task_number": 5,
+      "task_slug": "topological-integrity-repair-5",
+      "domain": "D2",
+      "track": "T2.2",
+      "task_directory": "tasks/D2/T2.2/topological-integrity-repair-5",
+      "evaluator_version": "artifact-hierarchy-v42",
+      "verifier_import_path": null,
+      "shared_runtime_refs": [
+        "shared_evaluators/object/artifact-hierarchy-v42/runtime"
+      ]
+    },
+    {
+      "case_key": "object-topo-repair-06-v3",
+      "task_name": "Topological Integrity Repair-6",
+      "task_number": 6,
+      "task_slug": "topological-integrity-repair-6",
+      "domain": "D2",
+      "track": "T2.2",
+      "task_directory": "tasks/D2/T2.2/topological-integrity-repair-6",
+      "evaluator_version": "topology-spatial-multifault-v2.0",
+      "verifier_import_path": null,
+      "shared_runtime_refs": [
+        "shared_evaluators/object/continuation_legacy_20261114_v2"
+      ]
+    },
+    {
+      "case_key": "object-topo-repair-07-v3",
+      "task_name": "Topological Integrity Repair-7",
+      "task_number": 7,
+      "task_slug": "topological-integrity-repair-7",
+      "domain": "D2",
+      "track": "T2.2",
+      "task_directory": "tasks/D2/T2.2/topological-integrity-repair-7",
+      "evaluator_version": "topology-spatial-multifault-v2.0",
+      "verifier_import_path": null,
+      "shared_runtime_refs": [
+        "shared_evaluators/object/continuation_legacy_20261114_v2"
+      ]
+    },
+    {
+      "case_key": "object-topo-repair-08-v3",
+      "task_name": "Topological Integrity Repair-8",
+      "task_number": 8,
+      "task_slug": "topological-integrity-repair-8",
+      "domain": "D2",
+      "track": "T2.2",
+      "task_directory": "tasks/D2/T2.2/topological-integrity-repair-8",
+      "evaluator_version": "topology-spatial-multifault-v2.0",
+      "verifier_import_path": null,
+      "shared_runtime_refs": [
+        "shared_evaluators/object/continuation_legacy_20261114_v2"
+      ]
+    },
+    {
+      "case_key": "object-topo-repair-09-v3",
+      "task_name": "Topological Integrity Repair-9",
+      "task_number": 9,
+      "task_slug": "topological-integrity-repair-9",
+      "domain": "D2",
+      "track": "T2.2",
+      "task_directory": "tasks/D2/T2.2/topological-integrity-repair-9",
+      "evaluator_version": "artifact-hierarchy-v42",
+      "verifier_import_path": null,
+      "shared_runtime_refs": [
+        "shared_evaluators/object/artifact-hierarchy-v42/runtime"
+      ]
+    },
+    {
+      "case_key": "object-topo-repair-10-v3",
+      "task_name": "Topological Integrity Repair-10",
+      "task_number": 10,
+      "task_slug": "topological-integrity-repair-10",
+      "domain": "D2",
+      "track": "T2.2",
+      "task_directory": "tasks/D2/T2.2/topological-integrity-repair-10",
+      "evaluator_version": "topology-spatial-multifault-v2.0",
+      "verifier_import_path": null,
+      "shared_runtime_refs": [
+        "shared_evaluators/object/continuation_legacy_20261114_v2"
+      ]
+    },
+    {
+      "case_key": "character-l3-3d-03--case-003-zombie--ref-v9-20261110",
+      "task_name": "Topology-Preserving Surface Repair-1",
+      "task_number": 1,
+      "task_slug": "topology-preserving-surface-repair-1",
+      "domain": "D2",
+      "track": "T2.3",
+      "task_directory": "tasks/D2/T2.3/topology-preserving-surface-repair-1",
+      "evaluator_version": "l303-geometry-v5.1-control-vertex-clean-height-uv-tolerance",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l3-3d-03--case-003-zombie-no-reference--no-ref-v9-20261110",
+      "task_name": "Topology-Preserving Surface Repair-2",
+      "task_number": 2,
+      "task_slug": "topology-preserving-surface-repair-2",
+      "domain": "D2",
+      "track": "T2.3",
+      "task_directory": "tasks/D2/T2.3/topology-preserving-surface-repair-2",
+      "evaluator_version": "l303-geometry-v5.1-control-vertex-clean-height-uv-tolerance",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l3-3d-03--case-004-astronaut--ref-v9-20261110",
+      "task_name": "Topology-Preserving Surface Repair-3",
+      "task_number": 3,
+      "task_slug": "topology-preserving-surface-repair-3",
+      "domain": "D2",
+      "track": "T2.3",
+      "task_directory": "tasks/D2/T2.3/topology-preserving-surface-repair-3",
+      "evaluator_version": "l303-geometry-v5.1-control-vertex-clean-height-uv-tolerance",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l3-3d-03--case-004-astronaut-no-reference--no-ref-v9-20261110",
+      "task_name": "Topology-Preserving Surface Repair-4",
+      "task_number": 4,
+      "task_slug": "topology-preserving-surface-repair-4",
+      "domain": "D2",
+      "track": "T2.3",
+      "task_directory": "tasks/D2/T2.3/topology-preserving-surface-repair-4",
+      "evaluator_version": "l303-geometry-v5.1-control-vertex-clean-height-uv-tolerance",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l3-3d-03--case-007-eve-v5--ref-v9-20261110",
+      "task_name": "Topology-Preserving Surface Repair-5",
+      "task_number": 5,
+      "task_slug": "topology-preserving-surface-repair-5",
+      "domain": "D2",
+      "track": "T2.3",
+      "task_directory": "tasks/D2/T2.3/topology-preserving-surface-repair-5",
+      "evaluator_version": "l303-geometry-v5.1-control-vertex-clean-height-uv-tolerance",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l3-3d-03--case-007-eve-v5-no-reference--no-ref-v9-20261110",
+      "task_name": "Topology-Preserving Surface Repair-6",
+      "task_number": 6,
+      "task_slug": "topology-preserving-surface-repair-6",
+      "domain": "D2",
+      "track": "T2.3",
+      "task_directory": "tasks/D2/T2.3/topology-preserving-surface-repair-6",
+      "evaluator_version": "l303-geometry-v5.1-control-vertex-clean-height-uv-tolerance",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l3-3d-03--case-013-stacey-cc0--ref-v9-20261110",
+      "task_name": "Topology-Preserving Surface Repair-7",
+      "task_number": 7,
+      "task_slug": "topology-preserving-surface-repair-7",
+      "domain": "D2",
+      "track": "T2.3",
+      "task_directory": "tasks/D2/T2.3/topology-preserving-surface-repair-7",
+      "evaluator_version": "l303-geometry-v5.1-control-vertex-clean-height-uv-tolerance",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l3-3d-03--case-013-stacey-cc0-no-reference--no-ref-v9-20261110",
+      "task_name": "Topology-Preserving Surface Repair-8",
+      "task_number": 8,
+      "task_slug": "topology-preserving-surface-repair-8",
+      "domain": "D2",
+      "track": "T2.3",
+      "task_directory": "tasks/D2/T2.3/topology-preserving-surface-repair-8",
+      "evaluator_version": "l303-geometry-v5.1-control-vertex-clean-height-uv-tolerance",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l3-3d-03--case-016-knight-sword--ref-v9-20261110",
+      "task_name": "Topology-Preserving Surface Repair-9",
+      "task_number": 9,
+      "task_slug": "topology-preserving-surface-repair-9",
+      "domain": "D2",
+      "track": "T2.3",
+      "task_directory": "tasks/D2/T2.3/topology-preserving-surface-repair-9",
+      "evaluator_version": "l303-geometry-v5.1-control-vertex-clean-height-uv-tolerance",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l3-3d-03--case-016-knight-sword-no-reference--no-ref-v9-20261110",
+      "task_name": "Topology-Preserving Surface Repair-10",
+      "task_number": 10,
+      "task_slug": "topology-preserving-surface-repair-10",
+      "domain": "D2",
+      "track": "T2.3",
+      "task_directory": "tasks/D2/T2.3/topology-preserving-surface-repair-10",
+      "evaluator_version": "l303-geometry-v5.1-control-vertex-clean-height-uv-tolerance",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "object-bake-analyzer-01",
+      "task_name": "Retopology & LOD Optimization-1",
+      "task_number": 1,
+      "task_slug": "retopology-and-lod-optimization-1",
+      "domain": "D2",
+      "track": "T2.4",
+      "task_directory": "tasks/D2/T2.4/retopology-and-lod-optimization-1",
+      "evaluator_version": "lod-general-v3",
+      "verifier_import_path": "continuation_verifier:PendingVLMVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/continuation_legacy_20261114_v2"
+      ]
+    },
+    {
+      "case_key": "object-geo-lod-01-v3",
+      "task_name": "Retopology & LOD Optimization-2",
+      "task_number": 2,
+      "task_slug": "retopology-and-lod-optimization-2",
+      "domain": "D2",
+      "track": "T2.4",
+      "task_directory": "tasks/D2/T2.4/retopology-and-lod-optimization-2",
+      "evaluator_version": "artifact-hierarchy-v42",
+      "verifier_import_path": "lod_general_verifier:GeneralLODVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/artifact-hierarchy-v42/runtime/lod_general_v3_20261117"
+      ]
+    },
+    {
+      "case_key": "object-geo-lod-02-v3",
+      "task_name": "Retopology & LOD Optimization-3",
+      "task_number": 3,
+      "task_slug": "retopology-and-lod-optimization-3",
+      "domain": "D2",
+      "track": "T2.4",
+      "task_directory": "tasks/D2/T2.4/retopology-and-lod-optimization-3",
+      "evaluator_version": "artifact-hierarchy-v42",
+      "verifier_import_path": "lod_general_verifier:GeneralLODVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/artifact-hierarchy-v42/runtime/lod_general_v3_20261117"
+      ]
+    },
+    {
+      "case_key": "object-geo-lod-03-v3",
+      "task_name": "Retopology & LOD Optimization-4",
+      "task_number": 4,
+      "task_slug": "retopology-and-lod-optimization-4",
+      "domain": "D2",
+      "track": "T2.4",
+      "task_directory": "tasks/D2/T2.4/retopology-and-lod-optimization-4",
+      "evaluator_version": "lod-use-scale-v3.0",
+      "verifier_import_path": "lod_general_verifier:GeneralLODVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/lod-general-v3"
+      ]
+    },
+    {
+      "case_key": "object-geo-lod-04-v3",
+      "task_name": "Retopology & LOD Optimization-5",
+      "task_number": 5,
+      "task_slug": "retopology-and-lod-optimization-5",
+      "domain": "D2",
+      "track": "T2.4",
+      "task_directory": "tasks/D2/T2.4/retopology-and-lod-optimization-5",
+      "evaluator_version": "lod-use-scale-v3.0",
+      "verifier_import_path": "lod_general_verifier:GeneralLODVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/lod-general-v3"
+      ]
+    },
+    {
+      "case_key": "object-geo-lod-05-v3",
+      "task_name": "Retopology & LOD Optimization-6",
+      "task_number": 6,
+      "task_slug": "retopology-and-lod-optimization-6",
+      "domain": "D2",
+      "track": "T2.4",
+      "task_directory": "tasks/D2/T2.4/retopology-and-lod-optimization-6",
+      "evaluator_version": "artifact-hierarchy-v42",
+      "verifier_import_path": "lod_general_verifier:GeneralLODVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/artifact-hierarchy-v42/runtime/lod_general_v3_20261117"
+      ]
+    },
+    {
+      "case_key": "object-geo-lod-06-v3",
+      "task_name": "Retopology & LOD Optimization-7",
+      "task_number": 7,
+      "task_slug": "retopology-and-lod-optimization-7",
+      "domain": "D2",
+      "track": "T2.4",
+      "task_directory": "tasks/D2/T2.4/retopology-and-lod-optimization-7",
+      "evaluator_version": "lod-use-scale-v3.0",
+      "verifier_import_path": "lod_general_verifier:GeneralLODVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/lod-general-v3"
+      ]
+    },
+    {
+      "case_key": "object-lod-worklight-01-v3",
+      "task_name": "Retopology & LOD Optimization-8",
+      "task_number": 8,
+      "task_slug": "retopology-and-lod-optimization-8",
+      "domain": "D2",
+      "track": "T2.4",
+      "task_directory": "tasks/D2/T2.4/retopology-and-lod-optimization-8",
+      "evaluator_version": "lod-use-scale-v3.0",
+      "verifier_import_path": "lod_general_verifier:GeneralLODVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/lod-general-v3"
+      ]
+    },
+    {
+      "case_key": "object-hero-04-atlas",
+      "task_name": "UV Unwrapping & Atlas Packing-1",
+      "task_number": 1,
+      "task_slug": "uv-unwrapping-and-atlas-packing-1",
+      "domain": "D3",
+      "track": "T3.1",
+      "task_directory": "tasks/D3/T3.1/uv-unwrapping-and-atlas-packing-1",
+      "evaluator_version": "provider-external66",
+      "verifier_import_path": "provider_external66.judges:ExternalVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-uv-camera-01",
+      "task_name": "UV Unwrapping & Atlas Packing-2",
+      "task_number": 2,
+      "task_slug": "uv-unwrapping-and-atlas-packing-2",
+      "domain": "D3",
+      "track": "T3.1",
+      "task_directory": "tasks/D3/T3.1/uv-unwrapping-and-atlas-packing-2",
+      "evaluator_version": "uv-camera-outcome-1.1",
+      "verifier_import_path": "provider_external66.judges:ExternalVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-uv-hero-01",
+      "task_name": "UV Unwrapping & Atlas Packing-3",
+      "task_number": 3,
+      "task_slug": "uv-unwrapping-and-atlas-packing-3",
+      "domain": "D3",
+      "track": "T3.1",
+      "task_directory": "tasks/D3/T3.1/uv-unwrapping-and-atlas-packing-3",
+      "evaluator_version": "provider-external66",
+      "verifier_import_path": "provider_external66.judges:ExternalVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-uv-travelbag-01",
+      "task_name": "UV Unwrapping & Atlas Packing-4",
+      "task_number": 4,
+      "task_slug": "uv-unwrapping-and-atlas-packing-4",
+      "domain": "D3",
+      "track": "T3.1",
+      "task_directory": "tasks/D3/T3.1/uv-unwrapping-and-atlas-packing-4",
+      "evaluator_version": "uv-production-1.2",
+      "verifier_import_path": "provider_external66.judges:ExternalVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-uvr-01-polaroid-low",
+      "task_name": "UV Unwrapping & Atlas Packing-5",
+      "task_number": 5,
+      "task_slug": "uv-unwrapping-and-atlas-packing-5",
+      "domain": "D3",
+      "track": "T3.1",
+      "task_directory": "tasks/D3/T3.1/uv-unwrapping-and-atlas-packing-5",
+      "evaluator_version": "material-uv-repair-1.1",
+      "verifier_import_path": null,
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-uvr-02-treasurechest-low",
+      "task_name": "UV Unwrapping & Atlas Packing-6",
+      "task_number": 6,
+      "task_slug": "uv-unwrapping-and-atlas-packing-6",
+      "domain": "D3",
+      "track": "T3.1",
+      "task_directory": "tasks/D3/T3.1/uv-unwrapping-and-atlas-packing-6",
+      "evaluator_version": "material-uv-repair-1.1",
+      "verifier_import_path": null,
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-uvr-03-guitar-middle",
+      "task_name": "UV Unwrapping & Atlas Packing-7",
+      "task_number": 7,
+      "task_slug": "uv-unwrapping-and-atlas-packing-7",
+      "domain": "D3",
+      "track": "T3.1",
+      "task_directory": "tasks/D3/T3.1/uv-unwrapping-and-atlas-packing-7",
+      "evaluator_version": "material-uv-repair-1.1",
+      "verifier_import_path": null,
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-uvr-04-briefcase-low",
+      "task_name": "UV Unwrapping & Atlas Packing-8",
+      "task_number": 8,
+      "task_slug": "uv-unwrapping-and-atlas-packing-8",
+      "domain": "D3",
+      "track": "T3.1",
+      "task_directory": "tasks/D3/T3.1/uv-unwrapping-and-atlas-packing-8",
+      "evaluator_version": "material-uv-repair-1.1",
+      "verifier_import_path": null,
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-uvr-05-retrotv-middle",
+      "task_name": "UV Unwrapping & Atlas Packing-9",
+      "task_number": 9,
+      "task_slug": "uv-unwrapping-and-atlas-packing-9",
+      "domain": "D3",
+      "track": "T3.1",
+      "task_directory": "tasks/D3/T3.1/uv-unwrapping-and-atlas-packing-9",
+      "evaluator_version": "material-uv-repair-1.1",
+      "verifier_import_path": null,
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-uvr-07-balustervase-high",
+      "task_name": "UV Unwrapping & Atlas Packing-10",
+      "task_number": 10,
+      "task_slug": "uv-unwrapping-and-atlas-packing-10",
+      "domain": "D3",
+      "track": "T3.1",
+      "task_directory": "tasks/D3/T3.1/uv-unwrapping-and-atlas-packing-10",
+      "evaluator_version": "material-uv-repair-1.1",
+      "verifier_import_path": null,
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-uvr-08-robot-middle",
+      "task_name": "UV Unwrapping & Atlas Packing-11",
+      "task_number": 11,
+      "task_slug": "uv-unwrapping-and-atlas-packing-11",
+      "domain": "D3",
+      "track": "T3.1",
+      "task_directory": "tasks/D3/T3.1/uv-unwrapping-and-atlas-packing-11",
+      "evaluator_version": "material-uv-repair-1.1",
+      "verifier_import_path": null,
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-mat-02-campinglamp-pbr-v2",
+      "task_name": "PBR Material & Surface Shading-1",
+      "task_number": 1,
+      "task_slug": "pbr-material-and-surface-shading-1",
+      "domain": "D3",
+      "track": "T3.2",
+      "task_directory": "tasks/D3/T3.2/pbr-material-and-surface-shading-1",
+      "evaluator_version": "campinglamp-pbr-from-scratch-v2",
+      "verifier_import_path": "authored_verifier:AuthoredPBRVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/pbr_authoring_v2"
+      ]
+    },
+    {
+      "case_key": "object-mat-03-armchair-pbr-v2",
+      "task_name": "PBR Material & Surface Shading-2",
+      "task_number": 2,
+      "task_slug": "pbr-material-and-surface-shading-2",
+      "domain": "D3",
+      "track": "T3.2",
+      "task_directory": "tasks/D3/T3.2/pbr-material-and-surface-shading-2",
+      "evaluator_version": "armchair-pbr-from-scratch-v2",
+      "verifier_import_path": "authored_verifier:AuthoredPBRVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/pbr_authoring_v2"
+      ]
+    },
+    {
+      "case_key": "object-mat-04-frenchpress-pbr-v2",
+      "task_name": "PBR Material & Surface Shading-3",
+      "task_number": 3,
+      "task_slug": "pbr-material-and-surface-shading-3",
+      "domain": "D3",
+      "track": "T3.2",
+      "task_directory": "tasks/D3/T3.2/pbr-material-and-surface-shading-3",
+      "evaluator_version": "artifact-hierarchy-v42",
+      "verifier_import_path": "authored_verifier:AuthoredPBRVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/artifact-hierarchy-v42/runtime/pbr_authoring_v2"
+      ]
+    },
+    {
+      "case_key": "object-mat-05-sofa-pbr-v2",
+      "task_name": "PBR Material & Surface Shading-4",
+      "task_number": 4,
+      "task_slug": "pbr-material-and-surface-shading-4",
+      "domain": "D3",
+      "track": "T3.2",
+      "task_directory": "tasks/D3/T3.2/pbr-material-and-surface-shading-4",
+      "evaluator_version": "artifact-hierarchy-v42",
+      "verifier_import_path": "pbr_verifier:PBRVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/artifact-hierarchy-v42/runtime/pbr_v2"
+      ]
+    },
+    {
+      "case_key": "object-mat-07-vintageradio-middle",
+      "task_name": "PBR Material & Surface Shading-5",
+      "task_number": 5,
+      "task_slug": "pbr-material-and-surface-shading-5",
+      "domain": "D3",
+      "track": "T3.2",
+      "task_directory": "tasks/D3/T3.2/pbr-material-and-surface-shading-5",
+      "evaluator_version": "material-uv-repair-1.1",
+      "verifier_import_path": null,
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-new-obj-12-q4",
+      "task_name": "PBR Material & Surface Shading-6",
+      "task_number": 6,
+      "task_slug": "pbr-material-and-surface-shading-6",
+      "domain": "D3",
+      "track": "T3.2",
+      "task_directory": "tasks/D3/T3.2/pbr-material-and-surface-shading-6",
+      "evaluator_version": "provider-external66",
+      "verifier_import_path": "provider_external66.judges:ExternalVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-new-obj-12-q9",
+      "task_name": "PBR Material & Surface Shading-7",
+      "task_number": 7,
+      "task_slug": "pbr-material-and-surface-shading-7",
+      "domain": "D3",
+      "track": "T3.2",
+      "task_directory": "tasks/D3/T3.2/pbr-material-and-surface-shading-7",
+      "evaluator_version": "q9-functional-material-v2",
+      "verifier_import_path": "provider_external66.judges:ExternalVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-shading-helmet-01",
+      "task_name": "PBR Material & Surface Shading-8",
+      "task_number": 8,
+      "task_slug": "pbr-material-and-surface-shading-8",
+      "domain": "D3",
+      "track": "T3.2",
+      "task_directory": "tasks/D3/T3.2/pbr-material-and-surface-shading-8",
+      "evaluator_version": "shading-helmet-outcome-1.1",
+      "verifier_import_path": "provider_external66.judges:ExternalVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-texture-travelbag-01-v2",
+      "task_name": "PBR Material & Surface Shading-9",
+      "task_number": 9,
+      "task_slug": "pbr-material-and-surface-shading-9",
+      "domain": "D3",
+      "track": "T3.2",
+      "task_directory": "tasks/D3/T3.2/pbr-material-and-surface-shading-9",
+      "evaluator_version": "Texture-TravelBag-01-v2-author-package",
+      "verifier_import_path": "provider_external66.judges:ExternalVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-hero-02-assembly",
+      "task_name": "Part-to-Whole Rigid Assembly-1",
+      "task_number": 1,
+      "task_slug": "part-to-whole-rigid-assembly-1",
+      "domain": "D4",
+      "track": "T4.1",
+      "task_directory": "tasks/D4/T4.1/part-to-whole-rigid-assembly-1",
+      "evaluator_version": "assembly_v21_continuous_geometry_review",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "object-hero-02-assembly-high",
+      "task_name": "Part-to-Whole Rigid Assembly-2",
+      "task_number": 2,
+      "task_slug": "part-to-whole-rigid-assembly-2",
+      "domain": "D4",
+      "track": "T4.1",
+      "task_directory": "tasks/D4/T4.1/part-to-whole-rigid-assembly-2",
+      "evaluator_version": "assembly_v21_continuous_geometry_review",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "object-hero-02-assembly-xhigh",
+      "task_name": "Part-to-Whole Rigid Assembly-3",
+      "task_number": 3,
+      "task_slug": "part-to-whole-rigid-assembly-3",
+      "domain": "D4",
+      "track": "T4.1",
+      "task_directory": "tasks/D4/T4.1/part-to-whole-rigid-assembly-3",
+      "evaluator_version": "assembly_v21_continuous_geometry_review",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "object-q1-reauth-asm-01",
+      "task_name": "Part-to-Whole Rigid Assembly-4",
+      "task_number": 4,
+      "task_slug": "part-to-whole-rigid-assembly-4",
+      "domain": "D4",
+      "track": "T4.1",
+      "task_directory": "tasks/D4/T4.1/part-to-whole-rigid-assembly-4",
+      "evaluator_version": "assembly_v21_continuous_geometry_review",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "object-q1-reauth-asm-01-high",
+      "task_name": "Part-to-Whole Rigid Assembly-5",
+      "task_number": 5,
+      "task_slug": "part-to-whole-rigid-assembly-5",
+      "domain": "D4",
+      "track": "T4.1",
+      "task_directory": "tasks/D4/T4.1/part-to-whole-rigid-assembly-5",
+      "evaluator_version": "assembly_v21_continuous_geometry_review",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "object-q1-reauth-asm-01-mid-anon",
+      "task_name": "Part-to-Whole Rigid Assembly-6",
+      "task_number": 6,
+      "task_slug": "part-to-whole-rigid-assembly-6",
+      "domain": "D4",
+      "track": "T4.1",
+      "task_directory": "tasks/D4/T4.1/part-to-whole-rigid-assembly-6",
+      "evaluator_version": "assembly_v21_continuous_geometry_review",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "object-q1-reauth-asm-01-xhigh",
+      "task_name": "Part-to-Whole Rigid Assembly-7",
+      "task_number": 7,
+      "task_slug": "part-to-whole-rigid-assembly-7",
+      "domain": "D4",
+      "track": "T4.1",
+      "task_directory": "tasks/D4/T4.1/part-to-whole-rigid-assembly-7",
+      "evaluator_version": "assembly_v21_continuous_geometry_review",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "object-q10-reauth-asm-10",
+      "task_name": "Part-to-Whole Rigid Assembly-8",
+      "task_number": 8,
+      "task_slug": "part-to-whole-rigid-assembly-8",
+      "domain": "D4",
+      "track": "T4.1",
+      "task_directory": "tasks/D4/T4.1/part-to-whole-rigid-assembly-8",
+      "evaluator_version": "assembly_v21_continuous_geometry_review",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "object-q2-reauth-asm-02",
+      "task_name": "Part-to-Whole Rigid Assembly-9",
+      "task_number": 9,
+      "task_slug": "part-to-whole-rigid-assembly-9",
+      "domain": "D4",
+      "track": "T4.1",
+      "task_directory": "tasks/D4/T4.1/part-to-whole-rigid-assembly-9",
+      "evaluator_version": "assembly_v21_continuous_geometry_review",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "object-q4-reauth-asm-04",
+      "task_name": "Part-to-Whole Rigid Assembly-10",
+      "task_number": 10,
+      "task_slug": "part-to-whole-rigid-assembly-10",
+      "domain": "D4",
+      "track": "T4.1",
+      "task_directory": "tasks/D4/T4.1/part-to-whole-rigid-assembly-10",
+      "evaluator_version": "assembly_v21_continuous_geometry_review",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "object-q4-reauth-asm-04-high",
+      "task_name": "Part-to-Whole Rigid Assembly-11",
+      "task_number": 11,
+      "task_slug": "part-to-whole-rigid-assembly-11",
+      "domain": "D4",
+      "track": "T4.1",
+      "task_directory": "tasks/D4/T4.1/part-to-whole-rigid-assembly-11",
+      "evaluator_version": "assembly_v21_continuous_geometry_review",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "scene-rse-01",
+      "task_name": "Relational Scene Layout Editing-1",
+      "task_number": 1,
+      "task_slug": "relational-scene-layout-editing-1",
+      "domain": "D4",
+      "track": "T4.2",
+      "task_directory": "tasks/D4/T4.2/relational-scene-layout-editing-1",
+      "evaluator_version": "t42-local-credit-v4-20261117",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "scene-rse-04",
+      "task_name": "Relational Scene Layout Editing-2",
+      "task_number": 2,
+      "task_slug": "relational-scene-layout-editing-2",
+      "domain": "D4",
+      "track": "T4.2",
+      "task_directory": "tasks/D4/T4.2/relational-scene-layout-editing-2",
+      "evaluator_version": "t42-local-credit-v4-20261117",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "scene-rse-06",
+      "task_name": "Relational Scene Layout Editing-3",
+      "task_number": 3,
+      "task_slug": "relational-scene-layout-editing-3",
+      "domain": "D4",
+      "track": "T4.2",
+      "task_directory": "tasks/D4/T4.2/relational-scene-layout-editing-3",
+      "evaluator_version": "t42-local-credit-v4-20261117",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "scene-rse-07",
+      "task_name": "Relational Scene Layout Editing-4",
+      "task_number": 4,
+      "task_slug": "relational-scene-layout-editing-4",
+      "domain": "D4",
+      "track": "T4.2",
+      "task_directory": "tasks/D4/T4.2/relational-scene-layout-editing-4",
+      "evaluator_version": "t42-local-credit-v4-20261117",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "scene-s3-05",
+      "task_name": "Relational Scene Layout Editing-5",
+      "task_number": 5,
+      "task_slug": "relational-scene-layout-editing-5",
+      "domain": "D4",
+      "track": "T4.2",
+      "task_directory": "tasks/D4/T4.2/relational-scene-layout-editing-5",
+      "evaluator_version": "t42-local-credit-v4-20261117",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "scene-s3-06",
+      "task_name": "Relational Scene Layout Editing-6",
+      "task_number": 6,
+      "task_slug": "relational-scene-layout-editing-6",
+      "domain": "D4",
+      "track": "T4.2",
+      "task_directory": "tasks/D4/T4.2/relational-scene-layout-editing-6",
+      "evaluator_version": "t42-local-credit-v4-20261117",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "scene-s3-12",
+      "task_name": "Relational Scene Layout Editing-7",
+      "task_number": 7,
+      "task_slug": "relational-scene-layout-editing-7",
+      "domain": "D4",
+      "track": "T4.2",
+      "task_directory": "tasks/D4/T4.2/relational-scene-layout-editing-7",
+      "evaluator_version": "t42-local-credit-v4-20261117",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "scene-s3-13",
+      "task_name": "Relational Scene Layout Editing-8",
+      "task_number": 8,
+      "task_slug": "relational-scene-layout-editing-8",
+      "domain": "D4",
+      "track": "T4.2",
+      "task_directory": "tasks/D4/T4.2/relational-scene-layout-editing-8",
+      "evaluator_version": "t42-local-credit-v4-20261117",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "character-l0-3d-06--case-001-quaternius-male",
+      "task_name": "Skeleton Articulation & Fitting-1",
+      "task_number": 1,
+      "task_slug": "skeleton-articulation-and-fitting-1",
+      "domain": "D5",
+      "track": "T5.1",
+      "task_directory": "tasks/D5/T5.1/skeleton-articulation-and-fitting-1",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-06--case-002-spartan-armour",
+      "task_name": "Skeleton Articulation & Fitting-2",
+      "task_number": 2,
+      "task_slug": "skeleton-articulation-and-fitting-2",
+      "domain": "D5",
+      "track": "T5.1",
+      "task_directory": "tasks/D5/T5.1/skeleton-articulation-and-fitting-2",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-06--case-003-zombie",
+      "task_name": "Skeleton Articulation & Fitting-3",
+      "task_number": 3,
+      "task_slug": "skeleton-articulation-and-fitting-3",
+      "domain": "D5",
+      "track": "T5.1",
+      "task_directory": "tasks/D5/T5.1/skeleton-articulation-and-fitting-3",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-06--case-004-astronaut",
+      "task_name": "Skeleton Articulation & Fitting-4",
+      "task_number": 4,
+      "task_slug": "skeleton-articulation-and-fitting-4",
+      "domain": "D5",
+      "track": "T5.1",
+      "task_directory": "tasks/D5/T5.1/skeleton-articulation-and-fitting-4",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-06--case-006-kenney-survivor",
+      "task_name": "Skeleton Articulation & Fitting-5",
+      "task_number": 5,
+      "task_slug": "skeleton-articulation-and-fitting-5",
+      "domain": "D5",
+      "track": "T5.1",
+      "task_directory": "tasks/D5/T5.1/skeleton-articulation-and-fitting-5",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-06--case-007-eve-v5",
+      "task_name": "Skeleton Articulation & Fitting-6",
+      "task_number": 6,
+      "task_slug": "skeleton-articulation-and-fitting-6",
+      "domain": "D5",
+      "track": "T5.1",
+      "task_directory": "tasks/D5/T5.1/skeleton-articulation-and-fitting-6",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-06--case-013-stacey-cc0",
+      "task_name": "Skeleton Articulation & Fitting-7",
+      "task_number": 7,
+      "task_slug": "skeleton-articulation-and-fitting-7",
+      "domain": "D5",
+      "track": "T5.1",
+      "task_directory": "tasks/D5/T5.1/skeleton-articulation-and-fitting-7",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-06--case-016-knight-sword",
+      "task_name": "Skeleton Articulation & Fitting-8",
+      "task_number": 8,
+      "task_slug": "skeleton-articulation-and-fitting-8",
+      "domain": "D5",
+      "track": "T5.1",
+      "task_directory": "tasks/D5/T5.1/skeleton-articulation-and-fitting-8",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-06--case-017-rogue-crossbow",
+      "task_name": "Skeleton Articulation & Fitting-9",
+      "task_number": 9,
+      "task_slug": "skeleton-articulation-and-fitting-9",
+      "domain": "D5",
+      "track": "T5.1",
+      "task_directory": "tasks/D5/T5.1/skeleton-articulation-and-fitting-9",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-06--case-019-mage-staff",
+      "task_name": "Skeleton Articulation & Fitting-10",
+      "task_number": 10,
+      "task_slug": "skeleton-articulation-and-fitting-10",
+      "domain": "D5",
+      "track": "T5.1",
+      "task_directory": "tasks/D5/T5.1/skeleton-articulation-and-fitting-10",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-07--case-001-quaternius-male",
+      "task_name": "Skinning & Weight Binding-1",
+      "task_number": 1,
+      "task_slug": "skinning-and-weight-binding-1",
+      "domain": "D5",
+      "track": "T5.2",
+      "task_directory": "tasks/D5/T5.2/skinning-and-weight-binding-1",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-07--case-002-spartan-armour",
+      "task_name": "Skinning & Weight Binding-2",
+      "task_number": 2,
+      "task_slug": "skinning-and-weight-binding-2",
+      "domain": "D5",
+      "track": "T5.2",
+      "task_directory": "tasks/D5/T5.2/skinning-and-weight-binding-2",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-07--case-003-zombie",
+      "task_name": "Skinning & Weight Binding-3",
+      "task_number": 3,
+      "task_slug": "skinning-and-weight-binding-3",
+      "domain": "D5",
+      "track": "T5.2",
+      "task_directory": "tasks/D5/T5.2/skinning-and-weight-binding-3",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-07--case-004-astronaut",
+      "task_name": "Skinning & Weight Binding-4",
+      "task_number": 4,
+      "task_slug": "skinning-and-weight-binding-4",
+      "domain": "D5",
+      "track": "T5.2",
+      "task_directory": "tasks/D5/T5.2/skinning-and-weight-binding-4",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-07--case-006-kenney-survivor",
+      "task_name": "Skinning & Weight Binding-5",
+      "task_number": 5,
+      "task_slug": "skinning-and-weight-binding-5",
+      "domain": "D5",
+      "track": "T5.2",
+      "task_directory": "tasks/D5/T5.2/skinning-and-weight-binding-5",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-07--case-007-eve-v5",
+      "task_name": "Skinning & Weight Binding-6",
+      "task_number": 6,
+      "task_slug": "skinning-and-weight-binding-6",
+      "domain": "D5",
+      "track": "T5.2",
+      "task_directory": "tasks/D5/T5.2/skinning-and-weight-binding-6",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-07--case-013-stacey-cc0",
+      "task_name": "Skinning & Weight Binding-7",
+      "task_number": 7,
+      "task_slug": "skinning-and-weight-binding-7",
+      "domain": "D5",
+      "track": "T5.2",
+      "task_directory": "tasks/D5/T5.2/skinning-and-weight-binding-7",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-07--case-016-knight-sword",
+      "task_name": "Skinning & Weight Binding-8",
+      "task_number": 8,
+      "task_slug": "skinning-and-weight-binding-8",
+      "domain": "D5",
+      "track": "T5.2",
+      "task_directory": "tasks/D5/T5.2/skinning-and-weight-binding-8",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-07--case-017-rogue-crossbow",
+      "task_name": "Skinning & Weight Binding-9",
+      "task_number": 9,
+      "task_slug": "skinning-and-weight-binding-9",
+      "domain": "D5",
+      "track": "T5.2",
+      "task_directory": "tasks/D5/T5.2/skinning-and-weight-binding-9",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-07--case-019-mage-staff",
+      "task_name": "Skinning & Weight Binding-10",
+      "task_number": 10,
+      "task_slug": "skinning-and-weight-binding-10",
+      "domain": "D5",
+      "track": "T5.2",
+      "task_directory": "tasks/D5/T5.2/skinning-and-weight-binding-10",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l1-3d-03--case-001-quaternius-male",
+      "task_name": "End-to-End Deformable Rigging-1",
+      "task_number": 1,
+      "task_slug": "end-to-end-deformable-rigging-1",
+      "domain": "D5",
+      "track": "T5.3",
+      "task_directory": "tasks/D5/T5.3/end-to-end-deformable-rigging-1",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l1-3d-03--case-002-zombie",
+      "task_name": "End-to-End Deformable Rigging-2",
+      "task_number": 2,
+      "task_slug": "end-to-end-deformable-rigging-2",
+      "domain": "D5",
+      "track": "T5.3",
+      "task_directory": "tasks/D5/T5.3/end-to-end-deformable-rigging-2",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l1-3d-03--case-003-kaykit-knight",
+      "task_name": "End-to-End Deformable Rigging-3",
+      "task_number": 3,
+      "task_slug": "end-to-end-deformable-rigging-3",
+      "domain": "D5",
+      "track": "T5.3",
+      "task_directory": "tasks/D5/T5.3/end-to-end-deformable-rigging-3",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l1-3d-03--case-004-spartan-armour-mkv",
+      "task_name": "End-to-End Deformable Rigging-4",
+      "task_number": 4,
+      "task_slug": "end-to-end-deformable-rigging-4",
+      "domain": "D5",
+      "track": "T5.3",
+      "task_directory": "tasks/D5/T5.3/end-to-end-deformable-rigging-4",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l1-3d-03--case-005-astronaut",
+      "task_name": "End-to-End Deformable Rigging-5",
+      "task_number": 5,
+      "task_slug": "end-to-end-deformable-rigging-5",
+      "domain": "D5",
+      "track": "T5.3",
+      "task_directory": "tasks/D5/T5.3/end-to-end-deformable-rigging-5",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l1-3d-03--case-007-kenney-survivor",
+      "task_name": "End-to-End Deformable Rigging-6",
+      "task_number": 6,
+      "task_slug": "end-to-end-deformable-rigging-6",
+      "domain": "D5",
+      "track": "T5.3",
+      "task_directory": "tasks/D5/T5.3/end-to-end-deformable-rigging-6",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l1-3d-03--case-008-eve-v5",
+      "task_name": "End-to-End Deformable Rigging-7",
+      "task_number": 7,
+      "task_slug": "end-to-end-deformable-rigging-7",
+      "domain": "D5",
+      "track": "T5.3",
+      "task_directory": "tasks/D5/T5.3/end-to-end-deformable-rigging-7",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l1-3d-03--case-014-stacey-cc0",
+      "task_name": "End-to-End Deformable Rigging-8",
+      "task_number": 8,
+      "task_slug": "end-to-end-deformable-rigging-8",
+      "domain": "D5",
+      "track": "T5.3",
+      "task_directory": "tasks/D5/T5.3/end-to-end-deformable-rigging-8",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l1-3d-03--case-017-rogue-crossbow",
+      "task_name": "End-to-End Deformable Rigging-9",
+      "task_number": 9,
+      "task_slug": "end-to-end-deformable-rigging-9",
+      "domain": "D5",
+      "track": "T5.3",
+      "task_directory": "tasks/D5/T5.3/end-to-end-deformable-rigging-9",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l1-3d-03--case-019-mage-staff",
+      "task_name": "End-to-End Deformable Rigging-10",
+      "task_number": 10,
+      "task_slug": "end-to-end-deformable-rigging-10",
+      "domain": "D5",
+      "track": "T5.3",
+      "task_directory": "tasks/D5/T5.3/end-to-end-deformable-rigging-10",
+      "evaluator_version": "shared-character-deform-v3",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-08-v1--case-001-ual1-walk-to-quaternius-male--a30-20261111",
+      "task_name": "Cross-Skeleton Motion Retargeting-1",
+      "task_number": 1,
+      "task_slug": "cross-skeleton-motion-retargeting-1",
+      "domain": "D6",
+      "track": "T6.1",
+      "task_directory": "tasks/D6/T6.1/cross-skeleton-motion-retargeting-1",
+      "evaluator_version": "retarget-v22-required-components-product-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-08-v1--case-003-ual2-zombie-scratch-to-zombie--a30-20261111",
+      "task_name": "Cross-Skeleton Motion Retargeting-2",
+      "task_number": 2,
+      "task_slug": "cross-skeleton-motion-retargeting-2",
+      "domain": "D6",
+      "track": "T6.1",
+      "task_directory": "tasks/D6/T6.1/cross-skeleton-motion-retargeting-2",
+      "evaluator_version": "retarget-v22-required-components-product-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-08-v1--case-004-ual2-climb-to-astronaut--a30-20261111",
+      "task_name": "Cross-Skeleton Motion Retargeting-3",
+      "task_number": 3,
+      "task_slug": "cross-skeleton-motion-retargeting-3",
+      "domain": "D6",
+      "track": "T6.1",
+      "task_directory": "tasks/D6/T6.1/cross-skeleton-motion-retargeting-3",
+      "evaluator_version": "retarget-v22-required-components-product-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-08-v1--case-005-ual1-punch-to-mita--a30-20261111",
+      "task_name": "Cross-Skeleton Motion Retargeting-4",
+      "task_number": 4,
+      "task_slug": "cross-skeleton-motion-retargeting-4",
+      "domain": "D6",
+      "track": "T6.1",
+      "task_directory": "tasks/D6/T6.1/cross-skeleton-motion-retargeting-4",
+      "evaluator_version": "retarget-v22-required-components-product-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-08-v2--case-001-ual1-walk-to-quaternius-male--a30-20261111",
+      "task_name": "Cross-Skeleton Motion Retargeting-5",
+      "task_number": 5,
+      "task_slug": "cross-skeleton-motion-retargeting-5",
+      "domain": "D6",
+      "track": "T6.1",
+      "task_directory": "tasks/D6/T6.1/cross-skeleton-motion-retargeting-5",
+      "evaluator_version": "retarget-v22-required-components-product-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-08-v2--case-003-ual2-zombie-scratch-to-zombie--a30-20261111",
+      "task_name": "Cross-Skeleton Motion Retargeting-6",
+      "task_number": 6,
+      "task_slug": "cross-skeleton-motion-retargeting-6",
+      "domain": "D6",
+      "track": "T6.1",
+      "task_directory": "tasks/D6/T6.1/cross-skeleton-motion-retargeting-6",
+      "evaluator_version": "retarget-v22-required-components-product-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-08-v2--case-004-ual2-climb-to-astronaut--a30-20261111",
+      "task_name": "Cross-Skeleton Motion Retargeting-7",
+      "task_number": 7,
+      "task_slug": "cross-skeleton-motion-retargeting-7",
+      "domain": "D6",
+      "track": "T6.1",
+      "task_directory": "tasks/D6/T6.1/cross-skeleton-motion-retargeting-7",
+      "evaluator_version": "retarget-v22-required-components-product-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-08-v2--case-005-ual1-punch-to-mita--a30-20261111",
+      "task_name": "Cross-Skeleton Motion Retargeting-8",
+      "task_number": 8,
+      "task_slug": "cross-skeleton-motion-retargeting-8",
+      "domain": "D6",
+      "track": "T6.1",
+      "task_directory": "tasks/D6/T6.1/cross-skeleton-motion-retargeting-8",
+      "evaluator_version": "retarget-v22-required-components-product-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-08-v3--case-001-ual1-walk-to-quaternius-male--a30-20261111",
+      "task_name": "Cross-Skeleton Motion Retargeting-9",
+      "task_number": 9,
+      "task_slug": "cross-skeleton-motion-retargeting-9",
+      "domain": "D6",
+      "track": "T6.1",
+      "task_directory": "tasks/D6/T6.1/cross-skeleton-motion-retargeting-9",
+      "evaluator_version": "retarget-v22-required-components-product-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-08-v3--case-003-ual2-zombie-scratch-to-zombie--a30-20261111",
+      "task_name": "Cross-Skeleton Motion Retargeting-10",
+      "task_number": 10,
+      "task_slug": "cross-skeleton-motion-retargeting-10",
+      "domain": "D6",
+      "track": "T6.1",
+      "task_directory": "tasks/D6/T6.1/cross-skeleton-motion-retargeting-10",
+      "evaluator_version": "retarget-v22-required-components-product-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-08-v3--case-004-ual2-climb-to-astronaut--a30-20261111",
+      "task_name": "Cross-Skeleton Motion Retargeting-11",
+      "task_number": 11,
+      "task_slug": "cross-skeleton-motion-retargeting-11",
+      "domain": "D6",
+      "track": "T6.1",
+      "task_directory": "tasks/D6/T6.1/cross-skeleton-motion-retargeting-11",
+      "evaluator_version": "retarget-v22-required-components-product-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-08-v3--case-005-ual1-punch-to-mita--a30-20261111",
+      "task_name": "Cross-Skeleton Motion Retargeting-12",
+      "task_number": 12,
+      "task_slug": "cross-skeleton-motion-retargeting-12",
+      "domain": "D6",
+      "track": "T6.1",
+      "task_directory": "tasks/D6/T6.1/cross-skeleton-motion-retargeting-12",
+      "evaluator_version": "retarget-v22-required-components-product-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l3-3d-17--case-005-sword-heavy-combo-to-knight--a30-20261111",
+      "task_name": "Motion Sequence Repair & Transfer-1",
+      "task_number": 1,
+      "task_slug": "motion-sequence-repair-and-transfer-1",
+      "domain": "D6",
+      "track": "T6.2",
+      "task_directory": "tasks/D6/T6.2/motion-sequence-repair-and-transfer-1",
+      "evaluator_version": "l317-motion-focus-v9-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l3-3d-17--case-006-climbup-1m-to-rogue--a30-20261111",
+      "task_name": "Motion Sequence Repair & Transfer-2",
+      "task_number": 2,
+      "task_slug": "motion-sequence-repair-and-transfer-2",
+      "domain": "D6",
+      "track": "T6.2",
+      "task_directory": "tasks/D6/T6.2/motion-sequence-repair-and-transfer-2",
+      "evaluator_version": "l317-motion-focus-v9-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l3-3d-17--case-007-farm-harvest-to-barbarian--a30-20261111",
+      "task_name": "Motion Sequence Repair & Transfer-3",
+      "task_number": 3,
+      "task_slug": "motion-sequence-repair-and-transfer-3",
+      "domain": "D6",
+      "track": "T6.2",
+      "task_directory": "tasks/D6/T6.2/motion-sequence-repair-and-transfer-3",
+      "evaluator_version": "l317-motion-focus-v9-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l3-3d-17--case-008-fixing-kneeling-to-mage--a30-20261111",
+      "task_name": "Motion Sequence Repair & Transfer-4",
+      "task_number": 4,
+      "task_slug": "motion-sequence-repair-and-transfer-4",
+      "domain": "D6",
+      "track": "T6.2",
+      "task_directory": "tasks/D6/T6.2/motion-sequence-repair-and-transfer-4",
+      "evaluator_version": "l317-motion-focus-v9-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l3-3d-17--case-010-punch-jab-to-rogue--a30-20261111",
+      "task_name": "Motion Sequence Repair & Transfer-5",
+      "task_number": 5,
+      "task_slug": "motion-sequence-repair-and-transfer-5",
+      "domain": "D6",
+      "track": "T6.2",
+      "task_directory": "tasks/D6/T6.2/motion-sequence-repair-and-transfer-5",
+      "evaluator_version": "l317-motion-focus-v9-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l3-3d-17--case-012-push-loop-to-knight--a30-20261111",
+      "task_name": "Motion Sequence Repair & Transfer-6",
+      "task_number": 6,
+      "task_slug": "motion-sequence-repair-and-transfer-6",
+      "domain": "D6",
+      "track": "T6.2",
+      "task_directory": "tasks/D6/T6.2/motion-sequence-repair-and-transfer-6",
+      "evaluator_version": "l317-motion-focus-v9-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l3-3d-17--case-014-jump-start-to-rogue--a30-20261111",
+      "task_name": "Motion Sequence Repair & Transfer-7",
+      "task_number": 7,
+      "task_slug": "motion-sequence-repair-and-transfer-7",
+      "domain": "D6",
+      "track": "T6.2",
+      "task_directory": "tasks/D6/T6.2/motion-sequence-repair-and-transfer-7",
+      "evaluator_version": "l317-motion-focus-v9-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l3-3d-17--case-018-swim-fwd-loop-to-mage--a30-20261111",
+      "task_name": "Motion Sequence Repair & Transfer-8",
+      "task_number": 8,
+      "task_slug": "motion-sequence-repair-and-transfer-8",
+      "domain": "D6",
+      "track": "T6.2",
+      "task_directory": "tasks/D6/T6.2/motion-sequence-repair-and-transfer-8",
+      "evaluator_version": "l317-motion-focus-v9-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l3-3d-17--case-022-death01-to-barbarian--a30-20261111",
+      "task_name": "Motion Sequence Repair & Transfer-9",
+      "task_number": 9,
+      "task_slug": "motion-sequence-repair-and-transfer-9",
+      "domain": "D6",
+      "track": "T6.2",
+      "task_directory": "tasks/D6/T6.2/motion-sequence-repair-and-transfer-9",
+      "evaluator_version": "l317-motion-focus-v9-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l3-3d-17--case-024-roll-to-mage--a30-20261111",
+      "task_name": "Motion Sequence Repair & Transfer-10",
+      "task_number": 10,
+      "task_slug": "motion-sequence-repair-and-transfer-10",
+      "domain": "D6",
+      "track": "T6.2",
+      "task_directory": "tasks/D6/T6.2/motion-sequence-repair-and-transfer-10",
+      "evaluator_version": "l317-motion-focus-v9-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l1-3d-10--case-004-knight-sword-from-zero--a30-20261111",
+      "task_name": "Playable Character & Socket Integration-1",
+      "task_number": 1,
+      "task_slug": "playable-character-and-socket-integration-1",
+      "domain": "D6",
+      "track": "T6.3",
+      "task_directory": "tasks/D6/T6.3/playable-character-and-socket-integration-1",
+      "evaluator_version": "l110-motion-focus-v8-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l1-3d-10--case-006-mage-staff-from-zero--a30-20261111",
+      "task_name": "Playable Character & Socket Integration-2",
+      "task_number": 2,
+      "task_slug": "playable-character-and-socket-integration-2",
+      "domain": "D6",
+      "track": "T6.3",
+      "task_directory": "tasks/D6/T6.3/playable-character-and-socket-integration-2",
+      "evaluator_version": "l110-motion-focus-v8-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l1-3d-10--case-008-knight-crouch-from-zero--a30-20261111",
+      "task_name": "Playable Character & Socket Integration-3",
+      "task_number": 3,
+      "task_slug": "playable-character-and-socket-integration-3",
+      "domain": "D6",
+      "track": "T6.3",
+      "task_directory": "tasks/D6/T6.3/playable-character-and-socket-integration-3",
+      "evaluator_version": "l110-motion-focus-v8-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l1-3d-10--case-009-knight-jump-land-from-zero--a30-20261111",
+      "task_name": "Playable Character & Socket Integration-4",
+      "task_number": 4,
+      "task_slug": "playable-character-and-socket-integration-4",
+      "domain": "D6",
+      "track": "T6.3",
+      "task_directory": "tasks/D6/T6.3/playable-character-and-socket-integration-4",
+      "evaluator_version": "l110-motion-focus-v8-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l1-3d-10--case-011-rogue-reload-from-zero--a30-20261111",
+      "task_name": "Playable Character & Socket Integration-5",
+      "task_number": 5,
+      "task_slug": "playable-character-and-socket-integration-5",
+      "domain": "D6",
+      "track": "T6.3",
+      "task_directory": "tasks/D6/T6.3/playable-character-and-socket-integration-5",
+      "evaluator_version": "l110-motion-focus-v8-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l1-3d-10--case-012-rogue-aim-from-zero--a30-20261111",
+      "task_name": "Playable Character & Socket Integration-6",
+      "task_number": 6,
+      "task_slug": "playable-character-and-socket-integration-6",
+      "domain": "D6",
+      "track": "T6.3",
+      "task_directory": "tasks/D6/T6.3/playable-character-and-socket-integration-6",
+      "evaluator_version": "l110-motion-focus-v8-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l1-3d-10--case-014-rogue-interact-from-zero--a30-20261111",
+      "task_name": "Playable Character & Socket Integration-7",
+      "task_number": 7,
+      "task_slug": "playable-character-and-socket-integration-7",
+      "domain": "D6",
+      "track": "T6.3",
+      "task_directory": "tasks/D6/T6.3/playable-character-and-socket-integration-7",
+      "evaluator_version": "l110-motion-focus-v8-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l1-3d-10--case-018-mage-kneeling-from-zero--a30-20261111",
+      "task_name": "Playable Character & Socket Integration-8",
+      "task_number": 8,
+      "task_slug": "playable-character-and-socket-integration-8",
+      "domain": "D6",
+      "track": "T6.3",
+      "task_directory": "tasks/D6/T6.3/playable-character-and-socket-integration-8",
+      "evaluator_version": "l110-motion-focus-v8-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l1-3d-10--case-020-barbarian-roll-from-zero--a30-20261111",
+      "task_name": "Playable Character & Socket Integration-9",
+      "task_number": 9,
+      "task_slug": "playable-character-and-socket-integration-9",
+      "domain": "D6",
+      "track": "T6.3",
+      "task_directory": "tasks/D6/T6.3/playable-character-and-socket-integration-9",
+      "evaluator_version": "l110-motion-focus-v8-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "character-l1-3d-10--case-022-barbarian-jog-from-zero--a30-20261111",
+      "task_name": "Playable Character & Socket Integration-10",
+      "task_number": 10,
+      "task_slug": "playable-character-and-socket-integration-10",
+      "domain": "D6",
+      "track": "T6.3",
+      "task_directory": "tasks/D6/T6.3/playable-character-and-socket-integration-10",
+      "evaluator_version": "l110-motion-focus-v8-30deg-2026-11-11",
+      "verifier_import_path": "character_runtime.verifier:CharacterVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/character/runtime"
+      ]
+    },
+    {
+      "case_key": "object-asset-exchange-a01",
+      "task_name": "Asset Standardization & Exchange-1",
+      "task_number": 1,
+      "task_slug": "asset-standardization-and-exchange-1",
+      "domain": "D7",
+      "track": "T7.1",
+      "task_directory": "tasks/D7/T7.1/asset-standardization-and-exchange-1",
+      "evaluator_version": "provider-external66",
+      "verifier_import_path": "provider_external66.judges:ExternalVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-asset-exchange-a03",
+      "task_name": "Asset Standardization & Exchange-2",
+      "task_number": 2,
+      "task_slug": "asset-standardization-and-exchange-2",
+      "domain": "D7",
+      "track": "T7.1",
+      "task_directory": "tasks/D7/T7.1/asset-standardization-and-exchange-2",
+      "evaluator_version": "provider-external66",
+      "verifier_import_path": "provider_external66.judges:ExternalVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-asset-exchange-a04",
+      "task_name": "Asset Standardization & Exchange-3",
+      "task_number": 3,
+      "task_slug": "asset-standardization-and-exchange-3",
+      "domain": "D7",
+      "track": "T7.1",
+      "task_directory": "tasks/D7/T7.1/asset-standardization-and-exchange-3",
+      "evaluator_version": "provider-external66",
+      "verifier_import_path": "provider_external66.judges:ExternalVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-asset-exchange-a05",
+      "task_name": "Asset Standardization & Exchange-4",
+      "task_number": 4,
+      "task_slug": "asset-standardization-and-exchange-4",
+      "domain": "D7",
+      "track": "T7.1",
+      "task_directory": "tasks/D7/T7.1/asset-standardization-and-exchange-4",
+      "evaluator_version": "provider-external66",
+      "verifier_import_path": "provider_external66.judges:ExternalVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-asset-exchange-a07",
+      "task_name": "Asset Standardization & Exchange-5",
+      "task_number": 5,
+      "task_slug": "asset-standardization-and-exchange-5",
+      "domain": "D7",
+      "track": "T7.1",
+      "task_directory": "tasks/D7/T7.1/asset-standardization-and-exchange-5",
+      "evaluator_version": "provider-external66",
+      "verifier_import_path": "provider_external66.judges:ExternalVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-asset-exchange-b01",
+      "task_name": "Asset Standardization & Exchange-6",
+      "task_number": 6,
+      "task_slug": "asset-standardization-and-exchange-6",
+      "domain": "D7",
+      "track": "T7.1",
+      "task_directory": "tasks/D7/T7.1/asset-standardization-and-exchange-6",
+      "evaluator_version": "provider-external66",
+      "verifier_import_path": "provider_external66.judges:ExternalVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-asset-exchange-b05",
+      "task_name": "Asset Standardization & Exchange-7",
+      "task_number": 7,
+      "task_slug": "asset-standardization-and-exchange-7",
+      "domain": "D7",
+      "track": "T7.1",
+      "task_directory": "tasks/D7/T7.1/asset-standardization-and-exchange-7",
+      "evaluator_version": "provider-external66",
+      "verifier_import_path": "provider_external66.judges:ExternalVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-asset-exchange-b06",
+      "task_name": "Asset Standardization & Exchange-8",
+      "task_number": 8,
+      "task_slug": "asset-standardization-and-exchange-8",
+      "domain": "D7",
+      "track": "T7.1",
+      "task_directory": "tasks/D7/T7.1/asset-standardization-and-exchange-8",
+      "evaluator_version": "provider-external66",
+      "verifier_import_path": "provider_external66.judges:ExternalVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-asset-exchange-h03",
+      "task_name": "Asset Standardization & Exchange-9",
+      "task_number": 9,
+      "task_slug": "asset-standardization-and-exchange-9",
+      "domain": "D7",
+      "track": "T7.1",
+      "task_directory": "tasks/D7/T7.1/asset-standardization-and-exchange-9",
+      "evaluator_version": "provider-external66",
+      "verifier_import_path": "provider_external66.judges:ExternalVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-asset-exchange-h04",
+      "task_name": "Asset Standardization & Exchange-10",
+      "task_number": 10,
+      "task_slug": "asset-standardization-and-exchange-10",
+      "domain": "D7",
+      "track": "T7.1",
+      "task_directory": "tasks/D7/T7.1/asset-standardization-and-exchange-10",
+      "evaluator_version": "provider-external66",
+      "verifier_import_path": "provider_external66.judges:ExternalVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "object-asset-exchange-h08",
+      "task_name": "Asset Standardization & Exchange-11",
+      "task_number": 11,
+      "task_slug": "asset-standardization-and-exchange-11",
+      "domain": "D7",
+      "track": "T7.1",
+      "task_directory": "tasks/D7/T7.1/asset-standardization-and-exchange-11",
+      "evaluator_version": "provider-external66",
+      "verifier_import_path": "provider_external66.judges:ExternalVerifier",
+      "shared_runtime_refs": [
+        "shared_evaluators/object/external"
+      ]
+    },
+    {
+      "case_key": "character-l0-3d-09--case-001-quaternius-male",
+      "task_name": "Visual & Deformation QA Diagnosis-1",
+      "task_number": 1,
+      "task_slug": "visual-and-deformation-qa-diagnosis-1",
+      "domain": "D7",
+      "track": "T7.2",
+      "task_directory": "tasks/D7/T7.2/visual-and-deformation-qa-diagnosis-1",
+      "evaluator_version": "l009-visual-report-visible-f1-v4",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "character-l0-3d-09--case-002-spartan-armour",
+      "task_name": "Visual & Deformation QA Diagnosis-2",
+      "task_number": 2,
+      "task_slug": "visual-and-deformation-qa-diagnosis-2",
+      "domain": "D7",
+      "track": "T7.2",
+      "task_directory": "tasks/D7/T7.2/visual-and-deformation-qa-diagnosis-2",
+      "evaluator_version": "l009-visual-report-visible-f1-v4",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "character-l0-3d-09--case-003-zombie",
+      "task_name": "Visual & Deformation QA Diagnosis-3",
+      "task_number": 3,
+      "task_slug": "visual-and-deformation-qa-diagnosis-3",
+      "domain": "D7",
+      "track": "T7.2",
+      "task_directory": "tasks/D7/T7.2/visual-and-deformation-qa-diagnosis-3",
+      "evaluator_version": "l009-visual-report-visible-f1-v4",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "character-l0-3d-09--case-004-astronaut",
+      "task_name": "Visual & Deformation QA Diagnosis-4",
+      "task_number": 4,
+      "task_slug": "visual-and-deformation-qa-diagnosis-4",
+      "domain": "D7",
+      "track": "T7.2",
+      "task_directory": "tasks/D7/T7.2/visual-and-deformation-qa-diagnosis-4",
+      "evaluator_version": "l009-visual-report-visible-f1-v4",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "character-l0-3d-09--case-005-mita-native",
+      "task_name": "Visual & Deformation QA Diagnosis-5",
+      "task_number": 5,
+      "task_slug": "visual-and-deformation-qa-diagnosis-5",
+      "domain": "D7",
+      "track": "T7.2",
+      "task_directory": "tasks/D7/T7.2/visual-and-deformation-qa-diagnosis-5",
+      "evaluator_version": "l009-visual-report-visible-f1-v4",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "character-l0-3d-09--case-006-kenney-survivor",
+      "task_name": "Visual & Deformation QA Diagnosis-6",
+      "task_number": 6,
+      "task_slug": "visual-and-deformation-qa-diagnosis-6",
+      "domain": "D7",
+      "track": "T7.2",
+      "task_directory": "tasks/D7/T7.2/visual-and-deformation-qa-diagnosis-6",
+      "evaluator_version": "l009-visual-report-visible-f1-v4",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "character-l0-3d-09--case-007-eve-v5",
+      "task_name": "Visual & Deformation QA Diagnosis-7",
+      "task_number": 7,
+      "task_slug": "visual-and-deformation-qa-diagnosis-7",
+      "domain": "D7",
+      "track": "T7.2",
+      "task_directory": "tasks/D7/T7.2/visual-and-deformation-qa-diagnosis-7",
+      "evaluator_version": "l009-visual-report-visible-f1-v4",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "character-l0-3d-09--case-013-stacey-cc0",
+      "task_name": "Visual & Deformation QA Diagnosis-8",
+      "task_number": 8,
+      "task_slug": "visual-and-deformation-qa-diagnosis-8",
+      "domain": "D7",
+      "track": "T7.2",
+      "task_directory": "tasks/D7/T7.2/visual-and-deformation-qa-diagnosis-8",
+      "evaluator_version": "l009-visual-report-visible-f1-v4",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "character-l0-3d-09--case-016-knight-sword",
+      "task_name": "Visual & Deformation QA Diagnosis-9",
+      "task_number": 9,
+      "task_slug": "visual-and-deformation-qa-diagnosis-9",
+      "domain": "D7",
+      "track": "T7.2",
+      "task_directory": "tasks/D7/T7.2/visual-and-deformation-qa-diagnosis-9",
+      "evaluator_version": "l009-visual-report-visible-f1-v4",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    },
+    {
+      "case_key": "character-l0-3d-09--case-018-barbarian-axe",
+      "task_name": "Visual & Deformation QA Diagnosis-10",
+      "task_number": 10,
+      "task_slug": "visual-and-deformation-qa-diagnosis-10",
+      "domain": "D7",
+      "track": "T7.2",
+      "task_directory": "tasks/D7/T7.2/visual-and-deformation-qa-diagnosis-10",
+      "evaluator_version": "l009-visual-report-visible-f1-v4",
+      "verifier_import_path": null,
+      "shared_runtime_refs": []
+    }
+  ]
+}

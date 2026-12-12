@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "release": "blenderarena-harbor-evaluator-runtime-1.0.0",
+  "harbor": "0.25.0",
+  "verifiers": {
+    "nc_verifier:NCVerifier": {
+      "transport": "nested-verifier-proxy",
+      "implementation": "object-nc-v0.4"
+    },
+    "provider_packages.verifier:PackageVerifier": {
+      "transport": "nested-verifier-proxy",
+      "implementation": "provider_formal"
+    },
+    "scene_verifier_v2:SceneVerifier": {
+      "transport": "nested-verifier-proxy",
+      "implementation": "scene-vlm-v2"
+    },
+    "mesh_verifier:MeshVerifier": {
+      "transport": "nested-verifier-proxy",
+      "implementation": "object-mesh-edit-v1.2"
+    },
+    "sr3.verifier:ScanRepairVerifier": {
+      "transport": "host-direct",
+      "implementation": "scan-repair-v3.3"
+    },
+    "character_runtime.verifier:CharacterVerifier": {
+      "transport": "nested-verifier-sidecar",
+      "implementation": "provider_batch_20261111r2"
+    },
+    "continuation_verifier:PendingVLMVerifier": {
+      "transport": "verifier-sidecar",
+      "implementation": "object-visual-evaluator"
+    },
+    "lod_general_verifier:GeneralLODVerifier": {
+      "transport": "verifier-sidecar",
+      "implementation": "object-visual-evaluator"
+    },
+    "provider_external66.judges:ExternalVerifier": {
+      "transport": "nested-verifier-proxy",
+      "implementation": "provider_external66"
+    },
+    "authored_verifier:AuthoredPBRVerifier": {
+      "transport": "nested-verifier-proxy",
+      "implementation": "object-pbr-authoring-20261117-v2"
+    },
+    "pbr_verifier:PBRVerifier": {
+      "transport": "nested-verifier-proxy",
+      "implementation": "object-pbr-v2"
+    }
+  }
+}
