@@ -1,0 +1,14 @@
+{
+  "files": {
+    "README_EN.md": "9d73044fa1b451395761cecb6fa903c55a8a7c7a4897950b2ad14d815ad7b26d",
+    "RELEASE.json": "5fcb4bcd8d043638013e11dc52c4a3ffa67b102a0774ff48998b06a1087812a4",
+    "VLM_IMAGE.json": "2c5b66080ff342aaf346cc0ad85f83f51933454f9fffda779ebe90c7e136fa5e",
+    "frozen-code/judge_runtime_codex.py": "001cbf64f4f9559145bc4c53ca06eb1178776ac3092577893596248d2d22a675",
+    "frozen-code/judge_runtime_direct.py": "c14391ae6a0c265eed7d3687dd091d96a1e4f176d411d80264222f7b626298ee",
+    "gateway/formal_gateway.py": "c592274aeae38e9edf267d2529731607b4d9b6290cfef9cfc9bbedfc288df695",
+    "gateway/gateway.py": "ba2e5b7c6cb8c80e2dad445780b48c3a9d9fc780d6e419724fd48868b5738bfe",
+    "scene_verifier_v2.py": "092146d9f0d322b0d58300dde51222604f5e5ffcf35c8b1ea36086c469ebf3c9",
+    "scene_vlm_agents.py": "1487fffce2e507c52f77dcefbe2c6d3be964b6d824b7ab790c26cc6fc560b07c",
+    "../../../common/provider_lab/common.py": "63bf0da745c0f2eedd9a51acb71f02fb9e877d3a09bccdc1258d477743fabd5b"
+  }
+}

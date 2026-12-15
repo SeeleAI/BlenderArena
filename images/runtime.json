@@ -1,0 +1,15 @@
+{
+  "blender_version": "5.1.2",
+  "platform": "linux/amd64",
+  "archive": "images/runtime-v1.0-linux-amd64.tar.zst",
+  "images": [
+    {
+      "tag": "blenderarena-release-base:5.1.2",
+      "id": "sha256:5d712e6f98252876bd2b43f4dba48cffa01253704a220a69bff0ddc50f3401d9"
+    },
+    {
+      "tag": "blenderarena-release-evaluator:5.1.2-v1.0",
+      "id": "sha256:70d72a6d467a521518c62c44a15f3b4634f7613024d73c243f7efe4d3cb7eb7c"
+    }
+  ]
+}

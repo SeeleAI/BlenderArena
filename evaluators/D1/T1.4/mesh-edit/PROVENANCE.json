@@ -1,0 +1,16 @@
+{
+  "source_root": "source://blenderarena/new_candidates_edit/production_v1",
+  "frozen_source": {
+    "new_candidates_edit/production_v1/evaluator/evaluate.py": "a56cc243aaa0529bd09c7f40fafa36e89b14d4c13893cde888c0de536812accf",
+    "new_candidates_edit/production_v1/evaluator/geometry.py": "dc263e545cd99838928e1c08d9698cd9ae0a7cee445d989e99d5d13ad1aac6db",
+    "new_candidates_edit/production_v1/tools/common.py": "694b57ccd7fb99c9b59a0c546ffb0a83c7325979b4b48633b6a285600e311340",
+    "new_candidates_edit/production_v1/tools/measure.py": "706f65c9d6cd24fa644cc1f274655dad22a5105c2ca9923c7eea4365390b322f"
+  },
+  "gateway_source_release": "scene-vlm-v2",
+  "gateway_byte_identical": {
+    "gateway.py": true,
+    "formal_gateway.py": true,
+    "common.py": true
+  },
+  "changes": "Transport and original evaluator path preparation only. Packet prompt, schema, numerical rules, consensus and caps preserved. Three votes sequential, retries until wall-clock deadline, no count/token/tool/cost cap."
+}

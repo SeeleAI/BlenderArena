@@ -1,0 +1,104 @@
+{
+  "collection": "object",
+  "version": "scan-repair-v3-sol3-20261117.3",
+  "base_url": "https://api.provider.example",
+  "cases": [
+    {
+      "name": "object-scan-repair-clean-01-high",
+      "question_id": "SCAN-REPAIR-CLEAN-01-HIGH"
+    },
+    {
+      "name": "object-scan-repair-clean-01-low",
+      "question_id": "SCAN-REPAIR-CLEAN-01-LOW"
+    },
+    {
+      "name": "object-scan-repair-clean-01-mid",
+      "question_id": "SCAN-REPAIR-CLEAN-01-MID"
+    },
+    {
+      "name": "object-scan-repair-clean-02-high",
+      "question_id": "SCAN-REPAIR-CLEAN-02-HIGH"
+    },
+    {
+      "name": "object-scan-repair-clean-02-low",
+      "question_id": "SCAN-REPAIR-CLEAN-02-LOW"
+    },
+    {
+      "name": "object-scan-repair-clean-02-mid",
+      "question_id": "SCAN-REPAIR-CLEAN-02-MID"
+    },
+    {
+      "name": "object-scan-repair-clean-03-high",
+      "question_id": "SCAN-REPAIR-CLEAN-03-HIGH"
+    },
+    {
+      "name": "object-scan-repair-clean-03-low",
+      "question_id": "SCAN-REPAIR-CLEAN-03-LOW"
+    },
+    {
+      "name": "object-scan-repair-clean-03-mid",
+      "question_id": "SCAN-REPAIR-CLEAN-03-MID"
+    },
+    {
+      "name": "object-scan-repair-clean-04-high",
+      "question_id": "SCAN-REPAIR-CLEAN-04-HIGH"
+    },
+    {
+      "name": "object-scan-repair-clean-04-low",
+      "question_id": "SCAN-REPAIR-CLEAN-04-LOW"
+    },
+    {
+      "name": "object-scan-repair-clean-04-mid",
+      "question_id": "SCAN-REPAIR-CLEAN-04-MID"
+    },
+    {
+      "name": "object-scan-repair-clean-05-high",
+      "question_id": "SCAN-REPAIR-CLEAN-05-HIGH"
+    },
+    {
+      "name": "object-scan-repair-clean-05-low",
+      "question_id": "SCAN-REPAIR-CLEAN-05-LOW"
+    },
+    {
+      "name": "object-scan-repair-clean-05-mid",
+      "question_id": "SCAN-REPAIR-CLEAN-05-MID"
+    },
+    {
+      "name": "object-scan-repair-clean-07-high",
+      "question_id": "SCAN-REPAIR-CLEAN-07-HIGH"
+    },
+    {
+      "name": "object-scan-repair-clean-07-low",
+      "question_id": "SCAN-REPAIR-CLEAN-07-LOW"
+    },
+    {
+      "name": "object-scan-repair-clean-07-mid",
+      "question_id": "SCAN-REPAIR-CLEAN-07-MID"
+    },
+    {
+      "name": "object-scan-repair-clean-08-high",
+      "question_id": "SCAN-REPAIR-CLEAN-08-HIGH"
+    },
+    {
+      "name": "object-scan-repair-clean-08-low",
+      "question_id": "SCAN-REPAIR-CLEAN-08-LOW"
+    },
+    {
+      "name": "object-scan-repair-clean-08-mid",
+      "question_id": "SCAN-REPAIR-CLEAN-08-MID"
+    }
+  ],
+  "vlm_model": "gpt-6.1-sol",
+  "scan_repair_judge_effort": "low",
+  "images_per_call": 6,
+  "independent_reviews": 3,
+  "score_authority": "scan_repair_v3_deterministic_sol3",
+  "verifier_import_path": "sr3.verifier:ScanRepairVerifier",
+  "maximum_inflight_vlm_requests": 5,
+  "visual_aggregation": "median_with_close_pair_else_arithmetic_mean_of_three_valid_run_scores",
+  "provider_slot_lock": {
+    "shared": "ROOT/harbor/controls/scan-repair-v3-provider",
+    "fallback_environment_variable": "BLENDERARENA_SCAN_REPAIR_LOCK_DIR",
+    "fallback_default": "/tmp/blenderarena-scan-repair-v3-provider"
+  }
+}

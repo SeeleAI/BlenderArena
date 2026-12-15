@@ -1,0 +1,16 @@
+{
+  "revision": "pbr-authoring-from-scratch-v2",
+  "source_sha256": {
+    "runtime_high_v2/pbr/pbr_protocol.py": "557ddd7e190189e518a02f0a30a09cf17af925d10bade8d0edd8f2a789c50d2f",
+    "runtime_high_v2/pbr/pbr_transport.py": "915de03879df3b79edd0cd6742d96411a8f1e46ed309533616d82ebf67475239",
+    "runtime_high_v2/pbr/pbr_common.py": "1dd4ee6b588035fcd25aec06c0f0966bcbaefd043e9276a6786b76439120d38d",
+    "runtime_high_v2/pbr/response_parser.py": "d374e7d483c0341984a7f66f7cb1658c86811233bc76020323a5fdcf41d44bd6",
+    "runtime_high_v2/pbr/judge_runtime.py": "48ed8b57186b54df39b23901dff0f53c1a93493da043f3e333ad65e6ae5f62d3",
+    "runtime_high_v2/pbr/pbr_verifier.py": "0b308d67ee4fbbb749269e007cdf10575c2feb950aa914a1d8280166ce5e564f",
+    "runtime_high_v2/pbr/gateway/common.py": "7e1dd0bbc8327486bd3fa16c90515f6d9ae0fa2add2f13248be8ad11187e2d97",
+    "runtime_high_v2/pbr/gateway/gateway.py": "f3aad948bc40c69de4091960207c4bdc3ad7ffdde1aad2c022e49f35ba11923f",
+    "runtime_high_v2/pbr/gateway/formal_gateway.py": "4c9597ce829308859b4a744c5bb883275b5707a0eb50fb2584f6641b1cd91cde"
+  },
+  "description": "Derived from frozen MAT-05 PNG transport and technical inspector; new case-specific text rubrics, views and scale-aware optical renderer. MAT-05 source/runtime not modified.",
+  "human_calibrated": false
+}

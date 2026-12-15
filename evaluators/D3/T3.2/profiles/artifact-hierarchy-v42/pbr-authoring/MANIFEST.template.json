@@ -1,0 +1,57 @@
+{
+  "base_url": "https://api.provider.example/v1",
+  "judge_image": "blenderarena-release-evaluator:5.1.2-v1.0",
+  "vlm_model": "gpt-6.1-sol",
+  "release_id": "object-pbr-authoring-20261117-v2",
+  "vlm_effort": "high",
+  "protocol": "pbr-authoring-from-scratch-v2",
+  "technical_weight": 15,
+  "visual_weight": 85,
+  "ranking_eligible": false,
+  "human_calibrated": false,
+  "cases": [
+    {
+      "name": "object-mat-04-frenchpress-pbr-v2",
+      "question_id": "MAT-04-FrenchPress-PBR-V2",
+      "path": "tasks/D3/T3.2/pbr-material-and-surface-shading-3",
+      "track": "T3.2",
+      "workdir": "/app/public/mat_04_frenchpress_pbr_v2",
+      "public_directory": "public-e4cb34b18ca685a7f3508f9dea3f4e0a4ea5826711a99589de2000e779ccb698",
+      "public_sha256": {
+        "ATTRIBUTION.md": "a6d22c5f336a3a1906373945e1166269aa621c41b507d853435640d6b15cc288",
+        "EVALUATION.md": "66d82ffada282343c4eaa6322ad32096bc5fc3f436bf38fdec3c06db4cffb342",
+        "contract.json": "4b453bd317eede129636442da4d208fd1d0b2524c141d07b78df5a2ac3f4ad42",
+        "input/asset.blend": "fb1cecaea8605e03db42d060f8740bac085cc8daff2bdc1f98e59176bf6f24fe",
+        "instruction.md": "b0a82ea39a60671346e3774e4632b1e432b0f1ae373ad11b764b435ea2586455",
+        "regions.json": "2568f47d991264450712d268c7d03e88d078b03034822a00bfe2503018279c0d",
+        "rubric.json": "bad3403410954f89eb92e77e9a981a6bafea7c7eaae6e84bee1d7343cb7b63f9"
+      },
+      "staged_task_sha256": {
+        "environment/.dockerignore": "8fce71539b188f10c5333a4d600ae756d2fc81aca209a7be27c9a81adff6e687",
+        "environment/Dockerfile": "349d5289ba157eab24cee717d2b9ce86f4f45a4123688ba980ed242630bc4623",
+        "environment/PUBLIC_HASHES.json": "2ce58fcb0b5fc07caadecae712d18692b01cd4396c8def998f7dc4d9ab19cc7c",
+        "environment/public-e4cb34b18ca685a7f3508f9dea3f4e0a4ea5826711a99589de2000e779ccb698/ATTRIBUTION.md": "a6d22c5f336a3a1906373945e1166269aa621c41b507d853435640d6b15cc288",
+        "environment/public-e4cb34b18ca685a7f3508f9dea3f4e0a4ea5826711a99589de2000e779ccb698/EVALUATION.md": "66d82ffada282343c4eaa6322ad32096bc5fc3f436bf38fdec3c06db4cffb342",
+        "environment/public-e4cb34b18ca685a7f3508f9dea3f4e0a4ea5826711a99589de2000e779ccb698/contract.json": "4b453bd317eede129636442da4d208fd1d0b2524c141d07b78df5a2ac3f4ad42",
+        "environment/public-e4cb34b18ca685a7f3508f9dea3f4e0a4ea5826711a99589de2000e779ccb698/input/asset.blend": "fb1cecaea8605e03db42d060f8740bac085cc8daff2bdc1f98e59176bf6f24fe",
+        "environment/public-e4cb34b18ca685a7f3508f9dea3f4e0a4ea5826711a99589de2000e779ccb698/instruction.md": "b0a82ea39a60671346e3774e4632b1e432b0f1ae373ad11b764b435ea2586455",
+        "environment/public-e4cb34b18ca685a7f3508f9dea3f4e0a4ea5826711a99589de2000e779ccb698/regions.json": "2568f47d991264450712d268c7d03e88d078b03034822a00bfe2503018279c0d",
+        "environment/public-e4cb34b18ca685a7f3508f9dea3f4e0a4ea5826711a99589de2000e779ccb698/rubric.json": "bad3403410954f89eb92e77e9a981a6bafea7c7eaae6e84bee1d7343cb7b63f9",
+        "instruction.md": "b0a82ea39a60671346e3774e4632b1e432b0f1ae373ad11b764b435ea2586455",
+        "task.toml": "e98b84bf7c26484d3cccfb98e33828ace13b7e9e5b36c6637db38b294caddc92",
+        "tests/case.json": "8810408490e7d1442d17e316207439436579c8cf48b6b7e36603be9ba79b5ffc",
+        "tests/evaluate_blender.py": "a10941a51cb37fda5b9df801366ec0c1016fd36deb4513ab253283a221da4560",
+        "tests/geometry.py": "e1ab8457440bc8e164ca2b58472568f92e3e89d1b19cd1b3dfcedf275dfa7bda",
+        "tests/prepare_offline.py": "16568ed0729b7f8b570e2dba398c35439f57ad18296d9a7174a3c25f1080681b",
+        "tests/private/geometry.json": "53a3813052e658f0dc4642c40c162cb6d22b43dc71130576f72d4f71fffde118",
+        "tests/private/render_recipe.json": "b950419ce504a3f4e98450597a5a0db6cb62f0af3109e6a757392532c371aad7",
+        "tests/test.sh": "cbb738f95b0faf0cf6d2faf0b1780fa36bc9d47be58966819fd94235089a428e"
+      },
+      "score_version": "frenchpress-pbr-from-scratch-v2",
+      "original_gt_used": false,
+      "case_id": "mat_04_frenchpress_pbr_v2",
+      "reuse_trial": null,
+      "possible_reuse_trial": null
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "parent_release": "source://blenderarena/benchmark/harbor/object/evaluation_releases/artifact-nc-evidence-v34-20261117",
+  "render_protocol_version": "nc-fixed-camera-v39",
+  "private_design_lock_sha256": "6d11c17961f377f7f1c348fcf50a9cb2af4d7a02c84a11b5a7eff67817e010ff",
+  "design_uses_candidate_answers": false,
+  "public_instruction_camera_positions_removed": true,
+  "scoring_kernel_changed": false,
+  "numeric_weights_thresholds_changed": false,
+  "all_affected_models_require_same_evaluator_version": true
+}

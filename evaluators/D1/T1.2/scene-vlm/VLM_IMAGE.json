@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "image": "blenderarena-release-evaluator:5.1.2-v1.0",
+  "image_id": "sha256:70d72a6d467a521518c62c44a15f3b4634f7613024d73c243f7efe4d3cb7eb7c",
+  "bytes": 1493145092,
+  "runtime_sha256": "001cbf64f4f9559145bc4c53ca06eb1178776ac3092577893596248d2d22a675",
+  "inside_image_evidence_hash_check": true
+}

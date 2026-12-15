@@ -1,0 +1,4 @@
+FROM ghcr.io/seeleai/blenderarena-release-evaluator:5.1.2@sha256:8d30aed79e7bdd106170e3097b6f6d4334ed4195c56d63f8f1a2c4c1a5f270db
+COPY normalize_answers.py /opt/blenderarena/normalize_answers.py
+RUN /opt/rewardkit/bin/python -B /opt/blenderarena/normalize_answers.py
+LABEL org.opencontainers.image.source="https://github.com/SeeleAI/BlenderArena"

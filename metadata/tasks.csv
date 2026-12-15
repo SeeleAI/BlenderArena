@@ -1,0 +1,203 @@
+domain,track,task_name,task_number,task_slug,task_directory,evaluator_version,verifier_import_path
+D1,T1.1,Brief-Driven Asset Modeling-1,1,brief-driven-asset-modeling-1,tasks/D1/T1.1/brief-driven-asset-modeling-1,nc-0.4.0-harbor-v1+nc-fixed-camera-v39,nc_verifier:NCVerifier
+D1,T1.1,Brief-Driven Asset Modeling-2,2,brief-driven-asset-modeling-2,tasks/D1/T1.1/brief-driven-asset-modeling-2,nc-0.4.0-harbor-v1+nc-fixed-camera-v39,nc_verifier:NCVerifier
+D1,T1.1,Brief-Driven Asset Modeling-3,3,brief-driven-asset-modeling-3,tasks/D1/T1.1/brief-driven-asset-modeling-3,nc-0.4.0-harbor-v1+nc-fixed-camera-v39,nc_verifier:NCVerifier
+D1,T1.1,Brief-Driven Asset Modeling-4,4,brief-driven-asset-modeling-4,tasks/D1/T1.1/brief-driven-asset-modeling-4,nc-0.4.0-harbor-v1+nc-fixed-camera-v39,nc_verifier:NCVerifier
+D1,T1.1,Brief-Driven Asset Modeling-5,5,brief-driven-asset-modeling-5,tasks/D1/T1.1/brief-driven-asset-modeling-5,nc-0.4.0-harbor-v1+nc-fixed-camera-v39,nc_verifier:NCVerifier
+D1,T1.1,Brief-Driven Asset Modeling-6,6,brief-driven-asset-modeling-6,tasks/D1/T1.1/brief-driven-asset-modeling-6,nc-0.4.0-harbor-v1+nc-fixed-camera-v39,nc_verifier:NCVerifier
+D1,T1.1,Brief-Driven Asset Modeling-7,7,brief-driven-asset-modeling-7,tasks/D1/T1.1/brief-driven-asset-modeling-7,nc-0.4.0-harbor-v1+nc-fixed-camera-v39,nc_verifier:NCVerifier
+D1,T1.1,Brief-Driven Asset Modeling-8,8,brief-driven-asset-modeling-8,tasks/D1/T1.1/brief-driven-asset-modeling-8,nc-0.4.0-harbor-v1+nc-fixed-camera-v39,nc_verifier:NCVerifier
+D1,T1.1,Brief-Driven Asset Modeling-9,9,brief-driven-asset-modeling-9,tasks/D1/T1.1/brief-driven-asset-modeling-9,nc-0.4.0-harbor-v1+nc-fixed-camera-v39,nc_verifier:NCVerifier
+D1,T1.1,Brief-Driven Asset Modeling-10,10,brief-driven-asset-modeling-10,tasks/D1/T1.1/brief-driven-asset-modeling-10,nc-0.4.0-harbor-v1+nc-fixed-camera-v39,nc_verifier:NCVerifier
+D1,T1.1,Brief-Driven Asset Modeling-11,11,brief-driven-asset-modeling-11,tasks/D1/T1.1/brief-driven-asset-modeling-11,nc-0.4.0-harbor-v1+nc-fixed-camera-v39,nc_verifier:NCVerifier
+D1,T1.2,Single-View 3D Reconstruction-1,1,single-view-3d-reconstruction-1,tasks/D1/T1.2/single-view-3d-reconstruction-1,provider-luna-v2-en,provider_packages.verifier:PackageVerifier
+D1,T1.2,Single-View 3D Reconstruction-2,2,single-view-3d-reconstruction-2,tasks/D1/T1.2/single-view-3d-reconstruction-2,provider-luna-v2-en,provider_packages.verifier:PackageVerifier
+D1,T1.2,Single-View 3D Reconstruction-3,3,single-view-3d-reconstruction-3,tasks/D1/T1.2/single-view-3d-reconstruction-3,provider-luna-v2-en,provider_packages.verifier:PackageVerifier
+D1,T1.2,Single-View 3D Reconstruction-4,4,single-view-3d-reconstruction-4,tasks/D1/T1.2/single-view-3d-reconstruction-4,provider-luna-v2-en,provider_packages.verifier:PackageVerifier
+D1,T1.2,Single-View 3D Reconstruction-5,5,single-view-3d-reconstruction-5,tasks/D1/T1.2/single-view-3d-reconstruction-5,provider-luna-v2-en,provider_packages.verifier:PackageVerifier
+D1,T1.2,Single-View 3D Reconstruction-6,6,single-view-3d-reconstruction-6,tasks/D1/T1.2/single-view-3d-reconstruction-6,provider-luna-v2-en,provider_packages.verifier:PackageVerifier
+D1,T1.2,Single-View 3D Reconstruction-7,7,single-view-3d-reconstruction-7,tasks/D1/T1.2/single-view-3d-reconstruction-7,scene41-ss-v3-rubric-v1,scene_verifier_v2:SceneVerifier
+D1,T1.2,Single-View 3D Reconstruction-8,8,single-view-3d-reconstruction-8,tasks/D1/T1.2/single-view-3d-reconstruction-8,scene41-ss-v3-rubric-v1,scene_verifier_v2:SceneVerifier
+D1,T1.2,Single-View 3D Reconstruction-9,9,single-view-3d-reconstruction-9,tasks/D1/T1.2/single-view-3d-reconstruction-9,scene41-ss-v3-rubric-v1,scene_verifier_v2:SceneVerifier
+D1,T1.2,Single-View 3D Reconstruction-10,10,single-view-3d-reconstruction-10,tasks/D1/T1.2/single-view-3d-reconstruction-10,scene41-ss-v3-rubric-v1,scene_verifier_v2:SceneVerifier
+D1,T1.2,Single-View 3D Reconstruction-11,11,single-view-3d-reconstruction-11,tasks/D1/T1.2/single-view-3d-reconstruction-11,scene41-ss-v3-rubric-v1,scene_verifier_v2:SceneVerifier
+D1,T1.2,Single-View 3D Reconstruction-12,12,single-view-3d-reconstruction-12,tasks/D1/T1.2/single-view-3d-reconstruction-12,scene41-ss-v3-rubric-v1,scene_verifier_v2:SceneVerifier
+D1,T1.3,Multi-View 3D Reconstruction-1,1,multi-view-3d-reconstruction-1,tasks/D1/T1.3/multi-view-3d-reconstruction-1,provider-luna-v2-en,provider_packages.verifier:PackageVerifier
+D1,T1.3,Multi-View 3D Reconstruction-2,2,multi-view-3d-reconstruction-2,tasks/D1/T1.3/multi-view-3d-reconstruction-2,provider-luna-v2-en,provider_packages.verifier:PackageVerifier
+D1,T1.3,Multi-View 3D Reconstruction-3,3,multi-view-3d-reconstruction-3,tasks/D1/T1.3/multi-view-3d-reconstruction-3,provider-luna-v2-en,provider_packages.verifier:PackageVerifier
+D1,T1.3,Multi-View 3D Reconstruction-4,4,multi-view-3d-reconstruction-4,tasks/D1/T1.3/multi-view-3d-reconstruction-4,provider-luna-v2-en,provider_packages.verifier:PackageVerifier
+D1,T1.3,Multi-View 3D Reconstruction-5,5,multi-view-3d-reconstruction-5,tasks/D1/T1.3/multi-view-3d-reconstruction-5,provider-luna-v2-en,provider_packages.verifier:PackageVerifier
+D1,T1.3,Multi-View 3D Reconstruction-6,6,multi-view-3d-reconstruction-6,tasks/D1/T1.3/multi-view-3d-reconstruction-6,provider-luna-v2-en,provider_packages.verifier:PackageVerifier
+D1,T1.3,Multi-View 3D Reconstruction-7,7,multi-view-3d-reconstruction-7,tasks/D1/T1.3/multi-view-3d-reconstruction-7,provider-luna-v2-en,provider_packages.verifier:PackageVerifier
+D1,T1.3,Multi-View 3D Reconstruction-8,8,multi-view-3d-reconstruction-8,tasks/D1/T1.3/multi-view-3d-reconstruction-8,provider-luna-v2-en,provider_packages.verifier:PackageVerifier
+D1,T1.3,Multi-View 3D Reconstruction-9,9,multi-view-3d-reconstruction-9,tasks/D1/T1.3/multi-view-3d-reconstruction-9,provider-luna-v2-en,provider_packages.verifier:PackageVerifier
+D1,T1.3,Multi-View 3D Reconstruction-10,10,multi-view-3d-reconstruction-10,tasks/D1/T1.3/multi-view-3d-reconstruction-10,provider-luna-v2-en,provider_packages.verifier:PackageVerifier
+D1,T1.3,Multi-View 3D Reconstruction-11,11,multi-view-3d-reconstruction-11,tasks/D1/T1.3/multi-view-3d-reconstruction-11,provider-luna-v2-en,provider_packages.verifier:PackageVerifier
+D1,T1.4,Instruction-Driven Shape Editing-1,1,instruction-driven-shape-editing-1,tasks/D1/T1.4/instruction-driven-shape-editing-1,production-mesh-v1.2,mesh_verifier:MeshVerifier
+D1,T1.4,Instruction-Driven Shape Editing-2,2,instruction-driven-shape-editing-2,tasks/D1/T1.4/instruction-driven-shape-editing-2,production-mesh-v1.2,mesh_verifier:MeshVerifier
+D1,T1.4,Instruction-Driven Shape Editing-3,3,instruction-driven-shape-editing-3,tasks/D1/T1.4/instruction-driven-shape-editing-3,production-mesh-v1.2,mesh_verifier:MeshVerifier
+D1,T1.4,Instruction-Driven Shape Editing-4,4,instruction-driven-shape-editing-4,tasks/D1/T1.4/instruction-driven-shape-editing-4,provider-luna-v2-en,provider_packages.verifier:PackageVerifier
+D1,T1.4,Instruction-Driven Shape Editing-5,5,instruction-driven-shape-editing-5,tasks/D1/T1.4/instruction-driven-shape-editing-5,provider-luna-v2-en,provider_packages.verifier:PackageVerifier
+D1,T1.4,Instruction-Driven Shape Editing-6,6,instruction-driven-shape-editing-6,tasks/D1/T1.4/instruction-driven-shape-editing-6,provider-luna-v2-en,provider_packages.verifier:PackageVerifier
+D1,T1.4,Instruction-Driven Shape Editing-7,7,instruction-driven-shape-editing-7,tasks/D1/T1.4/instruction-driven-shape-editing-7,provider-luna-v2-en,provider_packages.verifier:PackageVerifier
+D1,T1.4,Instruction-Driven Shape Editing-8,8,instruction-driven-shape-editing-8,tasks/D1/T1.4/instruction-driven-shape-editing-8,provider-luna-v2-en,provider_packages.verifier:PackageVerifier
+D2,T2.1,3D Scan Cleanup & Restoration-1,1,3d-scan-cleanup-and-restoration-1,tasks/D2/T2.1/3d-scan-cleanup-and-restoration-1,scan-repair-v3-sol3-20261117.3,sr3.verifier:ScanRepairVerifier
+D2,T2.1,3D Scan Cleanup & Restoration-2,2,3d-scan-cleanup-and-restoration-2,tasks/D2/T2.1/3d-scan-cleanup-and-restoration-2,scan-repair-v3-sol3-20261117.3,sr3.verifier:ScanRepairVerifier
+D2,T2.1,3D Scan Cleanup & Restoration-3,3,3d-scan-cleanup-and-restoration-3,tasks/D2/T2.1/3d-scan-cleanup-and-restoration-3,scan-repair-v3-sol3-20261117.3,sr3.verifier:ScanRepairVerifier
+D2,T2.1,3D Scan Cleanup & Restoration-4,4,3d-scan-cleanup-and-restoration-4,tasks/D2/T2.1/3d-scan-cleanup-and-restoration-4,scan-repair-v3-sol3-20261117.3,sr3.verifier:ScanRepairVerifier
+D2,T2.1,3D Scan Cleanup & Restoration-5,5,3d-scan-cleanup-and-restoration-5,tasks/D2/T2.1/3d-scan-cleanup-and-restoration-5,scan-repair-v3-sol3-20261117.3,sr3.verifier:ScanRepairVerifier
+D2,T2.1,3D Scan Cleanup & Restoration-6,6,3d-scan-cleanup-and-restoration-6,tasks/D2/T2.1/3d-scan-cleanup-and-restoration-6,scan-repair-v3-sol3-20261117.3,sr3.verifier:ScanRepairVerifier
+D2,T2.1,3D Scan Cleanup & Restoration-7,7,3d-scan-cleanup-and-restoration-7,tasks/D2/T2.1/3d-scan-cleanup-and-restoration-7,scan-repair-v3-sol3-20261117.3,sr3.verifier:ScanRepairVerifier
+D2,T2.1,3D Scan Cleanup & Restoration-8,8,3d-scan-cleanup-and-restoration-8,tasks/D2/T2.1/3d-scan-cleanup-and-restoration-8,scan-repair-v3-sol3-20261117.3,sr3.verifier:ScanRepairVerifier
+D2,T2.1,3D Scan Cleanup & Restoration-9,9,3d-scan-cleanup-and-restoration-9,tasks/D2/T2.1/3d-scan-cleanup-and-restoration-9,scan-repair-v3-sol3-20261117.3,sr3.verifier:ScanRepairVerifier
+D2,T2.1,3D Scan Cleanup & Restoration-10,10,3d-scan-cleanup-and-restoration-10,tasks/D2/T2.1/3d-scan-cleanup-and-restoration-10,scan-repair-v3-sol3-20261117.3,sr3.verifier:ScanRepairVerifier
+D2,T2.2,Topological Integrity Repair-1,1,topological-integrity-repair-1,tasks/D2/T2.2/topological-integrity-repair-1,topology-spatial-multifault-v2.0,
+D2,T2.2,Topological Integrity Repair-2,2,topological-integrity-repair-2,tasks/D2/T2.2/topological-integrity-repair-2,topology-spatial-multifault-v2.0,
+D2,T2.2,Topological Integrity Repair-3,3,topological-integrity-repair-3,tasks/D2/T2.2/topological-integrity-repair-3,topology-spatial-multifault-v2.0,
+D2,T2.2,Topological Integrity Repair-4,4,topological-integrity-repair-4,tasks/D2/T2.2/topological-integrity-repair-4,topology-spatial-multifault-v2.0,
+D2,T2.2,Topological Integrity Repair-5,5,topological-integrity-repair-5,tasks/D2/T2.2/topological-integrity-repair-5,artifact-hierarchy-v42,
+D2,T2.2,Topological Integrity Repair-6,6,topological-integrity-repair-6,tasks/D2/T2.2/topological-integrity-repair-6,topology-spatial-multifault-v2.0,
+D2,T2.2,Topological Integrity Repair-7,7,topological-integrity-repair-7,tasks/D2/T2.2/topological-integrity-repair-7,topology-spatial-multifault-v2.0,
+D2,T2.2,Topological Integrity Repair-8,8,topological-integrity-repair-8,tasks/D2/T2.2/topological-integrity-repair-8,topology-spatial-multifault-v2.0,
+D2,T2.2,Topological Integrity Repair-9,9,topological-integrity-repair-9,tasks/D2/T2.2/topological-integrity-repair-9,artifact-hierarchy-v42,
+D2,T2.2,Topological Integrity Repair-10,10,topological-integrity-repair-10,tasks/D2/T2.2/topological-integrity-repair-10,topology-spatial-multifault-v2.0,
+D2,T2.3,Topology-Preserving Surface Repair-1,1,topology-preserving-surface-repair-1,tasks/D2/T2.3/topology-preserving-surface-repair-1,l303-geometry-v5.1-control-vertex-clean-height-uv-tolerance,character_runtime.verifier:CharacterVerifier
+D2,T2.3,Topology-Preserving Surface Repair-2,2,topology-preserving-surface-repair-2,tasks/D2/T2.3/topology-preserving-surface-repair-2,l303-geometry-v5.1-control-vertex-clean-height-uv-tolerance,character_runtime.verifier:CharacterVerifier
+D2,T2.3,Topology-Preserving Surface Repair-3,3,topology-preserving-surface-repair-3,tasks/D2/T2.3/topology-preserving-surface-repair-3,l303-geometry-v5.1-control-vertex-clean-height-uv-tolerance,character_runtime.verifier:CharacterVerifier
+D2,T2.3,Topology-Preserving Surface Repair-4,4,topology-preserving-surface-repair-4,tasks/D2/T2.3/topology-preserving-surface-repair-4,l303-geometry-v5.1-control-vertex-clean-height-uv-tolerance,character_runtime.verifier:CharacterVerifier
+D2,T2.3,Topology-Preserving Surface Repair-5,5,topology-preserving-surface-repair-5,tasks/D2/T2.3/topology-preserving-surface-repair-5,l303-geometry-v5.1-control-vertex-clean-height-uv-tolerance,character_runtime.verifier:CharacterVerifier
+D2,T2.3,Topology-Preserving Surface Repair-6,6,topology-preserving-surface-repair-6,tasks/D2/T2.3/topology-preserving-surface-repair-6,l303-geometry-v5.1-control-vertex-clean-height-uv-tolerance,character_runtime.verifier:CharacterVerifier
+D2,T2.3,Topology-Preserving Surface Repair-7,7,topology-preserving-surface-repair-7,tasks/D2/T2.3/topology-preserving-surface-repair-7,l303-geometry-v5.1-control-vertex-clean-height-uv-tolerance,character_runtime.verifier:CharacterVerifier
+D2,T2.3,Topology-Preserving Surface Repair-8,8,topology-preserving-surface-repair-8,tasks/D2/T2.3/topology-preserving-surface-repair-8,l303-geometry-v5.1-control-vertex-clean-height-uv-tolerance,character_runtime.verifier:CharacterVerifier
+D2,T2.3,Topology-Preserving Surface Repair-9,9,topology-preserving-surface-repair-9,tasks/D2/T2.3/topology-preserving-surface-repair-9,l303-geometry-v5.1-control-vertex-clean-height-uv-tolerance,character_runtime.verifier:CharacterVerifier
+D2,T2.3,Topology-Preserving Surface Repair-10,10,topology-preserving-surface-repair-10,tasks/D2/T2.3/topology-preserving-surface-repair-10,l303-geometry-v5.1-control-vertex-clean-height-uv-tolerance,character_runtime.verifier:CharacterVerifier
+D2,T2.4,Retopology & LOD Optimization-1,1,retopology-and-lod-optimization-1,tasks/D2/T2.4/retopology-and-lod-optimization-1,lod-general-v3,continuation_verifier:PendingVLMVerifier
+D2,T2.4,Retopology & LOD Optimization-2,2,retopology-and-lod-optimization-2,tasks/D2/T2.4/retopology-and-lod-optimization-2,artifact-hierarchy-v42,lod_general_verifier:GeneralLODVerifier
+D2,T2.4,Retopology & LOD Optimization-3,3,retopology-and-lod-optimization-3,tasks/D2/T2.4/retopology-and-lod-optimization-3,artifact-hierarchy-v42,lod_general_verifier:GeneralLODVerifier
+D2,T2.4,Retopology & LOD Optimization-4,4,retopology-and-lod-optimization-4,tasks/D2/T2.4/retopology-and-lod-optimization-4,lod-use-scale-v3.0,lod_general_verifier:GeneralLODVerifier
+D2,T2.4,Retopology & LOD Optimization-5,5,retopology-and-lod-optimization-5,tasks/D2/T2.4/retopology-and-lod-optimization-5,lod-use-scale-v3.0,lod_general_verifier:GeneralLODVerifier
+D2,T2.4,Retopology & LOD Optimization-6,6,retopology-and-lod-optimization-6,tasks/D2/T2.4/retopology-and-lod-optimization-6,artifact-hierarchy-v42,lod_general_verifier:GeneralLODVerifier
+D2,T2.4,Retopology & LOD Optimization-7,7,retopology-and-lod-optimization-7,tasks/D2/T2.4/retopology-and-lod-optimization-7,lod-use-scale-v3.0,lod_general_verifier:GeneralLODVerifier
+D2,T2.4,Retopology & LOD Optimization-8,8,retopology-and-lod-optimization-8,tasks/D2/T2.4/retopology-and-lod-optimization-8,lod-use-scale-v3.0,lod_general_verifier:GeneralLODVerifier
+D3,T3.1,UV Unwrapping & Atlas Packing-1,1,uv-unwrapping-and-atlas-packing-1,tasks/D3/T3.1/uv-unwrapping-and-atlas-packing-1,provider-external66,provider_external66.judges:ExternalVerifier
+D3,T3.1,UV Unwrapping & Atlas Packing-2,2,uv-unwrapping-and-atlas-packing-2,tasks/D3/T3.1/uv-unwrapping-and-atlas-packing-2,uv-camera-outcome-1.1,provider_external66.judges:ExternalVerifier
+D3,T3.1,UV Unwrapping & Atlas Packing-3,3,uv-unwrapping-and-atlas-packing-3,tasks/D3/T3.1/uv-unwrapping-and-atlas-packing-3,provider-external66,provider_external66.judges:ExternalVerifier
+D3,T3.1,UV Unwrapping & Atlas Packing-4,4,uv-unwrapping-and-atlas-packing-4,tasks/D3/T3.1/uv-unwrapping-and-atlas-packing-4,uv-production-1.2,provider_external66.judges:ExternalVerifier
+D3,T3.1,UV Unwrapping & Atlas Packing-5,5,uv-unwrapping-and-atlas-packing-5,tasks/D3/T3.1/uv-unwrapping-and-atlas-packing-5,material-uv-repair-1.1,
+D3,T3.1,UV Unwrapping & Atlas Packing-6,6,uv-unwrapping-and-atlas-packing-6,tasks/D3/T3.1/uv-unwrapping-and-atlas-packing-6,material-uv-repair-1.1,
+D3,T3.1,UV Unwrapping & Atlas Packing-7,7,uv-unwrapping-and-atlas-packing-7,tasks/D3/T3.1/uv-unwrapping-and-atlas-packing-7,material-uv-repair-1.1,
+D3,T3.1,UV Unwrapping & Atlas Packing-8,8,uv-unwrapping-and-atlas-packing-8,tasks/D3/T3.1/uv-unwrapping-and-atlas-packing-8,material-uv-repair-1.1,
+D3,T3.1,UV Unwrapping & Atlas Packing-9,9,uv-unwrapping-and-atlas-packing-9,tasks/D3/T3.1/uv-unwrapping-and-atlas-packing-9,material-uv-repair-1.1,
+D3,T3.1,UV Unwrapping & Atlas Packing-10,10,uv-unwrapping-and-atlas-packing-10,tasks/D3/T3.1/uv-unwrapping-and-atlas-packing-10,material-uv-repair-1.1,
+D3,T3.1,UV Unwrapping & Atlas Packing-11,11,uv-unwrapping-and-atlas-packing-11,tasks/D3/T3.1/uv-unwrapping-and-atlas-packing-11,material-uv-repair-1.1,
+D3,T3.2,PBR Material & Surface Shading-1,1,pbr-material-and-surface-shading-1,tasks/D3/T3.2/pbr-material-and-surface-shading-1,campinglamp-pbr-from-scratch-v2,authored_verifier:AuthoredPBRVerifier
+D3,T3.2,PBR Material & Surface Shading-2,2,pbr-material-and-surface-shading-2,tasks/D3/T3.2/pbr-material-and-surface-shading-2,armchair-pbr-from-scratch-v2,authored_verifier:AuthoredPBRVerifier
+D3,T3.2,PBR Material & Surface Shading-3,3,pbr-material-and-surface-shading-3,tasks/D3/T3.2/pbr-material-and-surface-shading-3,artifact-hierarchy-v42,authored_verifier:AuthoredPBRVerifier
+D3,T3.2,PBR Material & Surface Shading-4,4,pbr-material-and-surface-shading-4,tasks/D3/T3.2/pbr-material-and-surface-shading-4,artifact-hierarchy-v42,pbr_verifier:PBRVerifier
+D3,T3.2,PBR Material & Surface Shading-5,5,pbr-material-and-surface-shading-5,tasks/D3/T3.2/pbr-material-and-surface-shading-5,material-uv-repair-1.1,
+D3,T3.2,PBR Material & Surface Shading-6,6,pbr-material-and-surface-shading-6,tasks/D3/T3.2/pbr-material-and-surface-shading-6,provider-external66,provider_external66.judges:ExternalVerifier
+D3,T3.2,PBR Material & Surface Shading-7,7,pbr-material-and-surface-shading-7,tasks/D3/T3.2/pbr-material-and-surface-shading-7,q9-functional-material-v2,provider_external66.judges:ExternalVerifier
+D3,T3.2,PBR Material & Surface Shading-8,8,pbr-material-and-surface-shading-8,tasks/D3/T3.2/pbr-material-and-surface-shading-8,shading-helmet-outcome-1.1,provider_external66.judges:ExternalVerifier
+D3,T3.2,PBR Material & Surface Shading-9,9,pbr-material-and-surface-shading-9,tasks/D3/T3.2/pbr-material-and-surface-shading-9,Texture-TravelBag-01-v2-author-package,provider_external66.judges:ExternalVerifier
+D4,T4.1,Part-to-Whole Rigid Assembly-1,1,part-to-whole-rigid-assembly-1,tasks/D4/T4.1/part-to-whole-rigid-assembly-1,assembly_v21_continuous_geometry_review,
+D4,T4.1,Part-to-Whole Rigid Assembly-2,2,part-to-whole-rigid-assembly-2,tasks/D4/T4.1/part-to-whole-rigid-assembly-2,assembly_v21_continuous_geometry_review,
+D4,T4.1,Part-to-Whole Rigid Assembly-3,3,part-to-whole-rigid-assembly-3,tasks/D4/T4.1/part-to-whole-rigid-assembly-3,assembly_v21_continuous_geometry_review,
+D4,T4.1,Part-to-Whole Rigid Assembly-4,4,part-to-whole-rigid-assembly-4,tasks/D4/T4.1/part-to-whole-rigid-assembly-4,assembly_v21_continuous_geometry_review,
+D4,T4.1,Part-to-Whole Rigid Assembly-5,5,part-to-whole-rigid-assembly-5,tasks/D4/T4.1/part-to-whole-rigid-assembly-5,assembly_v21_continuous_geometry_review,
+D4,T4.1,Part-to-Whole Rigid Assembly-6,6,part-to-whole-rigid-assembly-6,tasks/D4/T4.1/part-to-whole-rigid-assembly-6,assembly_v21_continuous_geometry_review,
+D4,T4.1,Part-to-Whole Rigid Assembly-7,7,part-to-whole-rigid-assembly-7,tasks/D4/T4.1/part-to-whole-rigid-assembly-7,assembly_v21_continuous_geometry_review,
+D4,T4.1,Part-to-Whole Rigid Assembly-8,8,part-to-whole-rigid-assembly-8,tasks/D4/T4.1/part-to-whole-rigid-assembly-8,assembly_v21_continuous_geometry_review,
+D4,T4.1,Part-to-Whole Rigid Assembly-9,9,part-to-whole-rigid-assembly-9,tasks/D4/T4.1/part-to-whole-rigid-assembly-9,assembly_v21_continuous_geometry_review,
+D4,T4.1,Part-to-Whole Rigid Assembly-10,10,part-to-whole-rigid-assembly-10,tasks/D4/T4.1/part-to-whole-rigid-assembly-10,assembly_v21_continuous_geometry_review,
+D4,T4.1,Part-to-Whole Rigid Assembly-11,11,part-to-whole-rigid-assembly-11,tasks/D4/T4.1/part-to-whole-rigid-assembly-11,assembly_v21_continuous_geometry_review,
+D4,T4.2,Relational Scene Layout Editing-1,1,relational-scene-layout-editing-1,tasks/D4/T4.2/relational-scene-layout-editing-1,t42-local-credit-v4-20261117,
+D4,T4.2,Relational Scene Layout Editing-2,2,relational-scene-layout-editing-2,tasks/D4/T4.2/relational-scene-layout-editing-2,t42-local-credit-v4-20261117,
+D4,T4.2,Relational Scene Layout Editing-3,3,relational-scene-layout-editing-3,tasks/D4/T4.2/relational-scene-layout-editing-3,t42-local-credit-v4-20261117,
+D4,T4.2,Relational Scene Layout Editing-4,4,relational-scene-layout-editing-4,tasks/D4/T4.2/relational-scene-layout-editing-4,t42-local-credit-v4-20261117,
+D4,T4.2,Relational Scene Layout Editing-5,5,relational-scene-layout-editing-5,tasks/D4/T4.2/relational-scene-layout-editing-5,t42-local-credit-v4-20261117,
+D4,T4.2,Relational Scene Layout Editing-6,6,relational-scene-layout-editing-6,tasks/D4/T4.2/relational-scene-layout-editing-6,t42-local-credit-v4-20261117,
+D4,T4.2,Relational Scene Layout Editing-7,7,relational-scene-layout-editing-7,tasks/D4/T4.2/relational-scene-layout-editing-7,t42-local-credit-v4-20261117,
+D4,T4.2,Relational Scene Layout Editing-8,8,relational-scene-layout-editing-8,tasks/D4/T4.2/relational-scene-layout-editing-8,t42-local-credit-v4-20261117,
+D5,T5.1,Skeleton Articulation & Fitting-1,1,skeleton-articulation-and-fitting-1,tasks/D5/T5.1/skeleton-articulation-and-fitting-1,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.1,Skeleton Articulation & Fitting-2,2,skeleton-articulation-and-fitting-2,tasks/D5/T5.1/skeleton-articulation-and-fitting-2,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.1,Skeleton Articulation & Fitting-3,3,skeleton-articulation-and-fitting-3,tasks/D5/T5.1/skeleton-articulation-and-fitting-3,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.1,Skeleton Articulation & Fitting-4,4,skeleton-articulation-and-fitting-4,tasks/D5/T5.1/skeleton-articulation-and-fitting-4,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.1,Skeleton Articulation & Fitting-5,5,skeleton-articulation-and-fitting-5,tasks/D5/T5.1/skeleton-articulation-and-fitting-5,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.1,Skeleton Articulation & Fitting-6,6,skeleton-articulation-and-fitting-6,tasks/D5/T5.1/skeleton-articulation-and-fitting-6,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.1,Skeleton Articulation & Fitting-7,7,skeleton-articulation-and-fitting-7,tasks/D5/T5.1/skeleton-articulation-and-fitting-7,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.1,Skeleton Articulation & Fitting-8,8,skeleton-articulation-and-fitting-8,tasks/D5/T5.1/skeleton-articulation-and-fitting-8,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.1,Skeleton Articulation & Fitting-9,9,skeleton-articulation-and-fitting-9,tasks/D5/T5.1/skeleton-articulation-and-fitting-9,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.1,Skeleton Articulation & Fitting-10,10,skeleton-articulation-and-fitting-10,tasks/D5/T5.1/skeleton-articulation-and-fitting-10,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.2,Skinning & Weight Binding-1,1,skinning-and-weight-binding-1,tasks/D5/T5.2/skinning-and-weight-binding-1,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.2,Skinning & Weight Binding-2,2,skinning-and-weight-binding-2,tasks/D5/T5.2/skinning-and-weight-binding-2,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.2,Skinning & Weight Binding-3,3,skinning-and-weight-binding-3,tasks/D5/T5.2/skinning-and-weight-binding-3,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.2,Skinning & Weight Binding-4,4,skinning-and-weight-binding-4,tasks/D5/T5.2/skinning-and-weight-binding-4,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.2,Skinning & Weight Binding-5,5,skinning-and-weight-binding-5,tasks/D5/T5.2/skinning-and-weight-binding-5,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.2,Skinning & Weight Binding-6,6,skinning-and-weight-binding-6,tasks/D5/T5.2/skinning-and-weight-binding-6,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.2,Skinning & Weight Binding-7,7,skinning-and-weight-binding-7,tasks/D5/T5.2/skinning-and-weight-binding-7,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.2,Skinning & Weight Binding-8,8,skinning-and-weight-binding-8,tasks/D5/T5.2/skinning-and-weight-binding-8,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.2,Skinning & Weight Binding-9,9,skinning-and-weight-binding-9,tasks/D5/T5.2/skinning-and-weight-binding-9,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.2,Skinning & Weight Binding-10,10,skinning-and-weight-binding-10,tasks/D5/T5.2/skinning-and-weight-binding-10,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.3,End-to-End Deformable Rigging-1,1,end-to-end-deformable-rigging-1,tasks/D5/T5.3/end-to-end-deformable-rigging-1,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.3,End-to-End Deformable Rigging-2,2,end-to-end-deformable-rigging-2,tasks/D5/T5.3/end-to-end-deformable-rigging-2,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.3,End-to-End Deformable Rigging-3,3,end-to-end-deformable-rigging-3,tasks/D5/T5.3/end-to-end-deformable-rigging-3,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.3,End-to-End Deformable Rigging-4,4,end-to-end-deformable-rigging-4,tasks/D5/T5.3/end-to-end-deformable-rigging-4,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.3,End-to-End Deformable Rigging-5,5,end-to-end-deformable-rigging-5,tasks/D5/T5.3/end-to-end-deformable-rigging-5,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.3,End-to-End Deformable Rigging-6,6,end-to-end-deformable-rigging-6,tasks/D5/T5.3/end-to-end-deformable-rigging-6,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.3,End-to-End Deformable Rigging-7,7,end-to-end-deformable-rigging-7,tasks/D5/T5.3/end-to-end-deformable-rigging-7,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.3,End-to-End Deformable Rigging-8,8,end-to-end-deformable-rigging-8,tasks/D5/T5.3/end-to-end-deformable-rigging-8,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.3,End-to-End Deformable Rigging-9,9,end-to-end-deformable-rigging-9,tasks/D5/T5.3/end-to-end-deformable-rigging-9,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D5,T5.3,End-to-End Deformable Rigging-10,10,end-to-end-deformable-rigging-10,tasks/D5/T5.3/end-to-end-deformable-rigging-10,shared-character-deform-v3,character_runtime.verifier:CharacterVerifier
+D6,T6.1,Cross-Skeleton Motion Retargeting-1,1,cross-skeleton-motion-retargeting-1,tasks/D6/T6.1/cross-skeleton-motion-retargeting-1,retarget-v22-required-components-product-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.1,Cross-Skeleton Motion Retargeting-2,2,cross-skeleton-motion-retargeting-2,tasks/D6/T6.1/cross-skeleton-motion-retargeting-2,retarget-v22-required-components-product-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.1,Cross-Skeleton Motion Retargeting-3,3,cross-skeleton-motion-retargeting-3,tasks/D6/T6.1/cross-skeleton-motion-retargeting-3,retarget-v22-required-components-product-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.1,Cross-Skeleton Motion Retargeting-4,4,cross-skeleton-motion-retargeting-4,tasks/D6/T6.1/cross-skeleton-motion-retargeting-4,retarget-v22-required-components-product-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.1,Cross-Skeleton Motion Retargeting-5,5,cross-skeleton-motion-retargeting-5,tasks/D6/T6.1/cross-skeleton-motion-retargeting-5,retarget-v22-required-components-product-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.1,Cross-Skeleton Motion Retargeting-6,6,cross-skeleton-motion-retargeting-6,tasks/D6/T6.1/cross-skeleton-motion-retargeting-6,retarget-v22-required-components-product-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.1,Cross-Skeleton Motion Retargeting-7,7,cross-skeleton-motion-retargeting-7,tasks/D6/T6.1/cross-skeleton-motion-retargeting-7,retarget-v22-required-components-product-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.1,Cross-Skeleton Motion Retargeting-8,8,cross-skeleton-motion-retargeting-8,tasks/D6/T6.1/cross-skeleton-motion-retargeting-8,retarget-v22-required-components-product-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.1,Cross-Skeleton Motion Retargeting-9,9,cross-skeleton-motion-retargeting-9,tasks/D6/T6.1/cross-skeleton-motion-retargeting-9,retarget-v22-required-components-product-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.1,Cross-Skeleton Motion Retargeting-10,10,cross-skeleton-motion-retargeting-10,tasks/D6/T6.1/cross-skeleton-motion-retargeting-10,retarget-v22-required-components-product-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.1,Cross-Skeleton Motion Retargeting-11,11,cross-skeleton-motion-retargeting-11,tasks/D6/T6.1/cross-skeleton-motion-retargeting-11,retarget-v22-required-components-product-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.1,Cross-Skeleton Motion Retargeting-12,12,cross-skeleton-motion-retargeting-12,tasks/D6/T6.1/cross-skeleton-motion-retargeting-12,retarget-v22-required-components-product-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.2,Motion Sequence Repair & Transfer-1,1,motion-sequence-repair-and-transfer-1,tasks/D6/T6.2/motion-sequence-repair-and-transfer-1,l317-motion-focus-v9-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.2,Motion Sequence Repair & Transfer-2,2,motion-sequence-repair-and-transfer-2,tasks/D6/T6.2/motion-sequence-repair-and-transfer-2,l317-motion-focus-v9-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.2,Motion Sequence Repair & Transfer-3,3,motion-sequence-repair-and-transfer-3,tasks/D6/T6.2/motion-sequence-repair-and-transfer-3,l317-motion-focus-v9-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.2,Motion Sequence Repair & Transfer-4,4,motion-sequence-repair-and-transfer-4,tasks/D6/T6.2/motion-sequence-repair-and-transfer-4,l317-motion-focus-v9-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.2,Motion Sequence Repair & Transfer-5,5,motion-sequence-repair-and-transfer-5,tasks/D6/T6.2/motion-sequence-repair-and-transfer-5,l317-motion-focus-v9-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.2,Motion Sequence Repair & Transfer-6,6,motion-sequence-repair-and-transfer-6,tasks/D6/T6.2/motion-sequence-repair-and-transfer-6,l317-motion-focus-v9-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.2,Motion Sequence Repair & Transfer-7,7,motion-sequence-repair-and-transfer-7,tasks/D6/T6.2/motion-sequence-repair-and-transfer-7,l317-motion-focus-v9-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.2,Motion Sequence Repair & Transfer-8,8,motion-sequence-repair-and-transfer-8,tasks/D6/T6.2/motion-sequence-repair-and-transfer-8,l317-motion-focus-v9-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.2,Motion Sequence Repair & Transfer-9,9,motion-sequence-repair-and-transfer-9,tasks/D6/T6.2/motion-sequence-repair-and-transfer-9,l317-motion-focus-v9-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.2,Motion Sequence Repair & Transfer-10,10,motion-sequence-repair-and-transfer-10,tasks/D6/T6.2/motion-sequence-repair-and-transfer-10,l317-motion-focus-v9-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.3,Playable Character & Socket Integration-1,1,playable-character-and-socket-integration-1,tasks/D6/T6.3/playable-character-and-socket-integration-1,l110-motion-focus-v8-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.3,Playable Character & Socket Integration-2,2,playable-character-and-socket-integration-2,tasks/D6/T6.3/playable-character-and-socket-integration-2,l110-motion-focus-v8-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.3,Playable Character & Socket Integration-3,3,playable-character-and-socket-integration-3,tasks/D6/T6.3/playable-character-and-socket-integration-3,l110-motion-focus-v8-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.3,Playable Character & Socket Integration-4,4,playable-character-and-socket-integration-4,tasks/D6/T6.3/playable-character-and-socket-integration-4,l110-motion-focus-v8-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.3,Playable Character & Socket Integration-5,5,playable-character-and-socket-integration-5,tasks/D6/T6.3/playable-character-and-socket-integration-5,l110-motion-focus-v8-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.3,Playable Character & Socket Integration-6,6,playable-character-and-socket-integration-6,tasks/D6/T6.3/playable-character-and-socket-integration-6,l110-motion-focus-v8-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.3,Playable Character & Socket Integration-7,7,playable-character-and-socket-integration-7,tasks/D6/T6.3/playable-character-and-socket-integration-7,l110-motion-focus-v8-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.3,Playable Character & Socket Integration-8,8,playable-character-and-socket-integration-8,tasks/D6/T6.3/playable-character-and-socket-integration-8,l110-motion-focus-v8-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.3,Playable Character & Socket Integration-9,9,playable-character-and-socket-integration-9,tasks/D6/T6.3/playable-character-and-socket-integration-9,l110-motion-focus-v8-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D6,T6.3,Playable Character & Socket Integration-10,10,playable-character-and-socket-integration-10,tasks/D6/T6.3/playable-character-and-socket-integration-10,l110-motion-focus-v8-30deg-2026-11-11,character_runtime.verifier:CharacterVerifier
+D7,T7.1,Asset Standardization & Exchange-1,1,asset-standardization-and-exchange-1,tasks/D7/T7.1/asset-standardization-and-exchange-1,provider-external66,provider_external66.judges:ExternalVerifier
+D7,T7.1,Asset Standardization & Exchange-2,2,asset-standardization-and-exchange-2,tasks/D7/T7.1/asset-standardization-and-exchange-2,provider-external66,provider_external66.judges:ExternalVerifier
+D7,T7.1,Asset Standardization & Exchange-3,3,asset-standardization-and-exchange-3,tasks/D7/T7.1/asset-standardization-and-exchange-3,provider-external66,provider_external66.judges:ExternalVerifier
+D7,T7.1,Asset Standardization & Exchange-4,4,asset-standardization-and-exchange-4,tasks/D7/T7.1/asset-standardization-and-exchange-4,provider-external66,provider_external66.judges:ExternalVerifier
+D7,T7.1,Asset Standardization & Exchange-5,5,asset-standardization-and-exchange-5,tasks/D7/T7.1/asset-standardization-and-exchange-5,provider-external66,provider_external66.judges:ExternalVerifier
+D7,T7.1,Asset Standardization & Exchange-6,6,asset-standardization-and-exchange-6,tasks/D7/T7.1/asset-standardization-and-exchange-6,provider-external66,provider_external66.judges:ExternalVerifier
+D7,T7.1,Asset Standardization & Exchange-7,7,asset-standardization-and-exchange-7,tasks/D7/T7.1/asset-standardization-and-exchange-7,provider-external66,provider_external66.judges:ExternalVerifier
+D7,T7.1,Asset Standardization & Exchange-8,8,asset-standardization-and-exchange-8,tasks/D7/T7.1/asset-standardization-and-exchange-8,provider-external66,provider_external66.judges:ExternalVerifier
+D7,T7.1,Asset Standardization & Exchange-9,9,asset-standardization-and-exchange-9,tasks/D7/T7.1/asset-standardization-and-exchange-9,provider-external66,provider_external66.judges:ExternalVerifier
+D7,T7.1,Asset Standardization & Exchange-10,10,asset-standardization-and-exchange-10,tasks/D7/T7.1/asset-standardization-and-exchange-10,provider-external66,provider_external66.judges:ExternalVerifier
+D7,T7.1,Asset Standardization & Exchange-11,11,asset-standardization-and-exchange-11,tasks/D7/T7.1/asset-standardization-and-exchange-11,provider-external66,provider_external66.judges:ExternalVerifier
+D7,T7.2,Visual & Deformation QA Diagnosis-1,1,visual-and-deformation-qa-diagnosis-1,tasks/D7/T7.2/visual-and-deformation-qa-diagnosis-1,l009-visual-report-visible-f1-v4,
+D7,T7.2,Visual & Deformation QA Diagnosis-2,2,visual-and-deformation-qa-diagnosis-2,tasks/D7/T7.2/visual-and-deformation-qa-diagnosis-2,l009-visual-report-visible-f1-v4,
+D7,T7.2,Visual & Deformation QA Diagnosis-3,3,visual-and-deformation-qa-diagnosis-3,tasks/D7/T7.2/visual-and-deformation-qa-diagnosis-3,l009-visual-report-visible-f1-v4,
+D7,T7.2,Visual & Deformation QA Diagnosis-4,4,visual-and-deformation-qa-diagnosis-4,tasks/D7/T7.2/visual-and-deformation-qa-diagnosis-4,l009-visual-report-visible-f1-v4,
+D7,T7.2,Visual & Deformation QA Diagnosis-5,5,visual-and-deformation-qa-diagnosis-5,tasks/D7/T7.2/visual-and-deformation-qa-diagnosis-5,l009-visual-report-visible-f1-v4,
+D7,T7.2,Visual & Deformation QA Diagnosis-6,6,visual-and-deformation-qa-diagnosis-6,tasks/D7/T7.2/visual-and-deformation-qa-diagnosis-6,l009-visual-report-visible-f1-v4,
+D7,T7.2,Visual & Deformation QA Diagnosis-7,7,visual-and-deformation-qa-diagnosis-7,tasks/D7/T7.2/visual-and-deformation-qa-diagnosis-7,l009-visual-report-visible-f1-v4,
+D7,T7.2,Visual & Deformation QA Diagnosis-8,8,visual-and-deformation-qa-diagnosis-8,tasks/D7/T7.2/visual-and-deformation-qa-diagnosis-8,l009-visual-report-visible-f1-v4,
+D7,T7.2,Visual & Deformation QA Diagnosis-9,9,visual-and-deformation-qa-diagnosis-9,tasks/D7/T7.2/visual-and-deformation-qa-diagnosis-9,l009-visual-report-visible-f1-v4,
+D7,T7.2,Visual & Deformation QA Diagnosis-10,10,visual-and-deformation-qa-diagnosis-10,tasks/D7/T7.2/visual-and-deformation-qa-diagnosis-10,l009-visual-report-visible-f1-v4,

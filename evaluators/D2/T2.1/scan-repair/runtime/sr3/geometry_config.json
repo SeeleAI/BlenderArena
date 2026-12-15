@@ -1,0 +1,55 @@
+{
+  "version": "scan-repair-v2-draft-20261116.1",
+  "status": "draft_not_for_formal_ranking",
+  "seed": 91307,
+  "sample_count": 50000,
+  "ray_resolution": 112,
+  "distance_scales": [
+    0.001,
+    0.003,
+    0.008,
+    0.018
+  ],
+  "region_size": 0.08,
+  "minimum_region_samples": 8,
+  "feature_radius": 0.015,
+  "feature_variation_threshold": 0.12,
+  "normal_angle_scales_deg": [
+    10,
+    20,
+    35
+  ],
+  "weld_tolerance": 1e-06,
+  "weights": {
+    "shape": 0.15,
+    "structure": 0.25,
+    "surface": 0.3,
+    "integrity": 0.1,
+    "visual": 0.2
+  },
+  "caps": {
+    "severe_component_below": 0.25,
+    "severe_score_cap": 39,
+    "incomplete_component_below": 0.5,
+    "incomplete_score_cap": 69,
+    "coverage_tolerance": 0.008,
+    "coverage_required": 0.95,
+    "coverage_severe_below": 0.8,
+    "orientation_required": 0.95,
+    "orientation_severe_below": 0.7,
+    "layers_required": 0.9,
+    "layers_severe_below": 0.65
+  },
+  "visual": {
+    "independent_judges": 2,
+    "disagreement_threshold": 20,
+    "dimensions": [
+      "shape",
+      "structure",
+      "surface",
+      "repair_completion"
+    ],
+    "minimum_confidence": 0.7
+  },
+  "notes": "Lengths are fractions of the longest reference bounding-box side. No candidate alignment. Thresholds are initial design choices, not fitted to model scores."
+}

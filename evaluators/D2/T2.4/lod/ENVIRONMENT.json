@@ -1,0 +1,7 @@
+{
+  "OBJECT_PRIORITY_ROOT": "${BLENDERArena_ROOT}/evaluators/D2/T2.4/lod",
+  "HARBOR_FORMAL_MANIFEST": "${BLENDERArena_ROOT}/evaluators/D2/T2.4/lod/bindings/external/MANIFEST.json",
+  "HARBOR_HOST_POLICY": "${BLENDERArena_ROOT}/evaluators/common/host/configs/host-runtime.json",
+  "HARBOR_DNS_AUDIT_DIR": "${BLENDERArena_ROOT}/evaluators/D2/T2.4/lod/telemetry",
+  "PYTHONPATH": "${BLENDERArena_ROOT}/evaluators/D2/T2.4/lod/runtime/shared:${BLENDERArena_ROOT}/evaluators/D2/T2.4/lod/runtime/external:${BLENDERArena_ROOT}/evaluators/D2/T2.4/lod/runtime/modeling"
+}

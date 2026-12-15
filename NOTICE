@@ -1,0 +1,27 @@
+BlenderArena
+Copyright 2026 Seele AI Team
+
+Licensing Overview (Dual-License Model):
+- Code, Harbor bindings, evaluators, tooling, and documentation in the GitHub
+  repository are licensed under the Apache License, Version 2.0 (see LICENSE).
+- Original benchmark task packages, prompts, fixtures, and author-created
+  assets in the Hugging Face dataset are licensed under the Creative Commons
+  Attribution 4.0 International License (CC BY 4.0).
+
+Third-Party Assets:
+Task packages include 116 third-party 3D assets sourced from public community
+repositories for benchmark evaluation:
+- Objaverse / Sketchfab (65 assets): CC BY 4.0
+- Quaternius (21 assets): CC0 1.0
+- Poly Haven (15 assets): CC0 1.0
+- BlenderKit (10 assets): CC0 1.0
+- KayKit (4 assets): CC0 1.0
+- Kenney (1 asset): CC0 1.0
+
+All third-party assets remain subject to their respective original licenses
+and terms of use.
+
+Notice and Takedown:
+If you are a rights holder of any asset included in BlenderArena and wish to
+update attribution details or request removal, please contact the maintainers
+at blenderarena@seeles.ai or open an issue on the GitHub repository.

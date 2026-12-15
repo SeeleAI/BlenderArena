@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "max_active_cases": 54,
+  "network_slots": {
+    "solver": 128,
+    "verifier": 128
+  },
+  "subnet_pool": "10.237.0.0/16",
+  "subnet_prefix": 28,
+  "state_directory": "~/.local/state/blenderarena-harbor",
+  "minimum_available_memory_gib": 48,
+  "maximum_load_per_cpu": 0.8,
+  "deepseek": {
+    "concurrency_levels": [
+      15,
+      12,
+      8,
+      5
+    ],
+    "cooldown_seconds": 60,
+    "transport_failure_window_seconds": 120,
+    "transport_failures_before_downgrade": 2,
+    "automatic_upward_recovery": false
+  },
+  "qwen": {
+    "concurrency_levels": [
+      12,
+      8,
+      5
+    ],
+    "cooldown_seconds": 60,
+    "transport_failure_window_seconds": 120,
+    "transport_failures_before_downgrade": 2,
+    "automatic_upward_recovery": false
+  }
+}

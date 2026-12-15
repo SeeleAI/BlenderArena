@@ -1,0 +1,45 @@
+name: Leaderboard Submission
+description: Submit official BlenderArena evaluation results (202 Tasks) for verification and leaderboard inclusion.
+title: "[Leaderboard] <Model / Agent Name>"
+labels: ["leaderboard"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit a full **BlenderArena (202 Tasks)** evaluation for leaderboard verification.
+        For private or pre-release model evaluations, email **blenderarena@seeles.ai**.
+  - type: input
+    id: model_name
+    attributes:
+      label: Model / Agent Name
+      placeholder: e.g., GPT-6 Astra (Harness v1)
+    validations:
+      required: true
+  - type: input
+    id: provider
+    attributes:
+      label: Organization / Provider
+      placeholder: e.g., OpenAI
+    validations:
+      required: true
+  - type: textarea
+    id: config
+    attributes:
+      label: Harness, Reasoning & Runtime Configuration
+      description: Reasoning effort, temperature, MCP/vision settings, wall-clock timeout (7200s), and container runtime image SHA-256.
+    validations:
+      required: true
+  - type: textarea
+    id: scores
+    attributes:
+      label: Headline Scores (Micro, Track-Macro, Scored Denominator)
+      description: Include `TASK_RESULTS.csv` / `score_results.py` summary metrics (202 Tasks, zero per-task score retries).
+    validations:
+      required: true
+  - type: input
+    id: artifacts
+    attributes:
+      label: Run Summary / Verification Link (or PR #)
+      description: Link to your pull request updating `data/leaderboard.json`, run summary archive, and sample trajectories for verification.
+    validations:
+      required: true

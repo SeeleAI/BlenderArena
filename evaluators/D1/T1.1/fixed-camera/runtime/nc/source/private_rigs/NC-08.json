@@ -1,0 +1,5598 @@
+{
+  "schema": "nc-private-render-rig-v1",
+  "version": "nc-fixed-camera-v39",
+  "task_id": "NC-08",
+  "design_source": "Public nominal dimensions, published states and independent semantic layout; no submitted answer read",
+  "nominal_dimensions_m": [
+    0.85,
+    0.09,
+    1.2
+  ],
+  "observation_bounds_m": [
+    [
+      -0.425,
+      -0.045,
+      0
+    ],
+    [
+      0.425,
+      0.045,
+      1.2
+    ]
+  ],
+  "shots": [
+    {
+      "id": "overview/front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.3439999233415947,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1536,
+        1536
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "overview/rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.0
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.34400000656808,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1536,
+        1536
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "overview/left",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.1920928244535389e-07,
+          0.0,
+          -0.9999998807907104,
+          -6.0
+        ],
+        [
+          -0.9999998807907104,
+          1.1920928244535389e-07,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.9999998807907104,
+          1.1920928244535389e-07,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.3439999319076534,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1536,
+        1536
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "overview/right",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.1920928244535389e-07,
+          0.0,
+          0.9999998807907104,
+          6.0
+        ],
+        [
+          0.9999998807907104,
+          1.1920928244535389e-07,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.9999998807907104,
+          1.1920928244535389e-07,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.3439999319076534,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1536,
+        1536
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "overview/top",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -1.0,
+          8.742277657347586e-08,
+          0.0,
+          0.0
+        ],
+        [
+          -8.742277657347586e-08,
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          6.599999904632568
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.9520000355150972,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1536,
+        1536
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "overview/bottom",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -1.0,
+          8.742277657347586e-08,
+          -7.64274186065882e-15,
+          0.0
+        ],
+        [
+          8.742277657347586e-08,
+          1.0,
+          -8.742277657347586e-08,
+          0.0
+        ],
+        [
+          -1.57852960400897e-24,
+          -8.742277657347586e-08,
+          -1.0,
+          -5.400000095367432
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.9520000355150972,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1536,
+        1536
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "overview/three_quarter",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.18257418274879456,
+          0.40824830532073975,
+          2.4494895935058594
+        ],
+        [
+          0.44721361994743347,
+          0.36514830589294434,
+          -0.8164966702461243,
+          -4.898979187011719
+        ],
+        [
+          -1.6116999290716194e-08,
+          0.9128710031509399,
+          0.4082482159137726,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.4375162792205811,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1536,
+        1536
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "overview/rear_quarter",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.8944272398948669,
+          0.18257415294647217,
+          -0.40824830532073975,
+          -2.4494895935058594
+        ],
+        [
+          -0.4472135901451111,
+          -0.36514848470687866,
+          0.8164965510368347,
+          4.898979187011719
+        ],
+        [
+          -6.70459670004675e-08,
+          0.9128709435462952,
+          0.4082483649253845,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.437516145706177,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1536,
+        1536
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "beauty/soft",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.18257418274879456,
+          0.40824830532073975,
+          2.4494895935058594
+        ],
+        [
+          0.44721361994743347,
+          0.36514830589294434,
+          -0.8164966702461243,
+          -4.898979187011719
+        ],
+        [
+          -1.6116999290716194e-08,
+          0.9128710031509399,
+          0.4082482159137726,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.4375162792205811,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1536,
+        1536
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "beauty/strip",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.18257418274879456,
+          0.40824830532073975,
+          2.4494895935058594
+        ],
+        [
+          0.44721361994743347,
+          0.36514830589294434,
+          -0.8164966702461243,
+          -4.898979187011719
+        ],
+        [
+          -1.6116999290716194e-08,
+          0.9128710031509399,
+          0.4082482159137726,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.4375162792205811,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1536,
+        1536
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "strip",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "clay/front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.3439999233415947,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": "neutral",
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "clay/three_quarter",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.18257418274879456,
+          0.40824830532073975,
+          2.4494895935058594
+        ],
+        [
+          0.44721361994743347,
+          0.36514830589294434,
+          -0.8164966702461243,
+          -4.898979187011719
+        ],
+        [
+          -1.6116999290716194e-08,
+          0.9128710031509399,
+          0.4082482159137726,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.4375162792205811,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": "neutral",
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "highlight/strip_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.09759000688791275,
+          0.43643584847450256,
+          2.618614673614502
+        ],
+        [
+          0.44721364974975586,
+          0.19517987966537476,
+          -0.8728716969490051,
+          -5.237229347229004
+        ],
+        [
+          -1.5198406089211858e-08,
+          0.9759002327919006,
+          0.21821776032447815,
+          1.9093073606491089
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.4241898143291474,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "strip",
+      "material_override": "neutral",
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "highlight/strip_side",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.4472135007381439,
+          0.19518013298511505,
+          -0.8728716373443604,
+          -5.237229347229004
+        ],
+        [
+          -0.8944272994995117,
+          0.09758979082107544,
+          -0.4364358186721802,
+          -2.618614673614502
+        ],
+        [
+          -1.273577083793498e-07,
+          0.9759001731872559,
+          0.21821781992912292,
+          1.9093073606491089
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.5072584065794947,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "strip",
+      "material_override": "neutral",
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "roles/frame_core_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.3439999233415947,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "role",
+      "role": "frame_core",
+      "fixture": null
+    },
+    {
+      "id": "roles/frame_core_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.0
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.34400000656808,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "role",
+      "role": "frame_core",
+      "fixture": null
+    },
+    {
+      "id": "roles/scope_frame_core",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.18257418274879456,
+          0.40824830532073975,
+          2.4494895935058594
+        ],
+        [
+          0.44721361994743347,
+          0.36514830589294434,
+          -0.8164966702461243,
+          -4.898979187011719
+        ],
+        [
+          -1.6116999290716194e-08,
+          0.9128710031509399,
+          0.4082482159137726,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.4375162792205811,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "mask",
+      "role": "frame_core",
+      "fixture": null
+    },
+    {
+      "id": "detail/frame_core_context_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.3400000035762787
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.42,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.3400000035762787,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/frame_core_macro_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.3400000035762787
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.07,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.3400000035762787,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/frame_core_context_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          0.3400000035762787
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.0
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.42,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.3400000035762787,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/frame_core_macro_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          0.3400000035762787
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.0
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.07,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.3400000035762787,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "material_swap/replace_role_frame_core",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.18257418274879456,
+          0.40824830532073975,
+          2.4494895935058594
+        ],
+        [
+          0.44721361994743347,
+          0.36514830589294434,
+          -0.8164966702461243,
+          -4.898979187011719
+        ],
+        [
+          -1.6116999290716194e-08,
+          0.9128710031509399,
+          0.4082482159137726,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.4375162792205811,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "replace",
+      "role": "frame_core",
+      "fixture": null
+    },
+    {
+      "id": "roles/crest_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.3439999233415947,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "role",
+      "role": "crest",
+      "fixture": null
+    },
+    {
+      "id": "roles/crest_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.0
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.34400000656808,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "role",
+      "role": "crest",
+      "fixture": null
+    },
+    {
+      "id": "roles/scope_crest",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.18257418274879456,
+          0.40824830532073975,
+          2.4494895935058594
+        ],
+        [
+          0.44721361994743347,
+          0.36514830589294434,
+          -0.8164966702461243,
+          -4.898979187011719
+        ],
+        [
+          -1.6116999290716194e-08,
+          0.9128710031509399,
+          0.4082482159137726,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.4375162792205811,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "mask",
+      "role": "crest",
+      "fixture": null
+    },
+    {
+      "id": "detail/crest_context_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          1.1039999723434448
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.42,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        1.1039999723434448
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/crest_macro_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          1.1039999723434448
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.07,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        1.1039999723434448
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/crest_context_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.0
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          1.1039999723434448
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.42,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        1.1039999723434448
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/crest_macro_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.0
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          1.1039999723434448
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.07,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        1.1039999723434448
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "material_swap/replace_role_crest",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.18257418274879456,
+          0.40824830532073975,
+          2.4494895935058594
+        ],
+        [
+          0.44721361994743347,
+          0.36514830589294434,
+          -0.8164966702461243,
+          -4.898979187011719
+        ],
+        [
+          -1.6116999290716194e-08,
+          0.9128710031509399,
+          0.4082482159137726,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.4375162792205811,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "replace",
+      "role": "crest",
+      "fixture": null
+    },
+    {
+      "id": "roles/scroll_left_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.3439999233415947,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "role",
+      "role": "scroll_left",
+      "fixture": null
+    },
+    {
+      "id": "roles/scroll_left_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.0
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.34400000656808,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "role",
+      "role": "scroll_left",
+      "fixture": null
+    },
+    {
+      "id": "roles/scope_scroll_left",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.18257418274879456,
+          0.40824830532073975,
+          2.4494895935058594
+        ],
+        [
+          0.44721361994743347,
+          0.36514830589294434,
+          -0.8164966702461243,
+          -4.898979187011719
+        ],
+        [
+          -1.6116999290716194e-08,
+          0.9128710031509399,
+          0.4082482159137726,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.4375162792205811,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "mask",
+      "role": "scroll_left",
+      "fixture": null
+    },
+    {
+      "id": "detail/scroll_left_context_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.3230000138282776
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.8399999737739563
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.42,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        -0.3230000138282776,
+        0.0,
+        0.8399999737739563
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/scroll_left_macro_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.3230000138282776
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.8399999737739563
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.07,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        -0.3230000138282776,
+        0.0,
+        0.8399999737739563
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/scroll_left_context_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          -0.3230000138282776
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.0
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.8399999737739563
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.42,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        -0.3230000138282776,
+        0.0,
+        0.8399999737739563
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/scroll_left_macro_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          -0.3230000138282776
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.0
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.8399999737739563
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.07,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        -0.3230000138282776,
+        0.0,
+        0.8399999737739563
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "material_swap/replace_role_scroll_left",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.18257418274879456,
+          0.40824830532073975,
+          2.4494895935058594
+        ],
+        [
+          0.44721361994743347,
+          0.36514830589294434,
+          -0.8164966702461243,
+          -4.898979187011719
+        ],
+        [
+          -1.6116999290716194e-08,
+          0.9128710031509399,
+          0.4082482159137726,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.4375162792205811,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "replace",
+      "role": "scroll_left",
+      "fixture": null
+    },
+    {
+      "id": "roles/scroll_right_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.3439999233415947,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "role",
+      "role": "scroll_right",
+      "fixture": null
+    },
+    {
+      "id": "roles/scroll_right_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.0
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.34400000656808,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "role",
+      "role": "scroll_right",
+      "fixture": null
+    },
+    {
+      "id": "roles/scope_scroll_right",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.18257418274879456,
+          0.40824830532073975,
+          2.4494895935058594
+        ],
+        [
+          0.44721361994743347,
+          0.36514830589294434,
+          -0.8164966702461243,
+          -4.898979187011719
+        ],
+        [
+          -1.6116999290716194e-08,
+          0.9128710031509399,
+          0.4082482159137726,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.4375162792205811,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "mask",
+      "role": "scroll_right",
+      "fixture": null
+    },
+    {
+      "id": "detail/scroll_right_context_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.3230000138282776
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.8399999737739563
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.42,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.3230000138282776,
+        0.0,
+        0.8399999737739563
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/scroll_right_macro_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.3230000138282776
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.8399999737739563
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.07,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.3230000138282776,
+        0.0,
+        0.8399999737739563
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/scroll_right_context_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          0.3230000138282776
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.0
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.8399999737739563
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.42,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.3230000138282776,
+        0.0,
+        0.8399999737739563
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/scroll_right_macro_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          0.3230000138282776
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.0
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.8399999737739563
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.07,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.3230000138282776,
+        0.0,
+        0.8399999737739563
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "material_swap/replace_role_scroll_right",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.18257418274879456,
+          0.40824830532073975,
+          2.4494895935058594
+        ],
+        [
+          0.44721361994743347,
+          0.36514830589294434,
+          -0.8164966702461243,
+          -4.898979187011719
+        ],
+        [
+          -1.6116999290716194e-08,
+          0.9128710031509399,
+          0.4082482159137726,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.4375162792205811,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "replace",
+      "role": "scroll_right",
+      "fixture": null
+    },
+    {
+      "id": "roles/leaf_clusters_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.3439999233415947,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "role",
+      "role": "leaf_clusters",
+      "fixture": null
+    },
+    {
+      "id": "roles/leaf_clusters_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.0
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.34400000656808,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "role",
+      "role": "leaf_clusters",
+      "fixture": null
+    },
+    {
+      "id": "roles/scope_leaf_clusters",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.18257418274879456,
+          0.40824830532073975,
+          2.4494895935058594
+        ],
+        [
+          0.44721361994743347,
+          0.36514830589294434,
+          -0.8164966702461243,
+          -4.898979187011719
+        ],
+        [
+          -1.6116999290716194e-08,
+          0.9128710031509399,
+          0.4082482159137726,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.4375162792205811,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "mask",
+      "role": "leaf_clusters",
+      "fixture": null
+    },
+    {
+      "id": "detail/leaf_clusters_context_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.289000004529953
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.9599999785423279
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.42,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        -0.289000004529953,
+        0.0,
+        0.9599999785423279
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/leaf_clusters_macro_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.289000004529953
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.9599999785423279
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.07,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        -0.289000004529953,
+        0.0,
+        0.9599999785423279
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/leaf_clusters_context_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          -0.289000004529953
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.0
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.9599999785423279
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.42,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        -0.289000004529953,
+        0.0,
+        0.9599999785423279
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/leaf_clusters_macro_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          -0.289000004529953
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.0
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.9599999785423279
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.07,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        -0.289000004529953,
+        0.0,
+        0.9599999785423279
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "material_swap/replace_role_leaf_clusters",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.18257418274879456,
+          0.40824830532073975,
+          2.4494895935058594
+        ],
+        [
+          0.44721361994743347,
+          0.36514830589294434,
+          -0.8164966702461243,
+          -4.898979187011719
+        ],
+        [
+          -1.6116999290716194e-08,
+          0.9128710031509399,
+          0.4082482159137726,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.4375162792205811,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "replace",
+      "role": "leaf_clusters",
+      "fixture": null
+    },
+    {
+      "id": "roles/inner_bead_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.3439999233415947,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "role",
+      "role": "inner_bead",
+      "fixture": null
+    },
+    {
+      "id": "roles/inner_bead_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.0
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.34400000656808,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "role",
+      "role": "inner_bead",
+      "fixture": null
+    },
+    {
+      "id": "roles/scope_inner_bead",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.18257418274879456,
+          0.40824830532073975,
+          2.4494895935058594
+        ],
+        [
+          0.44721361994743347,
+          0.36514830589294434,
+          -0.8164966702461243,
+          -4.898979187011719
+        ],
+        [
+          -1.6116999290716194e-08,
+          0.9128710031509399,
+          0.4082482159137726,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.4375162792205811,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "mask",
+      "role": "inner_bead",
+      "fixture": null
+    },
+    {
+      "id": "detail/inner_bead_context_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.24650000035762787
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.035999774932861
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.6600000262260437
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.42,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        -0.24650000035762787,
+        -0.035999998450279236,
+        0.6600000262260437
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/inner_bead_macro_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.24650000035762787
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.035999774932861
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.6600000262260437
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.07,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        -0.24650000035762787,
+        -0.035999998450279236,
+        0.6600000262260437
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/inner_bead_context_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          -0.24650000035762787
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          5.964000225067139
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.6600000262260437
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.42,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        -0.24650000035762787,
+        -0.035999998450279236,
+        0.6600000262260437
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/inner_bead_macro_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          -0.24650000035762787
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          5.964000225067139
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.6600000262260437
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.07,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        -0.24650000035762787,
+        -0.035999998450279236,
+        0.6600000262260437
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "material_swap/replace_role_inner_bead",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.18257418274879456,
+          0.40824830532073975,
+          2.4494895935058594
+        ],
+        [
+          0.44721361994743347,
+          0.36514830589294434,
+          -0.8164966702461243,
+          -4.898979187011719
+        ],
+        [
+          -1.6116999290716194e-08,
+          0.9128710031509399,
+          0.4082482159137726,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.4375162792205811,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "replace",
+      "role": "inner_bead",
+      "fixture": null
+    },
+    {
+      "id": "roles/mirror_glass_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.3439999233415947,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "role",
+      "role": "mirror_glass",
+      "fixture": null
+    },
+    {
+      "id": "roles/mirror_glass_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.0
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.34400000656808,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "role",
+      "role": "mirror_glass",
+      "fixture": null
+    },
+    {
+      "id": "roles/scope_mirror_glass",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.18257418274879456,
+          0.40824830532073975,
+          2.4494895935058594
+        ],
+        [
+          0.44721361994743347,
+          0.36514830589294434,
+          -0.8164966702461243,
+          -4.898979187011719
+        ],
+        [
+          -1.6116999290716194e-08,
+          0.9128710031509399,
+          0.4082482159137726,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.4375162792205811,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "mask",
+      "role": "mirror_glass",
+      "fixture": null
+    },
+    {
+      "id": "detail/mirror_glass_context_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.42,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/mirror_glass_macro_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.07,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/mirror_glass_context_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.0
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.42,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/mirror_glass_macro_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.0
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.07,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "material_swap/replace_role_mirror_glass",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.18257418274879456,
+          0.40824830532073975,
+          2.4494895935058594
+        ],
+        [
+          0.44721361994743347,
+          0.36514830589294434,
+          -0.8164966702461243,
+          -4.898979187011719
+        ],
+        [
+          -1.6116999290716194e-08,
+          0.9128710031509399,
+          0.4082482159137726,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.4375162792205811,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "replace",
+      "role": "mirror_glass",
+      "fixture": null
+    },
+    {
+      "id": "roles/backing_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.3439999233415947,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "role",
+      "role": "backing",
+      "fixture": null
+    },
+    {
+      "id": "roles/backing_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.0
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.34400000656808,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "role",
+      "role": "backing",
+      "fixture": null
+    },
+    {
+      "id": "roles/scope_backing",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.18257418274879456,
+          0.40824830532073975,
+          2.4494895935058594
+        ],
+        [
+          0.44721361994743347,
+          0.36514830589294434,
+          -0.8164966702461243,
+          -4.898979187011719
+        ],
+        [
+          -1.6116999290716194e-08,
+          0.9128710031509399,
+          0.4082482159137726,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.4375162792205811,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "mask",
+      "role": "backing",
+      "fixture": null
+    },
+    {
+      "id": "detail/backing_context_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -5.964000225067139
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.42,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.035999998450279236,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/backing_macro_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -5.964000225067139
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.07,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.035999998450279236,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/backing_context_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.035999774932861
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.42,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.035999998450279236,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/backing_macro_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.035999774932861
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.07,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.035999998450279236,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "material_swap/replace_role_backing",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.18257418274879456,
+          0.40824830532073975,
+          2.4494895935058594
+        ],
+        [
+          0.44721361994743347,
+          0.36514830589294434,
+          -0.8164966702461243,
+          -4.898979187011719
+        ],
+        [
+          -1.6116999290716194e-08,
+          0.9128710031509399,
+          0.4082482159137726,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.4375162792205811,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "replace",
+      "role": "backing",
+      "fixture": null
+    },
+    {
+      "id": "roles/mounts_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.3439999233415947,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "role",
+      "role": "mounts",
+      "fixture": null
+    },
+    {
+      "id": "roles/mounts_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.0
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.34400000656808,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "role",
+      "role": "mounts",
+      "fixture": null
+    },
+    {
+      "id": "roles/scope_mounts",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.18257418274879456,
+          0.40824830532073975,
+          2.4494895935058594
+        ],
+        [
+          0.44721361994743347,
+          0.36514830589294434,
+          -0.8164966702461243,
+          -4.898979187011719
+        ],
+        [
+          -1.6116999290716194e-08,
+          0.9128710031509399,
+          0.4082482159137726,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.4375162792205811,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "mask",
+      "role": "mounts",
+      "fixture": null
+    },
+    {
+      "id": "detail/mounts_context_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.21250000596046448
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -5.954999923706055
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.8399999737739563
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.42,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.21250000596046448,
+        0.04500000178813934,
+        0.8399999737739563
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/mounts_macro_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.21250000596046448
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -5.954999923706055
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.8399999737739563
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.07,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.21250000596046448,
+        0.04500000178813934,
+        0.8399999737739563
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/mounts_context_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          0.21250000596046448
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.045000076293945
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.8399999737739563
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.42,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.21250000596046448,
+        0.04500000178813934,
+        0.8399999737739563
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "detail/mounts_macro_rear",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.9999999403953552,
+          8.742277657347586e-08,
+          0.0,
+          0.21250000596046448
+        ],
+        [
+          0.0,
+          3.4228538225988814e-08,
+          0.9999999403953552,
+          6.045000076293945
+        ],
+        [
+          8.742277657347586e-08,
+          0.9999999403953552,
+          3.4228538225988814e-08,
+          0.8399999737739563
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 0.07,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.21250000596046448,
+        0.04500000178813934,
+        0.8399999737739563
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "material_swap/replace_role_mounts",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.18257418274879456,
+          0.40824830532073975,
+          2.4494895935058594
+        ],
+        [
+          0.44721361994743347,
+          0.36514830589294434,
+          -0.8164966702461243,
+          -4.898979187011719
+        ],
+        [
+          -1.6116999290716194e-08,
+          0.9128710031509399,
+          0.4082482159137726,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.4375162792205811,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "replace",
+      "role": "mounts",
+      "fixture": null
+    },
+    {
+      "id": "material_swap/role_edit_baseline",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.18257418274879456,
+          0.40824830532073975,
+          2.4494895935058594
+        ],
+        [
+          0.44721361994743347,
+          0.36514830589294434,
+          -0.8164966702461243,
+          -4.898979187011719
+        ],
+        [
+          -1.6116999290716194e-08,
+          0.9128710031509399,
+          0.4082482159137726,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.4375162792205811,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "motion/frame_1_front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.3439999233415947,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1536,
+        1536
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "motion/frame_1_rear_quarter",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          -0.8944272398948669,
+          0.18257415294647217,
+          -0.40824830532073975,
+          -2.4494895935058594
+        ],
+        [
+          -0.4472135901451111,
+          -0.36514848470687866,
+          0.8164965510368347,
+          4.898979187011719
+        ],
+        [
+          -6.70459670004675e-08,
+          0.9128709435462952,
+          0.4082483649253845,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.437516145706177,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1536,
+        1536
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "section/cut_x",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.15064869821071625,
+          0.4210759699344635,
+          2.526455879211426
+        ],
+        [
+          0.4472135901451111,
+          0.30129751563072205,
+          -0.8421518802642822,
+          -5.052911758422852
+        ],
+        [
+          -5.6189534802797425e-08,
+          0.9415544271469116,
+          0.3368608355522156,
+          2.6211647987365723
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.439237615764141,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": "neutral",
+      "operation": "section",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "section/cut_side",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          6.54646541420334e-08,
+          -0.09950369596481323,
+          0.9950372576713562,
+          5.9702229499816895
+        ],
+        [
+          1.0,
+          -4.765838923503907e-08,
+          -1.1906129770977714e-07,
+          0.0
+        ],
+        [
+          5.938254332704673e-09,
+          0.9950372576713562,
+          0.09950363636016846,
+          1.1970223188400269
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.432057597672771,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": "neutral",
+      "operation": "section",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "negative_space/front",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.422854177870249e-08,
+          -0.9999999403953552,
+          -6.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          3.422854177870249e-08,
+          0.6000000238418579
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.3439999233415947,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": "neutral",
+      "operation": "asset",
+      "role": null,
+      "fixture": null
+    },
+    {
+      "id": "mirror_check/reflection_board",
+      "frame": 1,
+      "camera_to_world": [
+        [
+          0.8944271802902222,
+          -0.18257418274879456,
+          0.40824830532073975,
+          2.4494895935058594
+        ],
+        [
+          0.44721361994743347,
+          0.36514830589294434,
+          -0.8164966702461243,
+          -4.898979187011719
+        ],
+        [
+          -1.6116999290716194e-08,
+          0.9128710031509399,
+          0.4082482159137726,
+          3.0494894981384277
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "projection": "ORTHO",
+      "ortho_scale": 1.4375162792205811,
+      "lens_mm": 50,
+      "sensor_width_mm": 36,
+      "clip_start": 0.00011999999999999999,
+      "clip_end": 24.0,
+      "resolution": [
+        1024,
+        1024
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.6000000238418579
+      ],
+      "lighting": "soft",
+      "material_override": null,
+      "operation": "reflection",
+      "role": null,
+      "fixture": null
+    }
+  ],
+  "lighting": {
+    "soft": [
+      {
+        "name": "key",
+        "matrix_world": [
+          [
+            0.8320502638816833,
+            -0.3547874093055725,
+            0.4264015257358551,
+            2.4000000953674316
+          ],
+          [
+            0.5547002553939819,
+            0.5321811437606812,
+            -0.6396021842956543,
+            -3.6000001430511475
+          ],
+          [
+            -6.800283358643355e-08,
+            0.768706202507019,
+            0.6396020650863647,
+            4.200000286102295
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "energy": 864.0,
+        "shape": "DISK",
+        "size": 3.0,
+        "size_y": 3.5999999999999996
+      },
+      {
+        "name": "fill",
+        "matrix_world": [
+          [
+            0.44721361994743347,
+            0.3651483654975891,
+            -0.8164965510368347,
+            -2.4000000953674316
+          ],
+          [
+            -0.8944271802902222,
+            0.18257419764995575,
+            -0.40824830532073975,
+            -1.2000000476837158
+          ],
+          [
+            7.030987347889095e-09,
+            0.9128709435462952,
+            0.40824827551841736,
+            1.8000000715255737
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "energy": 360.0,
+        "shape": "DISK",
+        "size": 2.4,
+        "size_y": 3.5999999999999996
+      },
+      {
+        "name": "rim",
+        "matrix_world": [
+          [
+            -0.999999463558197,
+            -8.742276236262114e-08,
+            -1.3999442067830908e-14,
+            0.0
+          ],
+          [
+            7.274013569258386e-08,
+            -0.8320499062538147,
+            0.5546998977661133,
+            2.4000000953674316
+          ],
+          [
+            -4.849341905810434e-08,
+            0.5546998977661133,
+            0.8320504426956177,
+            4.200000286102295
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "energy": 1008.0,
+        "shape": "DISK",
+        "size": 2.4,
+        "size_y": 3.5999999999999996
+      }
+    ],
+    "strip": [
+      {
+        "name": "key",
+        "matrix_world": [
+          [
+            0.8320502638816833,
+            -0.3547874093055725,
+            0.4264015257358551,
+            2.4000000953674316
+          ],
+          [
+            0.5547002553939819,
+            0.5321811437606812,
+            -0.6396021842956543,
+            -3.6000001430511475
+          ],
+          [
+            -6.800283358643355e-08,
+            0.768706202507019,
+            0.6396020650863647,
+            4.200000286102295
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "energy": 864.0,
+        "shape": "RECTANGLE",
+        "size": 0.144,
+        "size_y": 3.5999999999999996
+      },
+      {
+        "name": "fill",
+        "matrix_world": [
+          [
+            0.44721361994743347,
+            0.3651483654975891,
+            -0.8164965510368347,
+            -2.4000000953674316
+          ],
+          [
+            -0.8944271802902222,
+            0.18257419764995575,
+            -0.40824830532073975,
+            -1.2000000476837158
+          ],
+          [
+            7.030987347889095e-09,
+            0.9128709435462952,
+            0.40824827551841736,
+            1.8000000715255737
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "energy": 360.0,
+        "shape": "RECTANGLE",
+        "size": 0.144,
+        "size_y": 3.5999999999999996
+      },
+      {
+        "name": "rim",
+        "matrix_world": [
+          [
+            -0.999999463558197,
+            -8.742276236262114e-08,
+            -1.3999442067830908e-14,
+            0.0
+          ],
+          [
+            7.274013569258386e-08,
+            -0.8320499062538147,
+            0.5546998977661133,
+            2.4000000953674316
+          ],
+          [
+            -4.849341905810434e-08,
+            0.5546998977661133,
+            0.8320504426956177,
+            4.200000286102295
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "energy": 1008.0,
+        "shape": "RECTANGLE",
+        "size": 0.144,
+        "size_y": 3.5999999999999996
+      }
+    ],
+    "backlight": [
+      {
+        "name": "key",
+        "matrix_world": [
+          [
+            -0.9912277460098267,
+            -0.0930413082242012,
+            0.09386464208364487,
+            0.48000001907348633
+          ],
+          [
+            0.13216374814510345,
+            -0.6978093385696411,
+            0.703984797000885,
+            3.6000001430511475
+          ],
+          [
+            -4.0567620374076796e-08,
+            0.7102149128913879,
+            0.7039849162101746,
+            4.200000286102295
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "energy": 604.8,
+        "shape": "DISK",
+        "size": 3.0,
+        "size_y": 3.5999999999999996
+      },
+      {
+        "name": "fill",
+        "matrix_world": [
+          [
+            -0.9284769296646118,
+            0.2526994049549103,
+            -0.2721654772758484,
+            -0.48000001907348633
+          ],
+          [
+            -0.371390700340271,
+            -0.6317485570907593,
+            0.6804139018058777,
+            1.2000000476837158
+          ],
+          [
+            5.2122018701084016e-08,
+            0.7328281402587891,
+            0.6804138422012329,
+            1.8000000715255737
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "energy": 252.0,
+        "shape": "DISK",
+        "size": 2.4,
+        "size_y": 3.5999999999999996
+      },
+      {
+        "name": "rim",
+        "matrix_world": [
+          [
+            -0.999999463558197,
+            -8.742276236262114e-08,
+            -1.3999442067830908e-14,
+            0.0
+          ],
+          [
+            7.274013569258386e-08,
+            -0.8320499062538147,
+            0.5546998977661133,
+            2.4000000953674316
+          ],
+          [
+            -4.849341905810434e-08,
+            0.5546998977661133,
+            0.8320504426956177,
+            4.200000286102295
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "energy": 705.5999999999999,
+        "shape": "DISK",
+        "size": 2.4,
+        "size_y": 3.5999999999999996
+      }
+    ]
+  },
+  "fidelity_cameras": {
+    "1": {
+      "front": {
+        "id": "fidelity/front",
+        "frame": 1,
+        "camera_to_world": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            3.422854177870249e-08,
+            -0.9999999403953552,
+            -6.71999979019165
+          ],
+          [
+            0.0,
+            0.9999999403953552,
+            3.422854177870249e-08,
+            0.6000000238418579
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "projection": "ORTHO",
+        "ortho_scale": 1.3439999233415947,
+        "lens_mm": 50,
+        "sensor_width_mm": 36,
+        "clip_start": 0.00013439999233415948,
+        "clip_end": 26.879998466831893,
+        "resolution": [
+          320,
+          320
+        ],
+        "target": [
+          0.0,
+          0.0,
+          0.6000000238418579
+        ],
+        "lighting": "soft",
+        "material_override": null,
+        "operation": "asset",
+        "role": null,
+        "fixture": null
+      },
+      "rear": {
+        "id": "fidelity/rear",
+        "frame": 1,
+        "camera_to_world": [
+          [
+            -0.9999999403953552,
+            8.742277657347586e-08,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            3.4228538225988814e-08,
+            0.9999999403953552,
+            6.71999979019165
+          ],
+          [
+            8.742277657347586e-08,
+            0.9999999403953552,
+            3.4228538225988814e-08,
+            0.6000000238418579
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "projection": "ORTHO",
+        "ortho_scale": 1.3439999233415947,
+        "lens_mm": 50,
+        "sensor_width_mm": 36,
+        "clip_start": 0.00013439999233415948,
+        "clip_end": 26.879998466831893,
+        "resolution": [
+          320,
+          320
+        ],
+        "target": [
+          0.0,
+          0.0,
+          0.6000000238418579
+        ],
+        "lighting": "soft",
+        "material_override": null,
+        "operation": "asset",
+        "role": null,
+        "fixture": null
+      },
+      "left": {
+        "id": "fidelity/left",
+        "frame": 1,
+        "camera_to_world": [
+          [
+            1.1920928244535389e-07,
+            0.0,
+            -0.9999998807907104,
+            -6.71999979019165
+          ],
+          [
+            -0.9999998807907104,
+            1.1920928244535389e-07,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.9999998807907104,
+            1.1920928244535389e-07,
+            0.6000000238418579
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "projection": "ORTHO",
+        "ortho_scale": 1.3439999233415947,
+        "lens_mm": 50,
+        "sensor_width_mm": 36,
+        "clip_start": 0.00013439999233415948,
+        "clip_end": 26.879998466831893,
+        "resolution": [
+          320,
+          320
+        ],
+        "target": [
+          0.0,
+          0.0,
+          0.6000000238418579
+        ],
+        "lighting": "soft",
+        "material_override": null,
+        "operation": "asset",
+        "role": null,
+        "fixture": null
+      },
+      "right": {
+        "id": "fidelity/right",
+        "frame": 1,
+        "camera_to_world": [
+          [
+            1.1920928244535389e-07,
+            0.0,
+            0.9999998807907104,
+            6.71999979019165
+          ],
+          [
+            0.9999998807907104,
+            1.1920928244535389e-07,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.9999998807907104,
+            1.1920928244535389e-07,
+            0.6000000238418579
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "projection": "ORTHO",
+        "ortho_scale": 1.3439999233415947,
+        "lens_mm": 50,
+        "sensor_width_mm": 36,
+        "clip_start": 0.00013439999233415948,
+        "clip_end": 26.879998466831893,
+        "resolution": [
+          320,
+          320
+        ],
+        "target": [
+          0.0,
+          0.0,
+          0.6000000238418579
+        ],
+        "lighting": "soft",
+        "material_override": null,
+        "operation": "asset",
+        "role": null,
+        "fixture": null
+      },
+      "top": {
+        "id": "fidelity/top",
+        "frame": 1,
+        "camera_to_world": [
+          [
+            -1.0,
+            8.742277657347586e-08,
+            0.0,
+            0.0
+          ],
+          [
+            -8.742277657347586e-08,
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            7.319999694824219
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "projection": "ORTHO",
+        "ortho_scale": 1.3439999233415947,
+        "lens_mm": 50,
+        "sensor_width_mm": 36,
+        "clip_start": 0.00013439999233415948,
+        "clip_end": 26.879998466831893,
+        "resolution": [
+          320,
+          320
+        ],
+        "target": [
+          0.0,
+          0.0,
+          0.6000000238418579
+        ],
+        "lighting": "soft",
+        "material_override": null,
+        "operation": "asset",
+        "role": null,
+        "fixture": null
+      },
+      "bottom": {
+        "id": "fidelity/bottom",
+        "frame": 1,
+        "camera_to_world": [
+          [
+            -1.0,
+            8.742277657347586e-08,
+            -7.64274186065882e-15,
+            0.0
+          ],
+          [
+            8.742277657347586e-08,
+            1.0,
+            -8.742277657347586e-08,
+            0.0
+          ],
+          [
+            -1.57852960400897e-24,
+            -8.742277657347586e-08,
+            -1.0,
+            -6.119999885559082
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "projection": "ORTHO",
+        "ortho_scale": 1.3439999233415947,
+        "lens_mm": 50,
+        "sensor_width_mm": 36,
+        "clip_start": 0.00013439999233415948,
+        "clip_end": 26.879998466831893,
+        "resolution": [
+          320,
+          320
+        ],
+        "target": [
+          0.0,
+          0.0,
+          0.6000000238418579
+        ],
+        "lighting": "soft",
+        "material_override": null,
+        "operation": "asset",
+        "role": null,
+        "fixture": null
+      }
+    },
+    "2": {
+      "front": {
+        "id": "fidelity/front",
+        "frame": 2,
+        "camera_to_world": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            3.422854177870249e-08,
+            -0.9999999403953552,
+            -6.71999979019165
+          ],
+          [
+            0.0,
+            0.9999999403953552,
+            3.422854177870249e-08,
+            0.6000000238418579
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "projection": "ORTHO",
+        "ortho_scale": 1.3439999233415947,
+        "lens_mm": 50,
+        "sensor_width_mm": 36,
+        "clip_start": 0.00013439999233415948,
+        "clip_end": 26.879998466831893,
+        "resolution": [
+          320,
+          320
+        ],
+        "target": [
+          0.0,
+          0.0,
+          0.6000000238418579
+        ],
+        "lighting": "soft",
+        "material_override": null,
+        "operation": "asset",
+        "role": null,
+        "fixture": null
+      },
+      "rear": {
+        "id": "fidelity/rear",
+        "frame": 2,
+        "camera_to_world": [
+          [
+            -0.9999999403953552,
+            8.742277657347586e-08,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            3.4228538225988814e-08,
+            0.9999999403953552,
+            6.71999979019165
+          ],
+          [
+            8.742277657347586e-08,
+            0.9999999403953552,
+            3.4228538225988814e-08,
+            0.6000000238418579
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "projection": "ORTHO",
+        "ortho_scale": 1.3439999233415947,
+        "lens_mm": 50,
+        "sensor_width_mm": 36,
+        "clip_start": 0.00013439999233415948,
+        "clip_end": 26.879998466831893,
+        "resolution": [
+          320,
+          320
+        ],
+        "target": [
+          0.0,
+          0.0,
+          0.6000000238418579
+        ],
+        "lighting": "soft",
+        "material_override": null,
+        "operation": "asset",
+        "role": null,
+        "fixture": null
+      },
+      "left": {
+        "id": "fidelity/left",
+        "frame": 2,
+        "camera_to_world": [
+          [
+            1.1920928244535389e-07,
+            0.0,
+            -0.9999998807907104,
+            -6.71999979019165
+          ],
+          [
+            -0.9999998807907104,
+            1.1920928244535389e-07,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.9999998807907104,
+            1.1920928244535389e-07,
+            0.6000000238418579
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "projection": "ORTHO",
+        "ortho_scale": 1.3439999233415947,
+        "lens_mm": 50,
+        "sensor_width_mm": 36,
+        "clip_start": 0.00013439999233415948,
+        "clip_end": 26.879998466831893,
+        "resolution": [
+          320,
+          320
+        ],
+        "target": [
+          0.0,
+          0.0,
+          0.6000000238418579
+        ],
+        "lighting": "soft",
+        "material_override": null,
+        "operation": "asset",
+        "role": null,
+        "fixture": null
+      },
+      "right": {
+        "id": "fidelity/right",
+        "frame": 2,
+        "camera_to_world": [
+          [
+            1.1920928244535389e-07,
+            0.0,
+            0.9999998807907104,
+            6.71999979019165
+          ],
+          [
+            0.9999998807907104,
+            1.1920928244535389e-07,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.9999998807907104,
+            1.1920928244535389e-07,
+            0.6000000238418579
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "projection": "ORTHO",
+        "ortho_scale": 1.3439999233415947,
+        "lens_mm": 50,
+        "sensor_width_mm": 36,
+        "clip_start": 0.00013439999233415948,
+        "clip_end": 26.879998466831893,
+        "resolution": [
+          320,
+          320
+        ],
+        "target": [
+          0.0,
+          0.0,
+          0.6000000238418579
+        ],
+        "lighting": "soft",
+        "material_override": null,
+        "operation": "asset",
+        "role": null,
+        "fixture": null
+      },
+      "top": {
+        "id": "fidelity/top",
+        "frame": 2,
+        "camera_to_world": [
+          [
+            -1.0,
+            8.742277657347586e-08,
+            0.0,
+            0.0
+          ],
+          [
+            -8.742277657347586e-08,
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            7.319999694824219
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "projection": "ORTHO",
+        "ortho_scale": 1.3439999233415947,
+        "lens_mm": 50,
+        "sensor_width_mm": 36,
+        "clip_start": 0.00013439999233415948,
+        "clip_end": 26.879998466831893,
+        "resolution": [
+          320,
+          320
+        ],
+        "target": [
+          0.0,
+          0.0,
+          0.6000000238418579
+        ],
+        "lighting": "soft",
+        "material_override": null,
+        "operation": "asset",
+        "role": null,
+        "fixture": null
+      },
+      "bottom": {
+        "id": "fidelity/bottom",
+        "frame": 2,
+        "camera_to_world": [
+          [
+            -1.0,
+            8.742277657347586e-08,
+            -7.64274186065882e-15,
+            0.0
+          ],
+          [
+            8.742277657347586e-08,
+            1.0,
+            -8.742277657347586e-08,
+            0.0
+          ],
+          [
+            -1.57852960400897e-24,
+            -8.742277657347586e-08,
+            -1.0,
+            -6.119999885559082
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "projection": "ORTHO",
+        "ortho_scale": 1.3439999233415947,
+        "lens_mm": 50,
+        "sensor_width_mm": 36,
+        "clip_start": 0.00013439999233415948,
+        "clip_end": 26.879998466831893,
+        "resolution": [
+          320,
+          320
+        ],
+        "target": [
+          0.0,
+          0.0,
+          0.6000000238418579
+        ],
+        "lighting": "soft",
+        "material_override": null,
+        "operation": "asset",
+        "role": null,
+        "fixture": null
+      }
+    }
+  },
+  "world_color": [
+    0.15,
+    0.15,
+    0.15,
+    1
+  ],
+  "world_strength": 0.35,
+  "view_transform": "AgX",
+  "exposure": 0,
+  "samples": 24,
+  "duplicate_view_ids_forbidden": true,
+  "private": true
+}

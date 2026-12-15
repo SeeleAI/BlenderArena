@@ -1,0 +1,16 @@
+{
+  "parent_image_id": "blenderarena-release-base:5.1.2",
+  "bridge_image_id": "blenderarena-release-evaluator:5.1.2-v1.0",
+  "upstream_base_url": "https://api.provider.example/v1",
+  "solver_timeout_sec": 7199,
+  "vlm_timeout_sec": 7199,
+  "time_accounting": "wall time; waiting and reconnects included; queue wait excluded",
+  "verifier_image_id": "blenderarena-release-base:5.1.2",
+  "vlm_model": "gpt-6.1-sol",
+  "vlm_effort": "high",
+  "solver_protocols": {
+    "gpt": "Responses",
+    "deepseek/qwen": "Responses-to-Chat Completions"
+  },
+  "upstream_key_in_solver": false
+}
