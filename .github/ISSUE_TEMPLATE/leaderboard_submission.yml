@@ -39,7 +39,7 @@ body:
   - type: input
     id: artifacts
     attributes:
-      label: Run Summary / Verification Link (or PR #)
-      description: Link to your pull request updating `data/leaderboard.json`, run summary archive, and sample trajectories for verification.
+      label: Verification materials link
+      description: Provide a link to your run summary CSVs, container image digests, run configuration, and sample trajectories. Remove credentials and other sensitive information before sharing.
     validations:
       required: true
