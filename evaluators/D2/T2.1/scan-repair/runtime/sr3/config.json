@@ -35,7 +35,7 @@
     "shared_identical_evidence_for_all_repeats": true
   },
   "judge": {
-    "family": "sol_only",
+    "family": "explicit_single_model",
     "proposed_request_model": "gpt-6.1-sol",
     "record_returned_model": true,
     "independent_contexts": 3,

@@ -53,11 +53,7 @@ def main():
                         chunks.append(chunk)
             answer, metadata = responses_parser.parse_sse(b''.join(chunks).decode())
             row['response_metadata'] = metadata
-            # This gateway accepts the  routing alias and reports the
-            # canonical model name in Responses. Both identify the same Sol
-            # request; preserve the actual returned value in the evidence.
-            ret_m = str(metadata.get('model') or ''); exp_m = str(packet['model'])
-            if not ret_m or not (ret_m == exp_m or ret_m.startswith(exp_m) or exp_m.startswith(ret_m)):
+            if not packet['model'] or metadata.get('model') != packet['model']:
                 fatal = True
                 raise ValueError('provider_response_model_mismatch')
             validate_vote(rules, answer)

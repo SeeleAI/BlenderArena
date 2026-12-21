@@ -50,7 +50,7 @@ def main():
                         if event.get('type') in ['response.failed', 'response.incomplete', 'error']:
                             raise RuntimeError('Upstream did not complete: ' + event['type'])
             if (not response or response.get('status') != 'completed' or not response.get('id') or
-                    not (str(response.get('model') or '').startswith(str(body.get('model'))) or str(body.get('model')).startswith(str(response.get('model') or '')))):
+                    response.get('model') != body['model']):
                 raise RuntimeError('Missing completion or unexpected judge response model')
             text = ''.join(part.get('text', '') for item in response.get('output', [])
                            if item.get('type') == 'message' for part in item.get('content', [])

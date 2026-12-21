@@ -46,7 +46,7 @@ async def review_slot(logs):
                 'admitted': owned is not None, 'max_combined_streams': binding['max_combined_visual_streams'],
                 'reserved_legacy_streams': legacy, 'new_stream_slots': available,
                 'waiting_seconds': time.monotonic() - started,
-                'existing_cases_unchanged': True, 'model': 'gpt-6.1-sol', 'effort': 'high'})
+                'existing_cases_unchanged': True, 'model': os.environ.get('HARBOR_VLM_MODEL', 'gpt-6.1-sol'), 'effort': 'high'})
             if owned is None:
                 await asyncio.sleep(2)
         yield

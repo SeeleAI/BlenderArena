@@ -16,7 +16,11 @@ from pathlib import Path
 
 
 LOG = Path("/logs/verifier")
-MODEL = "gpt-6.1-sol"
+MODEL = os.environ.get("HARBOR_VLM_MODEL", "gpt-6.1-sol")
+
+
+class JudgeModelMismatch(RuntimeError):
+    pass
 
 
 def write(name: str, value: object) -> None:
@@ -46,8 +50,8 @@ def read_response(raw: bytes) -> tuple[dict, str]:
                 response = event.get("response")
     if not isinstance(response, dict) or response.get("status") != "completed":
         raise RuntimeError("missing completed Responses result")
-    if response.get("model") not in {MODEL, "gpt-6.1-sol"}:
-        raise RuntimeError("unexpected VLM response model")
+    if response.get("model") != MODEL:
+        raise JudgeModelMismatch(f"unexpected VLM response model: requested {MODEL!r}, returned {response.get('model')!r}")
     chunks: list[str] = []
     for item in response.get("output", []):
         if item.get("type") != "message":
@@ -205,6 +209,9 @@ def main() -> None:
             (LOG / f"attempt-{attempt:04d}.sse").write_bytes(raw)
             response, output_text = read_response(raw)
             break
+        except JudgeModelMismatch as exc:
+            write(f"attempt-{attempt:04d}.json", {"error": str(exc)})
+            raise
         except urllib.error.HTTPError as exc:
             error = exc.read().decode(errors="replace")
             write(f"attempt-{attempt:04d}.json", {"http_status": exc.code, "error": error})

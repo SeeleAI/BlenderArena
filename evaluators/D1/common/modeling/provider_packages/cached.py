@@ -42,7 +42,7 @@ def original_aggregate(entry, logs, png_trial):
         attempt = row['attempt']
         raw = png_trial/f'verifier/attempt-{attempt:04d}.sse'
         response, metadata = parser.parse_sse(raw.read_text())
-        if metadata.get('model') not in [VLM_MODEL,'gpt-6.1-sol'] or row.get('http_status') != 200:
+        if metadata.get('model') != VLM_MODEL or row.get('http_status') != 200:
             raise ValueError('cached completed response model or HTTP status differs')
         # Map this runtime attempt to its real gateway request, preserving the
         # original request and usage even if a final log-copy step failed.

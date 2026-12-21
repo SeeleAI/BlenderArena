@@ -14,7 +14,7 @@ from pathlib import Path
 
 from rewardkit import agents
 
-MODEL = 'gpt-6.1-sol'
+MODEL = os.environ.get('HARBOR_VLM_MODEL', 'gpt-6.1-sol')
 LOG = Path('/logs/verifier')
 VIEWS = ('front', 'back', 'left', 'right', 'top', 'bottom')
 original_build = agents.CodexBackend._build_command

@@ -96,7 +96,7 @@ class PNGVerifier(Verifier):
         if checked.return_code:
             raise RuntimeError('PNG-only image contents differ from evidence manifest')
         async with gateway(self.environment, self.trial_paths.verifier_dir, manifest['image_sha256']) as token:
-            self.override_env.update(HARBOR_FORMAL_LOCAL_TOKEN=token,
+            self.override_env.update(HARBOR_FORMAL_LOCAL_TOKEN=token, HARBOR_VLM_MODEL=manifest['model'],
                                      VLM_TIME_LIMIT_SEC=str(manifest['time_limit_sec']))
             return await super().verify()
 

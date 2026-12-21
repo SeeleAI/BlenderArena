@@ -1,4 +1,4 @@
-"""Bounded, auditable Sol-only inference. Never save credential headers."""
+"""Bounded, auditable judge inference. Never save credential headers."""
 from __future__ import annotations
 import asyncio
 from contextlib import asynccontextmanager
@@ -21,7 +21,7 @@ from provider_lab.common import load_credentials,DEFAULT_SECRET,endpoint_candida
 
 @asynccontextmanager
 async def provider_slot():
-    """Enforce at most five Sol calls across replay and native verifier processes."""
+    """Enforce at most five judge calls across replay and native verifier processes."""
     directory = ROOT/'harbor/controls/scan-repair-v3-provider'
     try:
         directory.mkdir(parents=True, exist_ok=True)
@@ -60,7 +60,11 @@ def output_text(response):
 class Runtime:
     def __init__(self,batch):
         self.batch=Path(batch).resolve();self.config=load(HERE/'config.json');self.profile=load(self.batch/'task_profile.json')
-        self.secret=load_credentials(DEFAULT_SECRET);self.provider=urlsplit(self.secret['base_url']).hostname
+        self.request_model=os.environ.get('HARBOR_VLM_MODEL',self.config['judge']['request_model'])
+        if not self.request_model.strip() or self.request_model!=self.request_model.strip():
+            raise ValueError('invalid_configured_judge_model')
+        self.secret=load_credentials(Path(os.environ.get('HARBOR_FORMAL_CREDENTIAL_FILE',DEFAULT_SECRET)))
+        self.provider=urlsplit(self.secret['base_url']).hostname
         self.sem=asyncio.Semaphore(self.config['judge']['global_provider_concurrency'])
         self.snapshot=implementation_hashes();self.profile_hash=sha(self.batch/'task_profile.json')
         self.canonical=prompt(self.config,self.profile)
@@ -107,11 +111,12 @@ class Runtime:
                 content.append({'type':'input_text','text':'The previous independent request did not satisfy the JSON output format. Re-examine the same images and strictly follow the schema, keeping notes concise. Do not reference prior scores or alter your true quality judgment to satisfy formatting.'})
             for key,raw in images:
                 content.extend([{'type':'input_text','text':'Image: '+key},{'type':'input_image','image_url':'data:image/png;base64,'+base64.b64encode(raw).decode(),'detail':'high'}])
-            body={'model':self.config['judge']['request_model'],'reasoning':{'effort':self.config['judge']['reasoning_effort']},
+            body={'model':self.request_model,'reasoning':{'effort':self.config['judge']['reasoning_effort']},
                   'max_output_tokens':self.config['judge']['max_output_tokens'],'input':[{'role':'user','content':content}],
                   'text':{'format':{'type':'json_object'}},'stream':True,'store':False}
             write(folder/'request.json',body)
             meta={'call_id':uuid.uuid4().hex,'provider':self.provider,'model':body['model'],'reasoning_effort':body['reasoning']['effort'],
+                  'base_url':self.secret['base_url'],
                   'max_output_tokens':body['max_output_tokens'],'item':item,'slot':slot,'attempt':attempt,'control':control,
                   'started_at':now(),'status':'running','usage':None,'image_count':len(images),'images':manifest['images'],
                   'request_sha256':sha(folder/'request.json'),'prompt_sha256':digest(self.canonical),'profile_sha256':self.profile_hash,
@@ -147,8 +152,8 @@ class Runtime:
                 meta.update(response_id=final.get('id'),returned_model=final.get('model'),response_status=final.get('status'),usage=final.get('usage'))
                 if final.get('status')!='completed' or final.get('error'):
                     raise RuntimeError('provider_response_'+str(final.get('status'))+': '+str(final.get('incomplete_details') or final.get('error')))
-                if final.get('model') not in {'gpt-6.1-sol','gpt-6.1-sol'}:
-                    raise RuntimeError('unexpected_returned_model')
+                if final.get('model')!=self.request_model:
+                    raise RuntimeError(f"unexpected_returned_model: requested {self.request_model!r}, returned {final.get('model')!r}")
                 text=output_text(final);(folder/'answer.txt').write_text(text)
                 answer=json.loads(text)
                 jsonschema.Draft202012Validator(load(HERE/'judge.schema.json')).validate(answer)
@@ -164,7 +169,7 @@ class Runtime:
     async def judge(self,item,slot,control=False):
         root=self.batch/('controls' if control else 'items')/item/('run'+str(slot));result_path=root/'RESULT.json'
         if result_path.exists():return load(result_path)
-        result={'item':item,'slot':slot,'status':'evaluation_error','score':None,'model':self.config['judge']['request_model']}
+        result={'item':item,'slot':slot,'status':'evaluation_error','score':None,'model':self.request_model}
         formatting=False
         for attempt in range(1,self.config['judge']['maximum_attempts_per_slot']+1):
             folder,meta=await self.call(item,slot,attempt,format_retry=attempt>1 and formatting,control=control)

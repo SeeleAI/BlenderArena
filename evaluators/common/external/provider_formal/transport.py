@@ -43,7 +43,7 @@ async def gateway(environment, role, logs_dir, *, expected_image_count=None):
     checked = await environment.exec(command='/opt/rewardkit/bin/python -c ' + shlex.quote(code), timeout_sec=30)
     write_json(Path(logs_dir) / 'VLM_HIGH_RUNTIME_VALIDATION.json', {
         'passed': checked.return_code == 0, 'sha256': hashes,
-        'model': 'gpt-6.1-sol', 'reasoning_effort': 'high',
+        'model': expected_model, 'reasoning_effort': 'high',
         'trusted_verifier_only': True, 'before_inference': True})
     if checked.return_code:
         raise RuntimeError('High-effort VLM gateway source mismatch')
@@ -69,7 +69,7 @@ async def gateway(environment, role, logs_dir, *, expected_image_count=None):
     health_code = "import urllib.request,time\nfor _ in range(60):\n try:\n  urllib.request.urlopen('http://127.0.0.1:8765/health',timeout=1);break\n except Exception:time.sleep(.5)\nelse:raise RuntimeError('gateway not ready')"
     try:
         await environment.exec(command=(f'mkdir -p {log} && chmod 600 {remote} && '
-            f'env HARBOR_SOLVER_MODEL={MODEL} HARBOR_VLM_MODEL={VLM_MODEL} PYTHONPATH={directory} {python} {directory}/gateway.py {remote} {log} '
+            f'env HARBOR_SOLVER_MODEL={shlex.quote(MODEL)} HARBOR_VLM_MODEL={shlex.quote(VLM_MODEL)} PYTHONPATH={directory} {python} {directory}/gateway.py {remote} {log} '
             f'> {log}/gateway.log 2>&1 < /dev/null &'), timeout_sec=10)
         ready = await environment.exec(command=python + ' -c ' + shlex.quote(health_code), timeout_sec=35)
         if ready.return_code:
