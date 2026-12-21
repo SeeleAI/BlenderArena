@@ -17,7 +17,7 @@ from harbor.trial.trial import Trial
 from harbor.verifier.verifier import Verifier, RewardFileNotFoundError
 
 from nc_common import read, sha, tree, write
-from nc_protocol import (metric_evidence, judge_packet, measured_observations, score_report,
+from nc_protocol import (MODEL, metric_evidence, judge_packet, measured_observations, score_report,
                          attach_documentary_evidence, verify_evidence_files)
 from nc_transport import gateway
 from nc_review_cache import cached_visual_reviews
@@ -80,7 +80,7 @@ def make_judge_task(rows, directory, manifest, timeout):
         'passed': True, 'public_sha256': hashes, 'approved_png_sets': approved,
         'raw_blend_accessible': False, 'private_accessible': False,
         'solver_identity_accessible': False, 'previous_scores_accessible': False,
-        'model': 'gpt-6.1-sol', 'effort': 'high', 'time_limit_sec': timeout,
+        'model': MODEL, 'effort': 'high', 'time_limit_sec': timeout,
         'visual_metric_count': len(rows), 'votes_per_metric': 3,
         'blind_adjudication': True, 'sequential_requests': True})
     (task / 'environment/Dockerfile').write_text(
@@ -141,7 +141,7 @@ class PNGVerifier(Verifier):
         if checked.return_code:
             raise RuntimeError('PNG-only input integrity failed before inference')
         async with gateway(self.environment, self.trial_paths.verifier_dir, manifest['approved_png_sets']) as token:
-            self.override_env.update(HARBOR_FORMAL_LOCAL_TOKEN=token,
+            self.override_env.update(HARBOR_FORMAL_LOCAL_TOKEN=token, HARBOR_VLM_MODEL=MODEL,
                 VLM_TIME_LIMIT_SEC=str(manifest['time_limit_sec']))
             return await super().verify()
 

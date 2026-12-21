@@ -7,6 +7,7 @@ trusted gateway sidecar.
 from __future__ import annotations
 
 import json
+import os
 import shlex
 
 from harbor.verifier.verifier import Verifier
@@ -29,7 +30,7 @@ class PendingVLMVerifier(Verifier):
             self.override_env.update(
                 HARBOR_PRIORITY_VLM_ISOLATED="1",
                 BLENDERARENA_VLM_API_KEY=token,
-                BLENDERARENA_VLM_MODEL="gpt-6.1-sol",
+                BLENDERARENA_VLM_MODEL=os.environ.get('HARBOR_VLM_MODEL', 'gpt-6.1-sol'),
                 OPENAI_RESPONSES_ENDPOINT="http://127.0.0.1:8765/v1/responses",
             )
             return await super().verify()

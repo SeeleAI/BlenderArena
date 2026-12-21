@@ -60,8 +60,7 @@ def main():
                         output.flush()
                         chunks.append(chunk)
             response, answer = parse_response(b''.join(chunks))
-            ret_m = str(response.get('model') or ''); exp_m = str(packet['model'])
-            if not ret_m or not (ret_m == exp_m or ret_m.startswith(exp_m) or exp_m.startswith(ret_m)):
+            if not packet['model'] or response.get('model') != packet['model']:
                 fatal = True
                 raise ValueError('Unexpected judge model')
             validate(answer, {v['id'] for v in rules['images']})

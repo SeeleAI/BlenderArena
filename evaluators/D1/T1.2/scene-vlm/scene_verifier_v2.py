@@ -52,6 +52,9 @@ def clean_png(source, target):
 
 
 def make_task(task, source_task, evidence, base, *, diagnostic=False):
+    model = os.environ.get('HARBOR_VLM_MODEL', 'gpt-6.1-sol')
+    if diagnostic and model != 'gpt-6.1-sol':
+        raise ValueError('The Codex diagnostic is pinned to gpt-6.1-sol')
     image = json.loads((HERE / 'VLM_IMAGE.json').read_text())
     actual = subprocess.check_output(['docker', 'image', 'inspect', IMAGE, '--format', '{{.Id}}'], text=True).strip()
     if actual != image['image_id']:
@@ -81,7 +84,7 @@ The following files are attached as pixels in filename order:
     write(tests / 'rubric.json', rubric)
     reward = '''[judge]
 judge = "codex"
-model = "__HARBOR_VLM_MODEL__"
+model = __HARBOR_VLM_MODEL__
 reasoning_effort = "max"
 timeout = 1799
 isolated = false
@@ -94,7 +97,7 @@ aggregation = "weighted-mean"
     for row in rubric['criteria']:
         reward += '\n[[criterion]]\n' + '\n'.join(k + ' = ' + json.dumps(row[k], ensure_ascii=False)
                                                   for k in ('name', 'description', 'type', 'weight')) + '\n'
-    (tests / 'reward.toml').write_text(reward.replace('__HARBOR_VLM_MODEL__', os.environ.get('HARBOR_VLM_MODEL', 'gpt-6.1-sol')))
+    (tests / 'reward.toml').write_text(reward.replace('__HARBOR_VLM_MODEL__', json.dumps(model, ensure_ascii=False), 1))
     runtime = 'judge_runtime_codex.py' if diagnostic else 'judge_runtime_direct.py'
     shutil.copyfile(HERE / 'frozen-code' / runtime, tests / 'judge_runtime.py')
     (tests / 'test.sh').write_text('#!/bin/bash\nset -euo pipefail\npython3 /tests/judge_runtime.py\n')
@@ -119,6 +122,7 @@ timeout_sec = 1899
 network_mode = "allowlist"
 allowed_hosts = [{json.dumps(host)}]
 [verifier.env]
+HARBOR_VLM_MODEL = {json.dumps(model, ensure_ascii=False)}
 HARBOR_MODEL_BASE_URL = "http://127.0.0.1:8765/v1"
 VLM_TIME_LIMIT_SEC = "1799"
 [verifier.environment]
@@ -137,7 +141,7 @@ allowed_hosts = [{json.dumps(host)}]
         'passed': True, 'image': IMAGE, 'image_id': actual, 'public_sha256': hashes,
         'png_count': 5, 'raw_scene_accessible': False, 'private_fixture_accessible': False,
         'original_evaluator_accessible': False, 'docker_socket_mounted': False,
-        'model': os.environ.get('HARBOR_VLM_MODEL', 'gpt-6.1-sol'), 'reasoning_effort': 'max', 'wall_time_limit_sec': 1799,
+        'model': model, 'reasoning_effort': 'max', 'wall_time_limit_sec': 1799,
         'no_token_tool_turn_cost_caps': True,
     })
     return rubric

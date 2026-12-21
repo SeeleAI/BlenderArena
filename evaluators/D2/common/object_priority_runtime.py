@@ -38,7 +38,8 @@ async def gateway(environment, role, logs_dir, *, expected_image_count=None):
         expected_base = os.environ.get('HARBOR_EVALUATOR_BASE_URL', expected_base)
     if credential['base_url'] != expected_base:
         raise ValueError('Provider URL differs from the frozen run')
-    model = os.environ['HARBOR_SOLVER_MODEL'] if role == 'solver' else 'gpt-6.1-sol'
+    judge_model = os.environ.get('HARBOR_VLM_MODEL', 'gpt-6.1-sol')
+    model = os.environ['HARBOR_SOLVER_MODEL'] if role == 'solver' else judge_model
     token = secrets.token_urlsafe(32)
     result = await environment._run_docker_compose_command(['ps', '-q', 'main'])
     container = result.stdout.strip()
@@ -60,8 +61,8 @@ async def gateway(environment, role, logs_dir, *, expected_image_count=None):
         '--tmpfs', '/tmp:rw,size=128m', '--user', f'{os.getuid()}:{os.getgid()}',
         '-e', 'PYTHONDONTWRITEBYTECODE=1', '-e', 'LITELLM_TELEMETRY=false',
         '-e', 'LITELLM_LOCAL_MODEL_COST_MAP=true', '-e', 'TIKTOKEN_CACHE_DIR=/tmp/tiktoken',
-        '-e', 'HARBOR_SOLVER_MODEL=' + os.environ['HARBOR_SOLVER_MODEL'],
-        '-e', 'HARBOR_VLM_MODEL=gpt-6.1-sol',
+        '-e', 'HARBOR_SOLVER_MODEL=' + os.environ.get('HARBOR_SOLVER_MODEL', 'gpt-6.1-sol'),
+        '-e', 'HARBOR_VLM_MODEL=' + judge_model,
         '-e', f'PYTHONPATH=/runtime/{runtime}:/runtime/shared:/runtime/external:/packages',
         '--mount', f'type=bind,src={domain / "cli_adapter"},dst=/packages/cli_adapter,readonly',
         '--mount', f'type=bind,src={shared / "provider_lab"},dst=/packages/provider_lab,readonly',
@@ -176,7 +177,7 @@ class AdditionVerifier(Verifier):
             self.override_env.update(
                 HARBOR_PRIORITY_VLM_ISOLATED='1', ASSEMBLY_VLM_ENDPOINT='http://127.0.0.1:8765/v1/responses',
                 ASSEMBLY_VLM_API_KEY=token, BLENDERARENA_VLM_API_KEY=token,
-                BLENDERARENA_VLM_MODEL='gpt-6.1-sol',
+                BLENDERARENA_VLM_MODEL=os.environ.get('HARBOR_VLM_MODEL', 'gpt-6.1-sol'),
                 OPENAI_RESPONSES_ENDPOINT='http://127.0.0.1:8765/v1/responses',
             )
             return await super().verify()

@@ -96,7 +96,7 @@ class PNGVerifier(Verifier):
             raise RuntimeError('isolated PNG judge image contents differ')
         async with gateway(self.environment, 'vlm', self.trial_paths.verifier_dir,
                            expected_image_count=manifest['image_count']) as token:
-            self.override_env.update(HARBOR_FORMAL_LOCAL_TOKEN=token,
+            self.override_env.update(HARBOR_FORMAL_LOCAL_TOKEN=token, HARBOR_VLM_MODEL=VLM_MODEL,
                 VLM_TIME_LIMIT_SEC=str(manifest['time_limit_sec']))
             return await super().verify()
 
@@ -170,6 +170,7 @@ class PackageVerifier(Verifier):
         recovered = recover_case(manifest,entry,self.trial_paths)
         if recovered is not None:
             return VerifierResult(rewards={'reward':recovered['score']/100})
+        self.override_env['HARBOR_VLM_MODEL'] = VLM_MODEL  # /tests/provider_offline.py constructs the packet here
         try:
             return await super().verify()
         except RewardFileNotFoundError:

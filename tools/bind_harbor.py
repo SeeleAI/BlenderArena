@@ -186,6 +186,12 @@ def main():
                 or "gpt-6.1-sol"
             )
             environment["HARBOR_VLM_MODEL"] = resolved_vlm_model
+            if manifest.get("score_authority") == "scan_repair_v3_deterministic_sol3" and resolved_vlm_model != "gpt-6.1-sol":
+                manifest["score_authority"] = "scan_repair_v3_deterministic_judge3"
+            runtime["configured_vlm_model"] = resolved_vlm_model
+            for case in manifest["cases"]:
+                if "vlm_model" in case:
+                    case["vlm_model"] = resolved_vlm_model
             environment["BLENDERARENA_VLM_MODEL"] = resolved_vlm_model
             environment["HARBOR_VLM_EFFORT"] = manifest.get("vlm_effort", "high")
             entrypoint = "import network_dns; network_dns.install(verifier_only=True); " + entrypoint

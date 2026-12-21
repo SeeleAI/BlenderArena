@@ -55,7 +55,7 @@ def make_task(bundle: Path, task: Path, base_url: str):
     if text.count('model = "gpt-6.1-sol"') != 1:
         raise ValueError('unexpected source VLM rubric version')
     text = _english_quality_text(text)
-    quality.write_text(text.replace('model = "gpt-6.1-sol"', 'model = "' + VLM_MODEL + '"'))
+    quality.write_text(text.replace('model = "gpt-6.1-sol"', 'model = ' + json.dumps(VLM_MODEL, ensure_ascii=False)))
     shutil.copy2(Path(__file__).with_name('vlm_runtime.py'), task / 'tests/runtime.py')
     (task / 'tests/test.sh').write_text('#!/bin/bash\nset -euo pipefail\nexec /opt/rewardkit/bin/python /tests/runtime.py\n')
     host = urlsplit(base_url).hostname
@@ -129,7 +129,7 @@ class PNGVerifier(Verifier):
         if check.return_code:
             raise RuntimeError('PNG-only image contents/hash check failed before inference')
         async with gateway(self.environment, 'vlm', self.trial_paths.verifier_dir) as token:
-            self.override_env.update(HARBOR_FORMAL_LOCAL_TOKEN=token)
+            self.override_env.update(HARBOR_FORMAL_LOCAL_TOKEN=token, HARBOR_VLM_MODEL=VLM_MODEL)
             return await super().verify()
 
 

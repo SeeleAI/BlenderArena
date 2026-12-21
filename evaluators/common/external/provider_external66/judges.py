@@ -108,7 +108,7 @@ class PNGVerifier(Verifier):
             raise RuntimeError('PNG-only judge boundary or hash mismatch')
         async with gateway(self.environment, 'vlm', self.trial_paths.verifier_dir,
                            expected_image_count=record['image_count']) as token:
-            self.override_env.update(HARBOR_FORMAL_LOCAL_TOKEN=token,
+            self.override_env.update(HARBOR_FORMAL_LOCAL_TOKEN=token, HARBOR_VLM_MODEL=VLM_MODEL,
                                      VLM_TIME_LIMIT_SEC=str(record['timeout_sec']))
             return await super().verify()
 
@@ -181,7 +181,7 @@ allowed_hosts = [{json.dumps(host)}]
         raise RuntimeError('PNG-only judge failed: ' + result.exception_info.exception_type)
     logs = trial.paths.verifier_dir
     provenance = read(logs / 'PROVENANCE.json')
-    if not provenance or provenance.get('requested_model') != VLM_MODEL:
+    if not provenance or provenance.get('requested_model') != VLM_MODEL or provenance.get('response_model') != VLM_MODEL:
         raise RuntimeError('Missing fixed-model judge provenance')
     write(output / 'RESULT.json', {**provenance, 'trial_dir': str(trial.paths.trial_dir),
           'status': 'completed', 'finished_at': now()})

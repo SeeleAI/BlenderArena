@@ -70,10 +70,9 @@ def request_vote(packet, metric, images, directory, deadline):
             if blocked:
                 raise PermanentProviderError(json.dumps(blocked))
             obj, meta = parse_response(raw)
-            ret_m = str(meta.get('model') or ''); exp_m = str(packet.get('model') or '')
-            if not ret_m or (exp_m and not (ret_m == exp_m or ret_m.startswith(exp_m) or exp_m.startswith(ret_m))):
+            if not packet.get('model') or meta.get('model') != packet['model']:
                 fatal = True
-                raise ValueError('Judge returned another model')
+                raise ValueError(f"Judge model mismatch: requested {packet['model']!r}, returned {meta.get('model')!r}")
             if obj.get('status') not in {'judged', 'insufficient_evidence'}:
                 raise ValueError('Unknown visual rating status')
             if not isinstance(obj.get('observation'), str) or not obj['observation'].strip():
